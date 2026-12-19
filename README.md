@@ -9,6 +9,7 @@ A farm-to-buyer marketplace for Malaysia where every listing shows how likely fl
 
 <p>
   <a href="https://pasar-putrahack.vercel.app"><img src="https://img.shields.io/badge/Live_demo-pasar--putrahack.vercel.app-1b6b3a?style=for-the-badge&logo=vercel&logoColor=white" alt="Live demo: pasar-putrahack.vercel.app"></a>
+  <a href="https://youtu.be/3SeI48_8Tz8"><img src="https://img.shields.io/badge/Watch-1--minute_video-ff0000?style=for-the-badge&logo=youtube&logoColor=white" alt="Watch the 1-minute video"></a>
   <img src="https://img.shields.io/badge/PutraHack_2026-Community_agriculture-e8a020?style=for-the-badge" alt="PutraHack 2026: Community agriculture">
   <img src="https://img.shields.io/badge/Risk_model-R%C2%B2_0.73_on_2023--25-27ae60?style=for-the-badge" alt="Risk model: R² 0.73 on 2023-25">
   <img src="https://img.shields.io/badge/Tests-218_passing-2ea44f?style=for-the-badge" alt="Tests 218 passing">
@@ -39,7 +40,7 @@ A farm-to-buyer marketplace for Malaysia where every listing shows how likely fl
 
 <sub>PutraHack 2026 · Universiti Putra Malaysia, 1 to 4 April 2026 · Domain 3: Community-Based Agriculture · Team Gepuk Hackers</sub>
 
-<p><a href="https://pasar-putrahack.vercel.app">Live demo</a> · <a href="#run-it-locally">Run it locally</a> · <a href="#measured-results">Results</a> · <a href="docs/hackathon/README.md">The hackathon story</a></p>
+<p><a href="https://pasar-putrahack.vercel.app">Live demo</a> · <a href="https://youtu.be/3SeI48_8Tz8">Video</a> · <a href="#run-it-locally">Run it locally</a> · <a href="#measured-results">Results</a> · <a href="docs/hackathon/README.md">The hackathon story</a></p>
 
 </div>
 
@@ -54,6 +55,11 @@ keeps: say where every number comes from, and never present a student model as a
 **Try it: [pasar-putrahack.vercel.app](https://pasar-putrahack.vercel.app)**. The forecasts and the risk model are real and live.
 The farms are invented samples, and anything you add stays in your own browser. A short intro and a guided tour open on
 the first visit, and the **Hosted demo** pill in the corner brings them back.
+
+<p align="center">
+  <a href="https://youtu.be/3SeI48_8Tz8"><img src="docs/readme/video.jpg" width="640" alt="Watch the 1-minute video of Pasar on YouTube"></a><br>
+  <sub>Watch the 1-minute video on YouTube: the guided tour, the market, "Why this score", the November 2024 flood replay and the farmer view</sub>
+</p>
 
 > [!NOTE]
 > Team Gepuk Hackers built Pasar for PutraHack 2026 in April 2026. We took part but did not place.
