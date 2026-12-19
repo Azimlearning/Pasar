@@ -48,6 +48,9 @@ and the launcher replays it. The other 21 listing pages use the same template as
 
 ## Build and deploy
 
+The Vercel project is connected to this GitHub repository: **every push to `main` deploys to production**, and other
+branches and pull requests get preview URLs. `NEXT_PUBLIC_DEMO=1` is set for both. By hand:
+
 ```bash
 NEXT_PUBLIC_DEMO=1 npm run build && npx next start -p 3010    # the hosted build, locally
 

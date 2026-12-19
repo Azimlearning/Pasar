@@ -192,7 +192,8 @@ them. The full list is on the app's [model page](https://pasar-putrahack.vercel.
 
 The whole app runs on Vercel as one Next.js project (`pasar-demo`), built with `NEXT_PUBLIC_DEMO=1`. The pages are static,
 and `/api/risk` runs as a function that fetches Open-Meteo at most every 6 hours. Nothing a visitor does is stored on a
-server or costs money. [`demo/README.md`](demo/README.md) has the decisions and the deploy steps.
+server or costs money. Every push to `main` redeploys it. [`demo/README.md`](demo/README.md) has the decisions and the
+deploy steps.
 
 ## Repository layout
 
