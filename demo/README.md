@@ -1,6 +1,6 @@
 # The hosted demo
 
-**URL: <https://pasar-demo.vercel.app>** (Vercel project `pasar-demo`).
+**URL: <https://pasar-putrahack.vercel.app>** (Vercel project `pasar-demo`; the name `pasar-demo.vercel.app` belongs to another team, so the project uses this domain).
 
 ## What is real and what is not
 
@@ -51,7 +51,7 @@ and the launcher replays it. The other 21 listing pages use the same template as
 ```bash
 NEXT_PUBLIC_DEMO=1 npm run build && npx next start -p 3010    # the hosted build, locally
 
-vercel link --yes --project pasar-demo
+vercel link --yes --project pasar-demo        # vercel.json pins the framework to Next.js
 vercel env add NEXT_PUBLIC_DEMO production --value 1
 vercel deploy --target=preview                               # check it first
 vercel deploy --prod

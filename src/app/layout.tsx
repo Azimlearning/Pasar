@@ -13,7 +13,7 @@ const inter = Inter({ subsets: ["latin"], variable: "--font-inter", display: "sw
 const baloo = Baloo_2({ subsets: ["latin"], variable: "--font-baloo", weight: ["600", "700", "800"], display: "swap" });
 
 export const metadata: Metadata = {
-  metadataBase: new URL(process.env.NEXT_PUBLIC_SITE_URL ?? "https://pasar-demo.vercel.app"),
+  metadataBase: new URL(process.env.NEXT_PUBLIC_SITE_URL ?? "https://pasar-putrahack.vercel.app"),
   title: { default: "Pasar: fresh from the farm, direct to you", template: "%s · Pasar" },
   description:
     "Buy produce straight from Malaysian farms. Every listing shows how likely floods and heavy rain are to disrupt supply from that district this week.",
