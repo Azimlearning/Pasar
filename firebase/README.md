@@ -23,7 +23,7 @@ Who can do what: anyone can read active listings and `riskScores`. A farmer can 
 3. Build > Firestore Database: create a database (production mode).
 4. Project settings > Your apps: add a **Web app** and copy its config.
 5. Put the config in `.env.local` at the repo root (see `.env.example`):
-   `NEXT_PUBLIC_FIREBASE_API_KEY`, `_AUTH_DOMAIN`, `_PROJECT_ID`, `_APP_ID`. Rebuild the app. With all four set, Pasar switches to Firebase.
+   `NEXT_PUBLIC_FIREBASE_API_KEY`, `_AUTH_DOMAIN`, `_PROJECT_ID`, `_APP_ID`. Build the app again. With all four set, Pasar switches to Firebase.
 6. Log in and deploy. Add your project id with `npx firebase-tools use --add` (this edits `.firebaserc`; do not commit your real project id if the repo is public and you would rather not).
    ```
    npx firebase-tools login

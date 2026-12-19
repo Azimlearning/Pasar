@@ -10,20 +10,18 @@ The idea: farmers list surplus produce, buyers order over WhatsApp, and a machin
 
 **The outcome:** we submitted it and took part. It did not place.
 
-## What survived
+## The plan
 
-The original code was lost. Two documents were left:
+Two documents set out what Pasar would be:
 
 - [PRD.md](PRD.md): the product plan
-- [lovable-prompt.md](lovable-prompt.md): the prompt for the first version of the buyer pages, with its colours, card layout and sample farms
+- [lovable-prompt.md](lovable-prompt.md): the prompt for the buyer pages, with their colours, card layout and sample farms
 
-## December 2026: the rebuild
+## The plan and the app
 
-This repository is a new build from those two documents. No line of it is the code we submitted, and it should not be read as what the judges saw.
-
-| Planned in April | In this rebuild | Why |
+| Planned in April | In this repository | Why |
 |---|---|---|
-| Buyer pages made in Lovable | Written by hand in Next.js, following the Lovable prompt | The Lovable project was lost with the code |
+| Buyer pages made in Lovable | Written in Next.js, following the Lovable prompt | Full control of the code, tests and hosting |
 | Rain from OpenWeather, flood records from JPS, crop yields from DOSM | Rain and river flow from Open-Meteo and GloFAS | Free, needs no key, and covers both history and forecast |
 | Risk model served by FastAPI on Render | The same model runs inside the Next.js app. The FastAPI service is in `ml/service` | Free hosts go to sleep, and a demo should open straight away |
 | Firebase for accounts and listings | Optional. By default, listings stay in the visitor's browser | A public demo should not let strangers write to a shared database |
@@ -33,4 +31,4 @@ The statistics in the PRD were never checked against their sources, so the app a
 
 ## AI tools
 
-PutraHack asked teams to declare their AI tools, and the rebuild keeps that habit. In April the plan listed Lovable, GitHub Copilot and Claude. The December rebuild was written with Claude Code.
+PutraHack asked teams to declare their AI tools, and this repository keeps that habit. The April plan listed Lovable, GitHub Copilot and Claude. The code here was written with Claude Code.

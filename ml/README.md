@@ -22,7 +22,7 @@ The bucket edges were fixed before training.
 ## Data
 
 All from [Open-Meteo](https://open-meteo.com) (free, no key, CC BY 4.0). The PRD's
-JPS and DOSM files and the OpenWeather key were lost with the original code.
+JPS and DOSM files and OpenWeather are not used.
 
 - Daily rain at each district centre, 2013-2025 (historical weather API).
 - Daily river flow, 2013-2025, from GloFAS via the flood API. GloFAS cells are

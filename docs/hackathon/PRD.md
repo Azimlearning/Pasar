@@ -1,6 +1,6 @@
 # Pasar
 
-> The original PRD, written on 3 April 2026 during the hackathon and kept as it was. Its statistics were never checked against their sources, and the rebuild differs from it in places: see [the project story](README.md).
+> The original PRD, written on 3 April 2026 during the hackathon and kept as it was. Its statistics were never checked against their sources, and the app differs from it in places: see [the project story](README.md).
 
 Product Requirements Document
 

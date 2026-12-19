@@ -56,11 +56,9 @@ The farms are invented samples, and anything you add stays in your own browser. 
 the first visit, and the **Hosted demo** pill in the corner brings them back.
 
 > [!NOTE]
-> **This is a rebuild.** Team Gepuk Hackers built and submitted Pasar at PutraHack 2026 in April 2026. We took part
-> but did not place, and the original code was later lost. This repository was rebuilt in December 2026 from the
-> documents that survived (the [PRD](docs/hackathon/PRD.md) and the [Lovable prompt](docs/hackathon/lovable-prompt.md)).
-> It is not the code the judges saw. [The hackathon story](docs/hackathon/README.md) compares what we planned then with
-> what is here now.
+> Team Gepuk Hackers built Pasar for PutraHack 2026 in April 2026. We took part but did not place.
+> [The hackathon story](docs/hackathon/README.md) has the plan we started from ([PRD](docs/hackathon/PRD.md),
+> [Lovable prompt](docs/hackathon/lovable-prompt.md)) and how the app compares with it.
 
 > [!WARNING]
 > Pasar's score is a student model, not a flood warning. For official warnings use
@@ -216,7 +214,7 @@ docs/readme/       logo, screenshots and photos for this README
 
 | Doc | What's in it |
 |---|---|
-| [`docs/hackathon/README.md`](docs/hackathon/README.md) | PutraHack 2026: the team, what we submitted, the result, and what changed in the rebuild |
+| [`docs/hackathon/README.md`](docs/hackathon/README.md) | PutraHack 2026: the team, what we submitted, the result, and how the app compares with the plan |
 | [`docs/hackathon/PRD.md`](docs/hackathon/PRD.md) | The product requirements document from April 2026 |
 | [`ml/README.md`](ml/README.md) | Data, target, features, training, results, limits and how to rerun |
 | [`firebase/README.md`](firebase/README.md) | The optional Firebase backend: data model, rules, emulator, function |

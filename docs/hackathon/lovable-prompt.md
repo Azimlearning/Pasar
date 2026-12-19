@@ -1,6 +1,6 @@
 # Pasar — Lovable Prompt
 
-> The original prompt from the hackathon, kept as it was. The rebuild follows its pages, colours and wording, but was not made in Lovable: see [the project story](README.md).
+> The original prompt from the hackathon, kept as it was. The app follows its pages, colours and wording, but is written in Next.js rather than Lovable: see [the project story](README.md).
 
 > Copy and paste the prompt below directly into Lovable to scaffold the buyer-facing marketplace. This covers the buyer experience only. The farmer dashboard and ML integration will be built separately in Next.js and connected via Firebase.
 

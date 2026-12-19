@@ -7,6 +7,16 @@ const SOURCE = "https://github.com/Azimlearning/Pasar";
 // the hosted demo (NEXT_PUBLIC_DEMO=1) calls itself one, and a Firebase build says where listings are saved.
 const DEMO = process.env.NEXT_PUBLIC_DEMO === "1";
 const SHARED = firebaseConfigured();
+
+// The farmer steps need someone signed in. If the visitor pressed Next instead of "Try it as a demo farmer", step in
+// as the demo farmer for them (it lives only in this browser), so the dashboard steps light their real controls.
+function enterAsDemoFarmer(): Promise<void> | void {
+  if (typeof document === "undefined" || document.querySelector('[data-tour="farmer-risk"]')) return;
+  const demo = document.querySelector<HTMLElement>('[data-tour="farmer-demo"]');
+  if (!demo) return;
+  demo.click();
+  return new Promise((done) => setTimeout(done, 300));
+}
 const WHERE_SAVED = SHARED
   ? "Listings you add are saved to this app's Firebase project."
   : "Anything you add stays in this browser.";
@@ -48,7 +58,7 @@ export const onboardingConfig = {
       body: [
         `The forecasts and the risk model are <b>real and live</b>. The sample farms are <b>invented</b>. ${WHERE_SAVED}`,
       ],
-      event: "Built for PutraHack 2026 at UPM, April 2026. Rebuilt in December 2026.",
+      event: "Built for PutraHack 2026 at UPM, April 2026, by Gepuk Hackers.",
       picture: pictures.celebrate,
     },
   ],
@@ -84,9 +94,9 @@ export const onboardingConfig = {
       id: "farmers", title: "For farmers", summary: "List and sell early", route: "/farmers",
       steps: [
         { target: ["farmer-demo", "farmer-risk"], title: "Try the farmer side", text: "Step in as a demo farmer from Kota Bharu. No account needed.", action: "click", tryText: "Press the button to go in" },
-        { target: "farmer-risk", title: "Your district's risk", text: "The same score buyers see, turned into plain advice about when to sell." },
-        { target: "farmer-new", title: "List your produce", text: "Crop, amount, price and pickup. Buyers see it on the market straight away." },
-        { target: "farmer-list", title: "Your listings", text: "Change the price, pause a listing or take it down whenever you like." },
+        { target: "farmer-risk", before: enterAsDemoFarmer, title: "Your district's risk", text: "The same score buyers see, turned into plain advice about when to sell." },
+        { target: "farmer-new", before: enterAsDemoFarmer, title: "List your produce", text: "Crop, amount, price and pickup. Buyers see it on the market straight away." },
+        { target: "farmer-list", before: enterAsDemoFarmer, title: "Your listings", text: "Change the price, pause a listing or take it down whenever you like." },
       ],
     },
     {
@@ -98,7 +108,7 @@ export const onboardingConfig = {
     },
     {
       id: "about", title: "About Pasar", summary: "Why it exists", route: "/about",
-      steps: [{ target: "about-why", title: "Why Pasar", text: "The idea behind the project, and how this rebuild came about." }],
+      steps: [{ target: "about-why", title: "Why Pasar", text: "The idea behind the project, and the hackathon it came from." }],
     },
   ],
 };

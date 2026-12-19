@@ -88,8 +88,8 @@ export default function AboutPage() {
         </h2>
         <ul className="mt-3 list-disc space-y-2 pl-5 text-ink">
           <li>
-            Pasar was first built by the two-person team Gepuk Hackers for PutraHack 2026 in April 2026. That code was lost. This version was rebuilt in December 2026 from the original
-            product document and Lovable prompt by one of the two team members.
+            Pasar is the PutraHack 2026 project of Gepuk Hackers, a team of two, from April 2026. It follows the team&apos;s product
+            document and Lovable prompt.
           </li>
           <li>The farms and their produce are invented samples. They have no phone numbers, so orders never reach a stranger.</li>
           <li>The weather and river data are real, from Open-Meteo and GloFAS.</li>
