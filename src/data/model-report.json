@@ -1,0 +1,1258 @@
+{
+ "generatedAt": "2026-12-19T06:33:48+00:00",
+ "provisional": false,
+ "model": {
+  "name": "Random forest",
+  "trees": 40,
+  "maxDepth": 15,
+  "nodes": 20440,
+  "fileKb": 452,
+  "baseScore": 34.1,
+  "target": "The highest river flow in the next 7 days, scored against the river's own history: 34 means above 80% of past days, 67 means above 95%, 100 is the highest flow on record.",
+  "scale": [
+   {
+    "percentile": 0.0,
+    "score": 0.0
+   },
+   {
+    "percentile": 80.0,
+    "score": 34.0
+   },
+   {
+    "percentile": 95.0,
+    "score": 67.0
+   },
+   {
+    "percentile": 100.0,
+    "score": 100.0
+   }
+  ],
+  "settings": {
+   "max_leaf_nodes": 256,
+   "min_samples_leaf": 60,
+   "max_features": 0.7
+  }
+ },
+ "periods": {
+  "train": {
+   "start": "2013-01-31",
+   "end": "2022-12-24",
+   "rows": 86760
+  },
+  "validation": {
+   "start": "2021-01-31",
+   "end": "2022-12-24",
+   "rows": 16632
+  },
+  "test": {
+   "start": "2023-01-31",
+   "end": "2025-12-24",
+   "rows": 25416
+  },
+  "gapDays": 30
+ },
+ "sources": [
+  {
+   "name": "Open-Meteo historical weather",
+   "use": "Daily rain, 2013 to 2025",
+   "url": "https://open-meteo.com/en/docs/historical-weather-api",
+   "licence": "CC BY 4.0"
+  },
+  {
+   "name": "Open-Meteo flood API (GloFAS)",
+   "use": "Daily river flow, history and forecast",
+   "url": "https://open-meteo.com/en/docs/flood-api",
+   "licence": "CC BY 4.0"
+  },
+  {
+   "name": "Open-Meteo weather forecast",
+   "use": "Live rain, past 30 days and next 7 days",
+   "url": "https://open-meteo.com/en/docs",
+   "licence": "CC BY 4.0"
+  },
+  {
+   "name": "Open-Meteo previous model runs",
+   "use": "Rain forecasts as issued, to test forecast rain",
+   "url": "https://open-meteo.com/en/docs/previous-runs-api",
+   "licence": "CC BY 4.0"
+  }
+ ],
+ "features": [
+  {
+   "key": "river_pct",
+   "label": "River level today",
+   "driver": "river_now",
+   "importance": 0.5533
+  },
+  {
+   "key": "rain_next7_rel",
+   "label": "Next 7 days of rain against the local average",
+   "driver": "rain_forecast",
+   "importance": 0.2717
+  },
+  {
+   "key": "rain_next7",
+   "label": "Rain in the next 7 days",
+   "driver": "rain_forecast",
+   "importance": 0.0648
+  },
+  {
+   "key": "month_high_share",
+   "label": "How often this river runs high in this month",
+   "driver": "local_pattern",
+   "importance": 0.0513
+  },
+  {
+   "key": "rain_max1",
+   "label": "Wettest day in the next 7 days",
+   "driver": "rain_forecast",
+   "importance": 0.0215
+  },
+  {
+   "key": "rain_past7",
+   "label": "Rain in the past 7 days",
+   "driver": "rain_recent",
+   "importance": 0.015
+  },
+  {
+   "key": "river_size",
+   "label": "Size of the river",
+   "driver": "local_pattern",
+   "importance": 0.0044
+  },
+  {
+   "key": "rain_past14",
+   "label": "Rain in the past 14 days",
+   "driver": "rain_recent",
+   "importance": 0.0041
+  },
+  {
+   "key": "rain_past3",
+   "label": "Rain in the past 3 days",
+   "driver": "rain_recent",
+   "importance": 0.0037
+  },
+  {
+   "key": "rain_next3",
+   "label": "Rain in the next 3 days",
+   "driver": "rain_forecast",
+   "importance": 0.0032
+  },
+  {
+   "key": "rain_past30_rel",
+   "label": "Past 30 days of rain against the local average",
+   "driver": "rain_recent",
+   "importance": 0.0028
+  },
+  {
+   "key": "river_change3",
+   "label": "River change over the past 3 days",
+   "driver": "river_now",
+   "importance": 0.0024
+  },
+  {
+   "key": "rain_past30",
+   "label": "Rain in the past 30 days",
+   "driver": "rain_recent",
+   "importance": 0.0018
+  }
+ ],
+ "metrics": [
+  {
+   "id": "forest",
+   "name": "Random forest",
+   "description": "The model Pasar uses",
+   "mae": 9.86,
+   "r2": 0.734,
+   "high": {
+    "precision": 0.795,
+    "recall": 0.615,
+    "f1": 0.693
+   },
+   "mediumPlus": {
+    "precision": 0.776,
+    "recall": 0.89,
+    "f1": 0.829
+   }
+  },
+  {
+   "id": "persistence",
+   "name": "Persistence",
+   "description": "Assumes the river stays at today's level",
+   "mae": 14.27,
+   "r2": 0.377,
+   "high": {
+    "precision": 0.835,
+    "recall": 0.405,
+    "f1": 0.545
+   },
+   "mediumPlus": {
+    "precision": 0.914,
+    "recall": 0.578,
+    "f1": 0.708
+   }
+  },
+  {
+   "id": "climatology",
+   "name": "Month average",
+   "description": "The usual score for this district and month",
+   "mae": 18.47,
+   "r2": 0.214,
+   "high": {
+    "precision": 0.54,
+    "recall": 0.049,
+    "f1": 0.089
+   },
+   "mediumPlus": {
+    "precision": 0.66,
+    "recall": 0.652,
+    "f1": 0.656
+   }
+  },
+  {
+   "id": "linear",
+   "name": "Linear model",
+   "description": "Same inputs, straight-line fit",
+   "mae": 11.4,
+   "r2": 0.669,
+   "high": {
+    "precision": 0.81,
+    "recall": 0.403,
+    "f1": 0.538
+   },
+   "mediumPlus": {
+    "precision": 0.732,
+    "recall": 0.906,
+    "f1": 0.81
+   }
+  }
+ ],
+ "forecastRain": {
+  "period": {
+   "start": "2024-02-14",
+   "end": "2025-12-24",
+   "rows": 16320
+  },
+  "observed": {
+   "id": "observed",
+   "name": "Rain that fell",
+   "description": "Same days, scored with observed rain",
+   "mae": 9.55,
+   "r2": 0.745,
+   "high": {
+    "precision": 0.803,
+    "recall": 0.637,
+    "f1": 0.71
+   },
+   "mediumPlus": {
+    "precision": 0.756,
+    "recall": 0.876,
+    "f1": 0.812
+   }
+  },
+  "forecast": {
+   "id": "forecast",
+   "name": "Rain forecast",
+   "description": "Same days, scored with the forecast issued that day",
+   "mae": 11.48,
+   "r2": 0.603,
+   "high": {
+    "precision": 0.878,
+    "recall": 0.459,
+    "f1": 0.602
+   },
+   "mediumPlus": {
+    "precision": 0.804,
+    "recall": 0.749,
+    "f1": 0.776
+   }
+  },
+  "note": "Live scores use a rain forecast. On these test days, swapping observed rain for the forecast issued on the day changed the average miss from 9.55 to 11.48 points (persistence on the same days: 14.1)."
+ },
+ "confusion": {
+  "labels": [
+   "LOW",
+   "MEDIUM",
+   "HIGH"
+  ],
+  "counts": [
+   [
+    11449,
+    2563,
+    33
+   ],
+   [
+    1116,
+    4344,
+    702
+   ],
+   [
+    226,
+    1864,
+    3119
+   ]
+  ]
+ },
+ "reliability": [
+  {
+   "from": 0,
+   "to": 10,
+   "rows": 1585,
+   "meanPredicted": 7.4,
+   "meanActual": 7.6,
+   "highShare": 0.0
+  },
+  {
+   "from": 10,
+   "to": 20,
+   "rows": 4488,
+   "meanPredicted": 15.2,
+   "meanActual": 16.2,
+   "highShare": 0.004
+  },
+  {
+   "from": 20,
+   "to": 30,
+   "rows": 5147,
+   "meanPredicted": 24.8,
+   "meanActual": 26.7,
+   "highShare": 0.023
+  },
+  {
+   "from": 30,
+   "to": 40,
+   "rows": 3830,
+   "meanPredicted": 34.6,
+   "meanActual": 36.9,
+   "highShare": 0.07
+  },
+  {
+   "from": 40,
+   "to": 50,
+   "rows": 2869,
+   "meanPredicted": 44.9,
+   "meanActual": 47.9,
+   "highShare": 0.16
+  },
+  {
+   "from": 50,
+   "to": 60,
+   "rows": 2328,
+   "meanPredicted": 55.0,
+   "meanActual": 57.7,
+   "highShare": 0.291
+  },
+  {
+   "from": 60,
+   "to": 70,
+   "rows": 1916,
+   "meanPredicted": 64.8,
+   "meanActual": 67.2,
+   "highShare": 0.453
+  },
+  {
+   "from": 70,
+   "to": 80,
+   "rows": 1449,
+   "meanPredicted": 74.7,
+   "meanActual": 77.8,
+   "highShare": 0.733
+  },
+  {
+   "from": 80,
+   "to": 90,
+   "rows": 951,
+   "meanPredicted": 84.7,
+   "meanActual": 87.5,
+   "highShare": 0.937
+  },
+  {
+   "from": 90,
+   "to": 100,
+   "rows": 853,
+   "meanPredicted": 93.1,
+   "meanActual": 94.2,
+   "highShare": 0.988
+  }
+ ],
+ "districts": [
+  {
+   "districtId": "kota-setar",
+   "name": "Kota Setar",
+   "state": "Kedah",
+   "rows": 1059,
+   "mae": 11.02,
+   "r2": 0.714,
+   "highDays": 261,
+   "highRecall": 0.55,
+   "highPrecision": 0.781
+  },
+  {
+   "districtId": "baling",
+   "name": "Baling",
+   "state": "Kedah",
+   "rows": 1059,
+   "mae": 9.68,
+   "r2": 0.736,
+   "highDays": 192,
+   "highRecall": 0.6,
+   "highPrecision": 0.781
+  },
+  {
+   "districtId": "perlis",
+   "name": "Perlis",
+   "state": "Perlis",
+   "rows": 1059,
+   "mae": 9.65,
+   "r2": 0.758,
+   "highDays": 256,
+   "highRecall": 0.643,
+   "highPrecision": 0.897
+  },
+  {
+   "districtId": "seberang-perai-tengah",
+   "name": "Seberang Perai Tengah",
+   "state": "Penang",
+   "rows": 1059,
+   "mae": 8.55,
+   "r2": 0.799,
+   "highDays": 189,
+   "highRecall": 0.757,
+   "highPrecision": 0.836
+  },
+  {
+   "districtId": "kinta",
+   "name": "Kinta",
+   "state": "Perak",
+   "rows": 1059,
+   "mae": 12.21,
+   "r2": 0.636,
+   "highDays": 239,
+   "highRecall": 0.555,
+   "highPrecision": 0.75
+  },
+  {
+   "districtId": "hilir-perak",
+   "name": "Hilir Perak",
+   "state": "Perak",
+   "rows": 1059,
+   "mae": 10.97,
+   "r2": 0.704,
+   "highDays": 235,
+   "highRecall": 0.561,
+   "highPrecision": 0.749
+  },
+  {
+   "districtId": "kuala-selangor",
+   "name": "Kuala Selangor",
+   "state": "Selangor",
+   "rows": 1059,
+   "mae": 10.47,
+   "r2": 0.751,
+   "highDays": 241,
+   "highRecall": 0.773,
+   "highPrecision": 0.797
+  },
+  {
+   "districtId": "seremban",
+   "name": "Seremban",
+   "state": "Negeri Sembilan",
+   "rows": 1059,
+   "mae": 10.27,
+   "r2": 0.748,
+   "highDays": 276,
+   "highRecall": 0.645,
+   "highPrecision": 0.806
+  },
+  {
+   "districtId": "alor-gajah",
+   "name": "Alor Gajah",
+   "state": "Melaka",
+   "rows": 1059,
+   "mae": 9.43,
+   "r2": 0.755,
+   "highDays": 227,
+   "highRecall": 0.599,
+   "highPrecision": 0.769
+  },
+  {
+   "districtId": "batu-pahat",
+   "name": "Batu Pahat",
+   "state": "Johor",
+   "rows": 1059,
+   "mae": 8.35,
+   "r2": 0.737,
+   "highDays": 164,
+   "highRecall": 0.525,
+   "highPrecision": 0.673
+  },
+  {
+   "districtId": "segamat",
+   "name": "Segamat",
+   "state": "Johor",
+   "rows": 1059,
+   "mae": 7.78,
+   "r2": 0.768,
+   "highDays": 109,
+   "highRecall": 0.625,
+   "highPrecision": 0.588
+  },
+  {
+   "districtId": "kota-tinggi",
+   "name": "Kota Tinggi",
+   "state": "Johor",
+   "rows": 1059,
+   "mae": 7.81,
+   "r2": 0.827,
+   "highDays": 201,
+   "highRecall": 0.71,
+   "highPrecision": 0.787
+  },
+  {
+   "districtId": "cameron-highlands",
+   "name": "Cameron Highlands",
+   "state": "Pahang",
+   "rows": 1059,
+   "mae": 9.85,
+   "r2": 0.685,
+   "highDays": 212,
+   "highRecall": 0.551,
+   "highPrecision": 0.915
+  },
+  {
+   "districtId": "temerloh",
+   "name": "Temerloh",
+   "state": "Pahang",
+   "rows": 1059,
+   "mae": 9.04,
+   "r2": 0.767,
+   "highDays": 213,
+   "highRecall": 0.606,
+   "highPrecision": 0.778
+  },
+  {
+   "districtId": "kuantan",
+   "name": "Kuantan",
+   "state": "Pahang",
+   "rows": 1059,
+   "mae": 7.23,
+   "r2": 0.821,
+   "highDays": 126,
+   "highRecall": 0.783,
+   "highPrecision": 0.783
+  },
+  {
+   "districtId": "kota-bharu",
+   "name": "Kota Bharu",
+   "state": "Kelantan",
+   "rows": 1059,
+   "mae": 9.91,
+   "r2": 0.73,
+   "highDays": 210,
+   "highRecall": 0.662,
+   "highPrecision": 0.822
+  },
+  {
+   "districtId": "pasir-mas",
+   "name": "Pasir Mas",
+   "state": "Kelantan",
+   "rows": 1059,
+   "mae": 9.69,
+   "r2": 0.734,
+   "highDays": 209,
+   "highRecall": 0.639,
+   "highPrecision": 0.805
+  },
+  {
+   "districtId": "kuala-krai",
+   "name": "Kuala Krai",
+   "state": "Kelantan",
+   "rows": 1059,
+   "mae": 10.15,
+   "r2": 0.694,
+   "highDays": 209,
+   "highRecall": 0.531,
+   "highPrecision": 0.774
+  },
+  {
+   "districtId": "besut",
+   "name": "Besut",
+   "state": "Terengganu",
+   "rows": 1059,
+   "mae": 8.13,
+   "r2": 0.789,
+   "highDays": 170,
+   "highRecall": 0.709,
+   "highPrecision": 0.75
+  },
+  {
+   "districtId": "hulu-terengganu",
+   "name": "Hulu Terengganu",
+   "state": "Terengganu",
+   "rows": 1059,
+   "mae": 8.68,
+   "r2": 0.764,
+   "highDays": 183,
+   "highRecall": 0.644,
+   "highPrecision": 0.803
+  },
+  {
+   "districtId": "beaufort",
+   "name": "Beaufort",
+   "state": "Sabah",
+   "rows": 1059,
+   "mae": 16.06,
+   "r2": 0.451,
+   "highDays": 234,
+   "highRecall": 0.3,
+   "highPrecision": 0.68
+  },
+  {
+   "districtId": "kota-belud",
+   "name": "Kota Belud",
+   "state": "Sabah",
+   "rows": 1059,
+   "mae": 14.79,
+   "r2": 0.503,
+   "highDays": 349,
+   "highRecall": 0.413,
+   "highPrecision": 0.87
+  },
+  {
+   "districtId": "kuching",
+   "name": "Kuching",
+   "state": "Sarawak",
+   "rows": 1059,
+   "mae": 7.97,
+   "r2": 0.884,
+   "highDays": 413,
+   "highRecall": 0.829,
+   "highPrecision": 0.871
+  },
+  {
+   "districtId": "sibu",
+   "name": "Sibu",
+   "state": "Sarawak",
+   "rows": 1059,
+   "mae": 8.86,
+   "r2": 0.742,
+   "highDays": 91,
+   "highRecall": 0.568,
+   "highPrecision": 0.746
+  }
+ ],
+ "scenarios": [
+  {
+   "id": "kelantan-terengganu-2024-11",
+   "label": "Kelantan and Terengganu, November 2024",
+   "date": "2024-11-28",
+   "summary": "Rivers peaked on 2 December 2024. Replayed from 4 days before, using the rain that then fell: the model rated Kota Bharu, Pasir Mas, Kuala Krai, Besut and Hulu Terengganu HIGH. 5 of 5 reached HIGH. The rivers were already above 98% of past days when the replay starts. With the rain forecast issued that day instead, scores were 87 to 92 (HIGH).",
+   "districts": [
+    {
+     "districtId": "kota-setar",
+     "name": "Kota Setar",
+     "score": 82,
+     "level": "HIGH",
+     "actualScore": 100,
+     "actualLevel": "HIGH"
+    },
+    {
+     "districtId": "baling",
+     "name": "Baling",
+     "score": 96,
+     "level": "HIGH",
+     "actualScore": 100,
+     "actualLevel": "HIGH"
+    },
+    {
+     "districtId": "perlis",
+     "name": "Perlis",
+     "score": 84,
+     "level": "HIGH",
+     "actualScore": 100,
+     "actualLevel": "HIGH"
+    },
+    {
+     "districtId": "kinta",
+     "name": "Kinta",
+     "score": 95,
+     "level": "HIGH",
+     "actualScore": 100,
+     "actualLevel": "HIGH"
+    },
+    {
+     "districtId": "hilir-perak",
+     "name": "Hilir Perak",
+     "score": 80,
+     "level": "HIGH",
+     "actualScore": 100,
+     "actualLevel": "HIGH"
+    },
+    {
+     "districtId": "kota-bharu",
+     "name": "Kota Bharu",
+     "score": 94,
+     "level": "HIGH",
+     "actualScore": 100,
+     "actualLevel": "HIGH"
+    },
+    {
+     "districtId": "pasir-mas",
+     "name": "Pasir Mas",
+     "score": 94,
+     "level": "HIGH",
+     "actualScore": 100,
+     "actualLevel": "HIGH"
+    },
+    {
+     "districtId": "kuala-krai",
+     "name": "Kuala Krai",
+     "score": 96,
+     "level": "HIGH",
+     "actualScore": 100,
+     "actualLevel": "HIGH"
+    },
+    {
+     "districtId": "besut",
+     "name": "Besut",
+     "score": 94,
+     "level": "HIGH",
+     "actualScore": 100,
+     "actualLevel": "HIGH"
+    },
+    {
+     "districtId": "hulu-terengganu",
+     "name": "Hulu Terengganu",
+     "score": 93,
+     "level": "HIGH",
+     "actualScore": 100,
+     "actualLevel": "HIGH"
+    },
+    {
+     "districtId": "seberang-perai-tengah",
+     "name": "Seberang Perai Tengah",
+     "score": 94,
+     "level": "HIGH",
+     "actualScore": 99,
+     "actualLevel": "HIGH"
+    },
+    {
+     "districtId": "cameron-highlands",
+     "name": "Cameron Highlands",
+     "score": 94,
+     "level": "HIGH",
+     "actualScore": 99,
+     "actualLevel": "HIGH"
+    },
+    {
+     "districtId": "kota-belud",
+     "name": "Kota Belud",
+     "score": 52,
+     "level": "MEDIUM",
+     "actualScore": 98,
+     "actualLevel": "HIGH"
+    },
+    {
+     "districtId": "batu-pahat",
+     "name": "Batu Pahat",
+     "score": 59,
+     "level": "MEDIUM",
+     "actualScore": 97,
+     "actualLevel": "HIGH"
+    },
+    {
+     "districtId": "kota-tinggi",
+     "name": "Kota Tinggi",
+     "score": 92,
+     "level": "HIGH",
+     "actualScore": 97,
+     "actualLevel": "HIGH"
+    },
+    {
+     "districtId": "temerloh",
+     "name": "Temerloh",
+     "score": 85,
+     "level": "HIGH",
+     "actualScore": 97,
+     "actualLevel": "HIGH"
+    },
+    {
+     "districtId": "seremban",
+     "name": "Seremban",
+     "score": 75,
+     "level": "HIGH",
+     "actualScore": 96,
+     "actualLevel": "HIGH"
+    },
+    {
+     "districtId": "segamat",
+     "name": "Segamat",
+     "score": 76,
+     "level": "HIGH",
+     "actualScore": 96,
+     "actualLevel": "HIGH"
+    },
+    {
+     "districtId": "kuala-selangor",
+     "name": "Kuala Selangor",
+     "score": 83,
+     "level": "HIGH",
+     "actualScore": 95,
+     "actualLevel": "HIGH"
+    },
+    {
+     "districtId": "kuantan",
+     "name": "Kuantan",
+     "score": 81,
+     "level": "HIGH",
+     "actualScore": 95,
+     "actualLevel": "HIGH"
+    },
+    {
+     "districtId": "alor-gajah",
+     "name": "Alor Gajah",
+     "score": 74,
+     "level": "HIGH",
+     "actualScore": 94,
+     "actualLevel": "HIGH"
+    },
+    {
+     "districtId": "kuching",
+     "name": "Kuching",
+     "score": 72,
+     "level": "HIGH",
+     "actualScore": 73,
+     "actualLevel": "HIGH"
+    },
+    {
+     "districtId": "beaufort",
+     "name": "Beaufort",
+     "score": 30,
+     "level": "LOW",
+     "actualScore": 63,
+     "actualLevel": "MEDIUM"
+    },
+    {
+     "districtId": "sibu",
+     "name": "Sibu",
+     "score": 42,
+     "level": "MEDIUM",
+     "actualScore": 60,
+     "actualLevel": "MEDIUM"
+    }
+   ]
+  },
+  {
+   "id": "johor-2023-03",
+   "label": "Johor, March 2023",
+   "date": "2023-02-27",
+   "summary": "Rivers peaked on 3 March 2023. Replayed from 4 days before, using the rain that then fell: the model rated none of them HIGH (Segamat MEDIUM, Batu Pahat MEDIUM and Kota Tinggi MEDIUM). 3 of 3 reached HIGH. The rivers were still at or below normal when the replay starts.",
+   "districts": [
+    {
+     "districtId": "kota-tinggi",
+     "name": "Kota Tinggi",
+     "score": 51,
+     "level": "MEDIUM",
+     "actualScore": 97,
+     "actualLevel": "HIGH"
+    },
+    {
+     "districtId": "batu-pahat",
+     "name": "Batu Pahat",
+     "score": 51,
+     "level": "MEDIUM",
+     "actualScore": 94,
+     "actualLevel": "HIGH"
+    },
+    {
+     "districtId": "segamat",
+     "name": "Segamat",
+     "score": 43,
+     "level": "MEDIUM",
+     "actualScore": 91,
+     "actualLevel": "HIGH"
+    },
+    {
+     "districtId": "alor-gajah",
+     "name": "Alor Gajah",
+     "score": 41,
+     "level": "MEDIUM",
+     "actualScore": 79,
+     "actualLevel": "HIGH"
+    },
+    {
+     "districtId": "kuching",
+     "name": "Kuching",
+     "score": 75,
+     "level": "HIGH",
+     "actualScore": 72,
+     "actualLevel": "HIGH"
+    },
+    {
+     "districtId": "seremban",
+     "name": "Seremban",
+     "score": 44,
+     "level": "MEDIUM",
+     "actualScore": 67,
+     "actualLevel": "HIGH"
+    },
+    {
+     "districtId": "hulu-terengganu",
+     "name": "Hulu Terengganu",
+     "score": 58,
+     "level": "MEDIUM",
+     "actualScore": 64,
+     "actualLevel": "MEDIUM"
+    },
+    {
+     "districtId": "besut",
+     "name": "Besut",
+     "score": 50,
+     "level": "MEDIUM",
+     "actualScore": 63,
+     "actualLevel": "MEDIUM"
+    },
+    {
+     "districtId": "sibu",
+     "name": "Sibu",
+     "score": 63,
+     "level": "MEDIUM",
+     "actualScore": 43,
+     "actualLevel": "MEDIUM"
+    },
+    {
+     "districtId": "kuantan",
+     "name": "Kuantan",
+     "score": 24,
+     "level": "LOW",
+     "actualScore": 34,
+     "actualLevel": "MEDIUM"
+    },
+    {
+     "districtId": "kota-bharu",
+     "name": "Kota Bharu",
+     "score": 20,
+     "level": "LOW",
+     "actualScore": 33,
+     "actualLevel": "LOW"
+    },
+    {
+     "districtId": "pasir-mas",
+     "name": "Pasir Mas",
+     "score": 19,
+     "level": "LOW",
+     "actualScore": 33,
+     "actualLevel": "LOW"
+    },
+    {
+     "districtId": "kuala-krai",
+     "name": "Kuala Krai",
+     "score": 22,
+     "level": "LOW",
+     "actualScore": 32,
+     "actualLevel": "LOW"
+    },
+    {
+     "districtId": "beaufort",
+     "name": "Beaufort",
+     "score": 36,
+     "level": "MEDIUM",
+     "actualScore": 31,
+     "actualLevel": "LOW"
+    },
+    {
+     "districtId": "kuala-selangor",
+     "name": "Kuala Selangor",
+     "score": 33,
+     "level": "LOW",
+     "actualScore": 30,
+     "actualLevel": "LOW"
+    },
+    {
+     "districtId": "temerloh",
+     "name": "Temerloh",
+     "score": 27,
+     "level": "LOW",
+     "actualScore": 29,
+     "actualLevel": "LOW"
+    },
+    {
+     "districtId": "kota-belud",
+     "name": "Kota Belud",
+     "score": 32,
+     "level": "LOW",
+     "actualScore": 24,
+     "actualLevel": "LOW"
+    },
+    {
+     "districtId": "kinta",
+     "name": "Kinta",
+     "score": 33,
+     "level": "LOW",
+     "actualScore": 23,
+     "actualLevel": "LOW"
+    },
+    {
+     "districtId": "hilir-perak",
+     "name": "Hilir Perak",
+     "score": 25,
+     "level": "LOW",
+     "actualScore": 23,
+     "actualLevel": "LOW"
+    },
+    {
+     "districtId": "baling",
+     "name": "Baling",
+     "score": 8,
+     "level": "LOW",
+     "actualScore": 14,
+     "actualLevel": "LOW"
+    },
+    {
+     "districtId": "cameron-highlands",
+     "name": "Cameron Highlands",
+     "score": 21,
+     "level": "LOW",
+     "actualScore": 14,
+     "actualLevel": "LOW"
+    },
+    {
+     "districtId": "kota-setar",
+     "name": "Kota Setar",
+     "score": 11,
+     "level": "LOW",
+     "actualScore": 7,
+     "actualLevel": "LOW"
+    },
+    {
+     "districtId": "perlis",
+     "name": "Perlis",
+     "score": 13,
+     "level": "LOW",
+     "actualScore": 4,
+     "actualLevel": "LOW"
+    },
+    {
+     "districtId": "seberang-perai-tengah",
+     "name": "Seberang Perai Tengah",
+     "score": 21,
+     "level": "LOW",
+     "actualScore": 2,
+     "actualLevel": "LOW"
+    }
+   ]
+  },
+  {
+   "id": "calm-2024-07",
+   "label": "Calm week, July 2024",
+   "date": "2024-07-22",
+   "summary": "The quietest week for rivers in the test years. The model rated 24 districts LOW, 0 MEDIUM and 0 HIGH; no river went above a score of 10.",
+   "districts": [
+    {
+     "districtId": "perlis",
+     "name": "Perlis",
+     "score": 16,
+     "level": "LOW",
+     "actualScore": 10,
+     "actualLevel": "LOW"
+    },
+    {
+     "districtId": "alor-gajah",
+     "name": "Alor Gajah",
+     "score": 8,
+     "level": "LOW",
+     "actualScore": 10,
+     "actualLevel": "LOW"
+    },
+    {
+     "districtId": "kota-setar",
+     "name": "Kota Setar",
+     "score": 9,
+     "level": "LOW",
+     "actualScore": 9,
+     "actualLevel": "LOW"
+    },
+    {
+     "districtId": "seremban",
+     "name": "Seremban",
+     "score": 4,
+     "level": "LOW",
+     "actualScore": 8,
+     "actualLevel": "LOW"
+    },
+    {
+     "districtId": "beaufort",
+     "name": "Beaufort",
+     "score": 11,
+     "level": "LOW",
+     "actualScore": 8,
+     "actualLevel": "LOW"
+    },
+    {
+     "districtId": "kota-belud",
+     "name": "Kota Belud",
+     "score": 8,
+     "level": "LOW",
+     "actualScore": 7,
+     "actualLevel": "LOW"
+    },
+    {
+     "districtId": "sibu",
+     "name": "Sibu",
+     "score": 8,
+     "level": "LOW",
+     "actualScore": 7,
+     "actualLevel": "LOW"
+    },
+    {
+     "districtId": "baling",
+     "name": "Baling",
+     "score": 7,
+     "level": "LOW",
+     "actualScore": 6,
+     "actualLevel": "LOW"
+    },
+    {
+     "districtId": "segamat",
+     "name": "Segamat",
+     "score": 5,
+     "level": "LOW",
+     "actualScore": 6,
+     "actualLevel": "LOW"
+    },
+    {
+     "districtId": "kuantan",
+     "name": "Kuantan",
+     "score": 5,
+     "level": "LOW",
+     "actualScore": 6,
+     "actualLevel": "LOW"
+    },
+    {
+     "districtId": "besut",
+     "name": "Besut",
+     "score": 12,
+     "level": "LOW",
+     "actualScore": 6,
+     "actualLevel": "LOW"
+    },
+    {
+     "districtId": "hulu-terengganu",
+     "name": "Hulu Terengganu",
+     "score": 11,
+     "level": "LOW",
+     "actualScore": 6,
+     "actualLevel": "LOW"
+    },
+    {
+     "districtId": "seberang-perai-tengah",
+     "name": "Seberang Perai Tengah",
+     "score": 7,
+     "level": "LOW",
+     "actualScore": 5,
+     "actualLevel": "LOW"
+    },
+    {
+     "districtId": "kinta",
+     "name": "Kinta",
+     "score": 4,
+     "level": "LOW",
+     "actualScore": 5,
+     "actualLevel": "LOW"
+    },
+    {
+     "districtId": "kuala-selangor",
+     "name": "Kuala Selangor",
+     "score": 7,
+     "level": "LOW",
+     "actualScore": 5,
+     "actualLevel": "LOW"
+    },
+    {
+     "districtId": "kota-tinggi",
+     "name": "Kota Tinggi",
+     "score": 7,
+     "level": "LOW",
+     "actualScore": 5,
+     "actualLevel": "LOW"
+    },
+    {
+     "districtId": "kota-bharu",
+     "name": "Kota Bharu",
+     "score": 11,
+     "level": "LOW",
+     "actualScore": 5,
+     "actualLevel": "LOW"
+    },
+    {
+     "districtId": "pasir-mas",
+     "name": "Pasir Mas",
+     "score": 14,
+     "level": "LOW",
+     "actualScore": 5,
+     "actualLevel": "LOW"
+    },
+    {
+     "districtId": "kuala-krai",
+     "name": "Kuala Krai",
+     "score": 10,
+     "level": "LOW",
+     "actualScore": 5,
+     "actualLevel": "LOW"
+    },
+    {
+     "districtId": "batu-pahat",
+     "name": "Batu Pahat",
+     "score": 4,
+     "level": "LOW",
+     "actualScore": 4,
+     "actualLevel": "LOW"
+    },
+    {
+     "districtId": "temerloh",
+     "name": "Temerloh",
+     "score": 4,
+     "level": "LOW",
+     "actualScore": 4,
+     "actualLevel": "LOW"
+    },
+    {
+     "districtId": "kuching",
+     "name": "Kuching",
+     "score": 5,
+     "level": "LOW",
+     "actualScore": 4,
+     "actualLevel": "LOW"
+    },
+    {
+     "districtId": "hilir-perak",
+     "name": "Hilir Perak",
+     "score": 3,
+     "level": "LOW",
+     "actualScore": 3,
+     "actualLevel": "LOW"
+    },
+    {
+     "districtId": "cameron-highlands",
+     "name": "Cameron Highlands",
+     "score": 3,
+     "level": "LOW",
+     "actualScore": 2,
+     "actualLevel": "LOW"
+    }
+   ]
+  }
+ ],
+ "limitations": [
+  "The score predicts river flow from a global flood model (GloFAS), not flooding on the ground. A small stream, a blocked drain or a coastal tide can flood a farm while the main river stays normal.",
+  "River flow comes from a single 5 km model cell chosen as the largest river within about 15 km of the district centre. It may not be the river nearest a given farm.",
+  "Rain is read at one point per district. Big rivers such as the Kelantan and Pahang respond to rain far upstream, which this point can miss.",
+  "The model learned from rain that actually fell. Live scores use a rain forecast, which is less certain, so live accuracy is lower than the test figures. Over 16,320 district-days in 2024 and 2025 the average miss grew from 9.55 to 11.48 points and the share of HIGH weeks caught fell from 64% to 46%.",
+  "We could not obtain GloFAS's own archived flood forecasts, so the model is not compared with them.",
+  "Scores are relative to each river's own history: HIGH in a small river and HIGH in a large one are not the same volume of water.",
+  "The bucket edges (80th and 95th percentile) were set by hand before training, not tuned on results.",
+  "The model is weakest in Beaufort (R2 0.451) and Kota Belud (R2 0.503), where river flow follows the rain point less closely.",
+  "On the test years the model caught 62% of HIGH weeks. It is better at rising rivers it can already see than at sudden floods from one very wet day.",
+  "In the replay of Johor, March 2023, 4 days before the peak, the model did not reach HIGH in Segamat (MEDIUM, score 43), Batu Pahat (MEDIUM, score 51) and Kota Tinggi (MEDIUM, score 51), although those rivers did."
+ ]
+}

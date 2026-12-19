@@ -1,0 +1,13 @@
+{
+  "extends": "../tsconfig.json",
+  "compilerOptions": {
+    "incremental": false,
+    "plugins": [],
+    "paths": {
+      "@/*": ["../src/*"],
+      "@firebase/rules-unit-testing": ["./node_modules/@firebase/rules-unit-testing"]
+    }
+  },
+  "include": ["../tests/firebase/*.emu.ts", "../src/lib/store/firebase*.ts"],
+  "exclude": ["node_modules", "functions"]
+}

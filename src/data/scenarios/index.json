@@ -1,0 +1,20 @@
+[
+ {
+  "id": "kelantan-terengganu-2024-11",
+  "label": "Kelantan and Terengganu, November 2024",
+  "date": "2024-11-28",
+  "summary": "Rivers peaked on 2 December 2024. Replayed from 4 days before, using the rain that then fell: the model rated Kota Bharu, Pasir Mas, Kuala Krai, Besut and Hulu Terengganu HIGH. 5 of 5 reached HIGH. The rivers were already above 98% of past days when the replay starts. With the rain forecast issued that day instead, scores were 87 to 92 (HIGH)."
+ },
+ {
+  "id": "johor-2023-03",
+  "label": "Johor, March 2023",
+  "date": "2023-02-27",
+  "summary": "Rivers peaked on 3 March 2023. Replayed from 4 days before, using the rain that then fell: the model rated none of them HIGH (Segamat MEDIUM, Batu Pahat MEDIUM and Kota Tinggi MEDIUM). 3 of 3 reached HIGH. The rivers were still at or below normal when the replay starts."
+ },
+ {
+  "id": "calm-2024-07",
+  "label": "Calm week, July 2024",
+  "date": "2024-07-22",
+  "summary": "The quietest week for rivers in the test years. The model rated 24 districts LOW, 0 MEDIUM and 0 HIGH; no river went above a score of 10."
+ }
+]

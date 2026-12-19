@@ -1,0 +1,11 @@
+/* Pasar colours for the intro and tour. The app has a light theme only, so the dark-mode values are overridden too. */
+:root {
+  --ob-primary: #1b6b3a;
+  --ob-accent: #e8a020;
+  --ob-panel-a: #1b6b3a;
+  --ob-panel-b: #124d29;
+  --ob-launcher-bg: #124d29;
+}
+@media (prefers-color-scheme: dark) {
+  :root { --ob-card: #ffffff; --ob-ink: #1f2a24; --ob-text: #4b5751; --ob-line: #e5e5e0; --ob-soft: #fafaf7; --ob-pic: #ffffff; }
+}

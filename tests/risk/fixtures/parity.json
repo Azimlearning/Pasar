@@ -1,0 +1,6764 @@
+[
+{
+"district": "kota-belud",
+"date": "2025-07-04",
+"month": 7,
+"features": {
+"rain_next7": 2.9000000000000004,
+"rain_next3": 0.4,
+"rain_max1": 1.7,
+"rain_next7_rel": 0.07370713866346083,
+"rain_past3": 0.8,
+"rain_past7": 0.8999999999999999,
+"rain_past14": 27.400000000000002,
+"rain_past30": 102.99999999999999,
+"rain_past30_rel": 0.6108373215673017,
+"river_pct": 3.1872659176029963,
+"river_change3": -0.11704119850187267,
+"month_high_share": 0.1258,
+"river_size": 1.6033
+},
+"raw": 2.7833499999999916,
+"base": 34.075125,
+"contrib": [
+-2.7282749999999996,
+0.0,
+-0.564875,
+-11.299625000000002,
+-0.16180000000000003,
+-0.9853249999999999,
+-0.286975,
+0.052200000000000024,
+0.298425,
+-15.615525000000005,
+0.0,
+0.0,
+0.0
+],
+"scored": {
+"raw": 2.7833499999999916,
+"score": 3,
+"level": "LOW",
+"base": 34,
+"drivers": [
+{
+"key": "river_now",
+"label": "River level today",
+"value": "higher than 3% of days",
+"points": -16
+},
+{
+"key": "rain_forecast",
+"label": "Rain forecast for the next 7 days",
+"value": "3 mm",
+"points": -14
+},
+{
+"key": "rain_recent",
+"label": "Rain in the past 30 days",
+"value": "103 mm",
+"points": -1
+},
+{
+"key": "local_pattern",
+"label": "Flood history for this month",
+"value": "high on 13% of days in July",
+"points": 0
+}
+]
+}
+},
+{
+"district": "kota-tinggi",
+"date": "2025-11-12",
+"month": 11,
+"features": {
+"rain_next7": 66.3,
+"rain_next3": 35.3,
+"rain_max1": 14.8,
+"rain_next7_rel": 1.3313974854058352,
+"rain_past3": 9.1,
+"rain_past7": 11.1,
+"rain_past14": 60.1,
+"rain_past30": 125.29999999999997,
+"rain_past30_rel": 0.5871134914275806,
+"river_pct": 15.994282991900903,
+"river_change3": -10.420629816277089,
+"month_high_share": 0.3267,
+"river_size": 1.8874
+},
+"raw": 30.9021,
+"base": 34.075125,
+"contrib": [
+1.9314750000000003,
+-0.03454999999999995,
+-3.1163249999999993,
+5.778625,
+-0.3837500000000003,
+0.747725,
+-0.14937499999999995,
+-0.3744249999999999,
+-0.09607499999999991,
+-17.4711,
+0.39895000000000014,
+8.674525,
+0.9212750000000003
+],
+"scored": {
+"raw": 30.9021,
+"score": 31,
+"level": "LOW",
+"base": 34,
+"drivers": [
+{
+"key": "river_now",
+"label": "River level today",
+"value": "higher than 16% of days",
+"points": -17
+},
+{
+"key": "local_pattern",
+"label": "Flood history for this month",
+"value": "high on 33% of days in November",
+"points": 10
+},
+{
+"key": "rain_forecast",
+"label": "Rain forecast for the next 7 days",
+"value": "66 mm",
+"points": 4
+},
+{
+"key": "rain_recent",
+"label": "Rain in the past 30 days",
+"value": "125 mm",
+"points": 0
+}
+]
+}
+},
+{
+"district": "sibu",
+"date": "2023-10-25",
+"month": 10,
+"features": {
+"rain_next7": 33.400000000000006,
+"rain_next3": 17.6,
+"rain_max1": 10.7,
+"rain_next7_rel": 0.5405186713597929,
+"rain_past3": 23.700000000000003,
+"rain_past7": 64.10000000000001,
+"rain_past14": 131.0,
+"rain_past30": 337.09999999999997,
+"rain_past30_rel": 1.272916076654394,
+"river_pct": 55.5,
+"river_change3": 18.875509447943678,
+"month_high_share": 0.071,
+"river_size": 3.5279
+},
+"raw": 25.656100000000006,
+"base": 34.075125,
+"contrib": [
+-1.49715,
+-0.03187500000000014,
+-0.5758,
+-6.430700000000002,
+0.22294999999999998,
+1.4177500000000003,
+0.17254999999999993,
+-0.06172500000000003,
+-0.15057500000000007,
+-1.6341750000000004,
+0.02449999999999992,
+0.15615000000000007,
+-0.03092499999999996
+],
+"scored": {
+"raw": 25.656100000000006,
+"score": 26,
+"level": "LOW",
+"base": 34,
+"drivers": [
+{
+"key": "rain_forecast",
+"label": "Rain forecast for the next 7 days",
+"value": "33 mm",
+"points": -8
+},
+{
+"key": "rain_recent",
+"label": "Rain in the past 30 days",
+"value": "337 mm",
+"points": 2
+},
+{
+"key": "river_now",
+"label": "River level today",
+"value": "higher than 56% of days",
+"points": -2
+},
+{
+"key": "local_pattern",
+"label": "Flood history for this month",
+"value": "high on 7% of days in October",
+"points": 0
+}
+]
+}
+},
+{
+"district": "cameron-highlands",
+"date": "2023-08-30",
+"month": 8,
+"features": {
+"rain_next7": 16.0,
+"rain_next3": 3.9000000000000004,
+"rain_max1": 7.8,
+"rain_next7_rel": 0.3159682451913583,
+"rain_past3": 6.4,
+"rain_past7": 21.900000000000002,
+"rain_past14": 41.89999999999999,
+"rain_past30": 118.69999999999999,
+"rain_past30_rel": 0.5469541977697907,
+"river_pct": 59.0,
+"river_change3": -28.44236913246499,
+"month_high_share": 0.0581,
+"river_size": 1.5119
+},
+"raw": 24.111975,
+"base": 34.075125,
+"contrib": [
+-2.48095,
+-0.092225,
+-0.575825,
+-9.473400000000002,
+-0.16180000000000003,
+-0.9853249999999999,
+-0.286975,
+0.0,
+0.08352500000000003,
+4.065949999999999,
+-0.05612500000000002,
+0.0,
+0.0
+],
+"scored": {
+"raw": 24.111975,
+"score": 24,
+"level": "LOW",
+"base": 34,
+"drivers": [
+{
+"key": "rain_forecast",
+"label": "Rain forecast for the next 7 days",
+"value": "16 mm",
+"points": -13
+},
+{
+"key": "river_now",
+"label": "River level today",
+"value": "higher than 59% of days",
+"points": 4
+},
+{
+"key": "rain_recent",
+"label": "Rain in the past 30 days",
+"value": "119 mm",
+"points": -1
+},
+{
+"key": "local_pattern",
+"label": "Flood history for this month",
+"value": "high on 6% of days in August",
+"points": 0
+}
+]
+}
+},
+{
+"district": "kuantan",
+"date": "2025-11-02",
+"month": 11,
+"features": {
+"rain_next7": 59.9,
+"rain_next3": 33.5,
+"rain_max1": 22.2,
+"rain_next7_rel": 0.9371733974178447,
+"rain_past3": 22.299999999999997,
+"rain_past7": 28.099999999999998,
+"rain_past14": 129.0,
+"rain_past30": 267.09999999999997,
+"rain_past30_rel": 0.9750879806077596,
+"river_pct": 32.619565217391305,
+"river_change3": -14.816149068322979,
+"month_high_share": 0.2633,
+"river_size": 1.5956
+},
+"raw": 28.023650000000007,
+"base": 34.075125,
+"contrib": [
+3.6862249999999994,
+-0.029900000000000038,
+0.7081250000000001,
+-5.211374999999999,
+-0.7864749999999999,
+-0.342175,
+0.14130000000000004,
+0.06817500000000001,
+0.014725000000000054,
+-9.559375,
+0.26275000000000015,
+4.64945,
+0.3470749999999999
+],
+"scored": {
+"raw": 28.023650000000007,
+"score": 28,
+"level": "LOW",
+"base": 34,
+"drivers": [
+{
+"key": "river_now",
+"label": "River level today",
+"value": "higher than 33% of days",
+"points": -9
+},
+{
+"key": "local_pattern",
+"label": "Flood history for this month",
+"value": "high on 26% of days in November",
+"points": 5
+},
+{
+"key": "rain_forecast",
+"label": "Rain forecast for the next 7 days",
+"value": "60 mm",
+"points": -1
+},
+{
+"key": "rain_recent",
+"label": "Rain in the past 30 days",
+"value": "267 mm",
+"points": -1
+}
+]
+}
+},
+{
+"district": "temerloh",
+"date": "2023-10-26",
+"month": 10,
+"features": {
+"rain_next7": 71.5,
+"rain_next3": 37.7,
+"rain_max1": 18.6,
+"rain_next7_rel": 1.686806109305036,
+"rain_past3": 47.8,
+"rain_past7": 124.30000000000001,
+"rain_past14": 213.5,
+"rain_past30": 328.59999999999997,
+"rain_past30_rel": 1.8088538054188548,
+"river_pct": 95.16717698435731,
+"river_change3": -1.0773585319045935,
+"month_high_share": 0.0581,
+"river_size": 2.6751
+},
+"raw": 70.78537499999997,
+"base": 34.075125,
+"contrib": [
+0.24115000000000072,
+-0.47280000000000066,
+-1.1765000000000008,
+8.924274999999998,
+0.0,
+0.13849999999999998,
+-0.020349999999999823,
+0.03202500000000015,
+0.0,
+31.068324999999998,
+0.1458999999999996,
+-2.170275,
+0.0
+],
+"scored": {
+"raw": 70.78537499999997,
+"score": 71,
+"level": "HIGH",
+"base": 34,
+"drivers": [
+{
+"key": "river_now",
+"label": "River level today",
+"value": "higher than 95% of days",
+"points": 31
+},
+{
+"key": "rain_forecast",
+"label": "Rain forecast for the next 7 days",
+"value": "72 mm",
+"points": 8
+},
+{
+"key": "local_pattern",
+"label": "Flood history for this month",
+"value": "high on 6% of days in October",
+"points": -2
+},
+{
+"key": "rain_recent",
+"label": "Rain in the past 30 days",
+"value": "329 mm",
+"points": 0
+}
+]
+}
+},
+{
+"district": "seberang-perai-tengah",
+"date": "2023-07-04",
+"month": 7,
+"features": {
+"rain_next7": 44.599999999999994,
+"rain_next3": 11.0,
+"rain_max1": 22.4,
+"rain_next7_rel": 0.8865706413921145,
+"rain_past3": 57.7,
+"rain_past7": 114.1,
+"rain_past14": 144.5,
+"rain_past30": 199.90000000000003,
+"rain_past30_rel": 0.927188563901335,
+"river_pct": 53.68421052631579,
+"river_change3": -33.21578947368422,
+"month_high_share": 0.0258,
+"river_size": 1.3964
+},
+"raw": 28.216075000000007,
+"base": 34.075125,
+"contrib": [
+-1.3278250000000003,
+-0.09195000000000002,
+0.766975,
+-3.3143000000000002,
+-0.11537499999999996,
+1.38355,
+0.23282499999999998,
+0.00807500000000001,
+-0.12619999999999995,
+-1.770175,
+0.0,
+-1.5152,
+0.010550000000000014
+],
+"scored": {
+"raw": 28.216075000000007,
+"score": 28,
+"level": "LOW",
+"base": 34,
+"drivers": [
+{
+"key": "rain_forecast",
+"label": "Rain forecast for the next 7 days",
+"value": "45 mm",
+"points": -4
+},
+{
+"key": "river_now",
+"label": "River level today",
+"value": "higher than 54% of days",
+"points": -2
+},
+{
+"key": "rain_recent",
+"label": "Rain in the past 30 days",
+"value": "200 mm",
+"points": 1
+},
+{
+"key": "local_pattern",
+"label": "Flood history for this month",
+"value": "high on 3% of days in July",
+"points": -1
+}
+]
+}
+},
+{
+"district": "kota-tinggi",
+"date": "2023-08-30",
+"month": 8,
+"features": {
+"rain_next7": 13.100000000000001,
+"rain_next3": 8.4,
+"rain_max1": 7.0,
+"rain_next7_rel": 0.26306647147536116,
+"rain_past3": 19.8,
+"rain_past7": 44.599999999999994,
+"rain_past14": 174.10000000000002,
+"rain_past30": 277.70000000000005,
+"rain_past30_rel": 1.3012084323179505,
+"river_pct": 70.84001023934468,
+"river_change3": 12.340010239344679,
+"month_high_share": 0.0,
+"river_size": 1.8874
+},
+"raw": 28.7082,
+"base": 34.075125,
+"contrib": [
+-3.1463500000000004,
+0.050249999999999774,
+-1.2532749999999997,
+-10.863924999999998,
+0.24225000000000002,
+0.23472500000000007,
+0.2516999999999999,
+0.0,
+-0.053275,
+9.885325000000002,
+0.38227500000000036,
+-1.0966250000000002,
+0.0
+],
+"scored": {
+"raw": 28.7082,
+"score": 29,
+"level": "LOW",
+"base": 34,
+"drivers": [
+{
+"key": "rain_forecast",
+"label": "Rain forecast for the next 7 days",
+"value": "13 mm",
+"points": -15
+},
+{
+"key": "river_now",
+"label": "River level today",
+"value": "higher than 71% of days",
+"points": 10
+},
+{
+"key": "rain_recent",
+"label": "Rain in the past 30 days",
+"value": "278 mm",
+"points": 1
+},
+{
+"key": "local_pattern",
+"label": "Flood history for this month",
+"value": "high on 0% of days in August",
+"points": -1
+}
+]
+}
+},
+{
+"district": "besut",
+"date": "2024-09-09",
+"month": 9,
+"features": {
+"rain_next7": 41.19999999999999,
+"rain_next3": 22.999999999999996,
+"rain_max1": 17.9,
+"rain_next7_rel": 0.5661409251182435,
+"rain_past3": 41.1,
+"rain_past7": 76.39999999999999,
+"rain_past14": 141.3,
+"rain_past30": 417.6000000000001,
+"rain_past30_rel": 1.338950770473827,
+"river_pct": 62.14592274678112,
+"river_change3": 30.33557791919491,
+"month_high_share": 0.1167,
+"river_size": 1.483
+},
+"raw": 28.242024999999995,
+"base": 34.075125,
+"contrib": [
+-1.3376,
+0.026224999999999988,
+0.80375,
+-7.489724999999997,
+-0.15992499999999987,
+1.4440000000000002,
+0.056074999999999965,
+-0.09392500000000004,
+0.3479749999999999,
+-0.5395000000000006,
+0.02449999999999992,
+1.0850499999999998,
+0.0
+],
+"scored": {
+"raw": 28.242024999999995,
+"score": 28,
+"level": "LOW",
+"base": 34,
+"drivers": [
+{
+"key": "rain_forecast",
+"label": "Rain forecast for the next 7 days",
+"value": "41 mm",
+"points": -8
+},
+{
+"key": "rain_recent",
+"label": "Rain in the past 30 days",
+"value": "418 mm",
+"points": 2
+},
+{
+"key": "river_now",
+"label": "River level today",
+"value": "higher than 62% of days",
+"points": -1
+},
+{
+"key": "local_pattern",
+"label": "Flood history for this month",
+"value": "high on 12% of days in September",
+"points": 1
+}
+]
+}
+},
+{
+"district": "sibu",
+"date": "2023-10-09",
+"month": 10,
+"features": {
+"rain_next7": 55.1,
+"rain_next3": 31.0,
+"rain_max1": 15.0,
+"rain_next7_rel": 0.8916939758061253,
+"rain_past3": 49.199999999999996,
+"rain_past7": 94.1,
+"rain_past14": 184.6,
+"rain_past30": 379.3999999999999,
+"rain_past30_rel": 1.4326441989993386,
+"river_pct": 18.24936515997969,
+"river_change3": -0.2506348400203109,
+"month_high_share": 0.071,
+"river_size": 3.5279
+},
+"raw": 15.193025,
+"base": 34.075125,
+"contrib": [
+1.8639500000000002,
+0.0,
+-0.54545,
+-2.939049999999999,
+0.1762750000000001,
+0.9825250000000001,
+0.06039999999999992,
+0.0,
+0.313125,
+-16.02695,
+-0.28195000000000003,
+-0.6375250000000003,
+-1.8474499999999996
+],
+"scored": {
+"raw": 15.193025,
+"score": 15,
+"level": "LOW",
+"base": 34,
+"drivers": [
+{
+"key": "river_now",
+"label": "River level today",
+"value": "higher than 18% of days",
+"points": -16
+},
+{
+"key": "local_pattern",
+"label": "Flood history for this month",
+"value": "high on 7% of days in October",
+"points": -3
+},
+{
+"key": "rain_forecast",
+"label": "Rain forecast for the next 7 days",
+"value": "55 mm",
+"points": -2
+},
+{
+"key": "rain_recent",
+"label": "Rain in the past 30 days",
+"value": "379 mm",
+"points": 2
+}
+]
+}
+},
+{
+"district": "seremban",
+"date": "2023-08-11",
+"month": 8,
+"features": {
+"rain_next7": 194.7,
+"rain_next3": 46.8,
+"rain_max1": 106.2,
+"rain_next7_rel": 3.6902187407010087,
+"rain_past3": 40.5,
+"rain_past7": 56.6,
+"rain_past14": 90.79999999999998,
+"rain_past30": 174.3,
+"rain_past30_rel": 0.7708330569302005,
+"river_pct": 69.87499999999999,
+"river_change3": 16.499999999999986,
+"month_high_share": 0.0,
+"river_size": 1.0506
+},
+"raw": 49.606049999999975,
+"base": 34.075125,
+"contrib": [
+4.355975,
+0.0,
+1.7610999999999997,
+18.753224999999993,
+0.0,
+0.16065000000000004,
+0.14407500000000012,
+0.7730499999999996,
+0.6167499999999997,
+4.8827750000000005,
+-0.0913499999999999,
+-15.825325000000001,
+0.0
+],
+"scored": {
+"raw": 49.606049999999975,
+"score": 50,
+"level": "MEDIUM",
+"base": 34,
+"drivers": [
+{
+"key": "rain_forecast",
+"label": "Rain forecast for the next 7 days",
+"value": "195 mm",
+"points": 25
+},
+{
+"key": "local_pattern",
+"label": "Flood history for this month",
+"value": "high on 0% of days in August",
+"points": -16
+},
+{
+"key": "river_now",
+"label": "River level today",
+"value": "higher than 70% of days",
+"points": 5
+},
+{
+"key": "rain_recent",
+"label": "Rain in the past 30 days",
+"value": "174 mm",
+"points": 2
+}
+]
+}
+},
+{
+"district": "hulu-terengganu",
+"date": "2024-01-28",
+"month": 1,
+"features": {
+"rain_next7": 38.5,
+"rain_next3": 20.0,
+"rain_max1": 14.5,
+"rain_next7_rel": 0.6614313374141642,
+"rain_past3": 56.0,
+"rain_past7": 177.89999999999998,
+"rain_past14": 260.8,
+"rain_past30": 439.9,
+"rain_past30_rel": 1.7634160322938839,
+"river_pct": 98.26881660610134,
+"river_change3": -1.439257073664237,
+"month_high_share": 0.1613,
+"river_size": 1.7473
+},
+"raw": 80.69815000000001,
+"base": 34.075125,
+"contrib": [
+-1.1063499999999995,
+-0.6983749999999997,
+-1.3294500000000007,
+-5.374525,
+0.24225000000000002,
+1.5182000000000002,
+0.5313749999999997,
+0.074775,
+0.16482500000000008,
+53.00647500000001,
+-1.3431250000000008,
+0.9369500000000002,
+0.0
+],
+"scored": {
+"raw": 80.69815000000001,
+"score": 81,
+"level": "HIGH",
+"base": 34,
+"drivers": [
+{
+"key": "river_now",
+"label": "River level today",
+"value": "higher than 98% of days",
+"points": 52
+},
+{
+"key": "rain_forecast",
+"label": "Rain forecast for the next 7 days",
+"value": "39 mm",
+"points": -9
+},
+{
+"key": "rain_recent",
+"label": "Rain in the past 30 days",
+"value": "440 mm",
+"points": 3
+},
+{
+"key": "local_pattern",
+"label": "Flood history for this month",
+"value": "high on 16% of days in January",
+"points": 1
+}
+]
+}
+},
+{
+"district": "baling",
+"date": "2023-03-27",
+"month": 3,
+"features": {
+"rain_next7": 28.0,
+"rain_next3": 13.1,
+"rain_max1": 14.0,
+"rain_next7_rel": 0.4992386610419111,
+"rain_past3": 5.8,
+"rain_past7": 41.3,
+"rain_past14": 48.0,
+"rain_past30": 79.49999999999999,
+"rain_past30_rel": 0.33074561294026605,
+"river_pct": 52.21153846153846,
+"river_change3": -16.28846153846154,
+"month_high_share": 0.0581,
+"river_size": 1.1509
+},
+"raw": 24.967875,
+"base": 34.075125,
+"contrib": [
+-1.5739499999999997,
+0.026224999999999988,
+-0.43,
+-7.671050000000003,
+-0.16180000000000003,
+-0.6306499999999999,
+0.20540000000000003,
+-0.012399999999999967,
+-0.25732500000000014,
+1.4912499999999997,
+-0.050225000000000006,
+-0.01587500000000004,
+-0.02684999999999995
+],
+"scored": {
+"raw": 24.967875,
+"score": 25,
+"level": "LOW",
+"base": 34,
+"drivers": [
+{
+"key": "rain_forecast",
+"label": "Rain forecast for the next 7 days",
+"value": "28 mm",
+"points": -10
+},
+{
+"key": "river_now",
+"label": "River level today",
+"value": "higher than 52% of days",
+"points": 2
+},
+{
+"key": "rain_recent",
+"label": "Rain in the past 30 days",
+"value": "79 mm",
+"points": -1
+},
+{
+"key": "local_pattern",
+"label": "Flood history for this month",
+"value": "high on 6% of days in March",
+"points": 0
+}
+]
+}
+},
+{
+"district": "pasir-mas",
+"date": "2025-12-13",
+"month": 12,
+"features": {
+"rain_next7": 143.6,
+"rain_next3": 65.80000000000001,
+"rain_max1": 37.7,
+"rain_next7_rel": 2.4851341903238984,
+"rain_past3": 20.0,
+"rain_past7": 32.9,
+"rain_past14": 62.499999999999986,
+"rain_past30": 579.4,
+"rain_past30_rel": 2.3396488507696533,
+"river_pct": 30.840194170091078,
+"river_change3": -9.301614403015204,
+"month_high_share": 0.3894,
+"river_size": 2.5393
+},
+"raw": 57.590349999999994,
+"base": 34.075125,
+"contrib": [
+6.018475000000001,
+-0.40084999999999926,
+-0.9347249999999999,
+21.698149999999995,
+0.7778250000000002,
+0.3110250000000002,
+0.1168750000000001,
+-0.3063500000000001,
+-0.6410000000000002,
+-14.979525,
+0.06972500000000022,
+11.6622,
+0.12339999999999982
+],
+"scored": {
+"raw": 57.590349999999994,
+"score": 58,
+"level": "MEDIUM",
+"base": 34,
+"drivers": [
+{
+"key": "rain_forecast",
+"label": "Rain forecast for the next 7 days",
+"value": "144 mm",
+"points": 27
+},
+{
+"key": "river_now",
+"label": "River level today",
+"value": "higher than 31% of days",
+"points": -15
+},
+{
+"key": "local_pattern",
+"label": "Flood history for this month",
+"value": "high on 39% of days in December",
+"points": 12
+},
+{
+"key": "rain_recent",
+"label": "Rain in the past 30 days",
+"value": "579 mm",
+"points": 0
+}
+]
+}
+},
+{
+"district": "kota-tinggi",
+"date": "2023-07-27",
+"month": 7,
+"features": {
+"rain_next7": 20.5,
+"rain_next3": 5.5,
+"rain_max1": 7.7,
+"rain_next7_rel": 0.4116689057438857,
+"rain_past3": 7.3999999999999995,
+"rain_past7": 61.39999999999999,
+"rain_past14": 165.4,
+"rain_past30": 316.6000000000001,
+"rain_past30_rel": 1.4834806974139834,
+"river_pct": 29.75,
+"river_change3": -13.918753009147807,
+"month_high_share": 0.0,
+"river_size": 1.8874
+},
+"raw": 14.460200000000002,
+"base": 34.075125,
+"contrib": [
+-2.1469,
+-0.014025,
+-0.5787,
+-7.772525000000002,
+-0.16180000000000003,
+1.488925,
+0.42210000000000003,
+0.0,
+0.506,
+-11.037124999999996,
+-0.024224999999999986,
+-0.3100250000000001,
+0.013375000000000003
+],
+"scored": {
+"raw": 14.460200000000002,
+"score": 14,
+"level": "LOW",
+"base": 34,
+"drivers": [
+{
+"key": "rain_forecast",
+"label": "Rain forecast for the next 7 days",
+"value": "21 mm",
+"points": -11
+},
+{
+"key": "river_now",
+"label": "River level today",
+"value": "higher than 30% of days",
+"points": -11
+},
+{
+"key": "rain_recent",
+"label": "Rain in the past 30 days",
+"value": "317 mm",
+"points": 2
+},
+{
+"key": "local_pattern",
+"label": "Flood history for this month",
+"value": "high on 0% of days in July",
+"points": 0
+}
+]
+}
+},
+{
+"district": "kuantan",
+"date": "2025-06-10",
+"month": 6,
+"features": {
+"rain_next7": 26.3,
+"rain_next3": 5.0,
+"rain_max1": 14.7,
+"rain_next7_rel": 0.4114801394338784,
+"rain_past3": 2.3,
+"rain_past7": 51.300000000000004,
+"rain_past14": 122.30000000000001,
+"rain_past30": 309.3999999999999,
+"rain_past30_rel": 1.1295103751405495,
+"river_pct": 44.702380952380956,
+"river_change3": -27.492063492063487,
+"month_high_share": 0.0,
+"river_size": 1.5956
+},
+"raw": 20.120200000000004,
+"base": 34.075125,
+"contrib": [
+-1.2685999999999997,
+-0.014025,
+-0.26865000000000006,
+-8.6611,
+-0.14312500000000003,
+1.4577500000000003,
+0.32022499999999987,
+0.0,
+0.00609999999999995,
+-5.1940500000000025,
+0.05724999999999998,
+-0.24669999999999986,
+0.0
+],
+"scored": {
+"raw": 20.120200000000004,
+"score": 20,
+"level": "LOW",
+"base": 34,
+"drivers": [
+{
+"key": "rain_forecast",
+"label": "Rain forecast for the next 7 days",
+"value": "26 mm",
+"points": -10
+},
+{
+"key": "river_now",
+"label": "River level today",
+"value": "higher than 45% of days",
+"points": -5
+},
+{
+"key": "rain_recent",
+"label": "Rain in the past 30 days",
+"value": "309 mm",
+"points": 1
+},
+{
+"key": "local_pattern",
+"label": "Flood history for this month",
+"value": "high on 0% of days in June",
+"points": 0
+}
+]
+}
+},
+{
+"district": "kinta",
+"date": "2024-06-10",
+"month": 6,
+"features": {
+"rain_next7": 66.0,
+"rain_next3": 20.6,
+"rain_max1": 17.0,
+"rain_next7_rel": 1.1920264268646634,
+"rain_past3": 16.5,
+"rain_past7": 94.1,
+"rain_past14": 217.4,
+"rain_past30": 468.6,
+"rain_past30_rel": 1.9747904471724593,
+"river_pct": 32.525222551928785,
+"river_change3": -23.709915764728073,
+"month_high_share": 0.06,
+"river_size": 1.4819
+},
+"raw": 27.06330000000001,
+"base": 34.075125,
+"contrib": [
+1.9017750000000013,
+-0.19595,
+0.5736999999999999,
+6.8780500000000035,
+-0.0264249999999997,
+-0.25850000000000006,
+-0.19377499999999995,
+0.07044999999999994,
+-0.052674999999999986,
+-13.087074999999999,
+0.4764749999999999,
+-3.958574999999999,
+0.8607000000000001
+],
+"scored": {
+"raw": 27.06330000000001,
+"score": 27,
+"level": "LOW",
+"base": 34,
+"drivers": [
+{
+"key": "river_now",
+"label": "River level today",
+"value": "higher than 33% of days",
+"points": -13
+},
+{
+"key": "rain_forecast",
+"label": "Rain forecast for the next 7 days",
+"value": "66 mm",
+"points": 9
+},
+{
+"key": "local_pattern",
+"label": "Flood history for this month",
+"value": "high on 6% of days in June",
+"points": -3
+},
+{
+"key": "rain_recent",
+"label": "Rain in the past 30 days",
+"value": "469 mm",
+"points": 0
+}
+]
+}
+},
+{
+"district": "kuala-krai",
+"date": "2023-12-06",
+"month": 12,
+"features": {
+"rain_next7": 70.5,
+"rain_next3": 30.7,
+"rain_max1": 22.9,
+"rain_next7_rel": 1.2162239094094327,
+"rain_past3": 62.8,
+"rain_past7": 116.49999999999999,
+"rain_past14": 249.60000000000002,
+"rain_past30": 490.9000000000001,
+"rain_past30_rel": 1.9760332009000634,
+"river_pct": 88.08499147242752,
+"river_change3": -0.20679363274587104,
+"month_high_share": 0.3597,
+"river_size": 2.4746
+},
+"raw": 57.592575,
+"base": 34.075125,
+"contrib": [
+0.9099499999999999,
+0.25547499999999984,
+0.5112999999999998,
+1.7445,
+-0.031324999999999825,
+-0.4359999999999996,
+-0.08677500000000009,
+-0.18002500000000002,
+-0.07550000000000008,
+18.2631,
+-0.04149999999999974,
+2.7280749999999996,
+-0.043825
+],
+"scored": {
+"raw": 57.592575,
+"score": 58,
+"level": "MEDIUM",
+"base": 34,
+"drivers": [
+{
+"key": "river_now",
+"label": "River level today",
+"value": "higher than 88% of days",
+"points": 18
+},
+{
+"key": "rain_forecast",
+"label": "Rain forecast for the next 7 days",
+"value": "71 mm",
+"points": 4
+},
+{
+"key": "local_pattern",
+"label": "Flood history for this month",
+"value": "high on 36% of days in December",
+"points": 3
+},
+{
+"key": "rain_recent",
+"label": "Rain in the past 30 days",
+"value": "491 mm",
+"points": -1
+}
+]
+}
+},
+{
+"district": "hulu-terengganu",
+"date": "2024-08-26",
+"month": 8,
+"features": {
+"rain_next7": 39.199999999999996,
+"rain_next3": 21.2,
+"rain_max1": 11.0,
+"rain_next7_rel": 0.6734573617307853,
+"rain_past3": 55.3,
+"rain_past7": 106.0,
+"rain_past14": 147.0,
+"rain_past30": 299.59999999999997,
+"rain_past30_rel": 1.200998961753234,
+"river_pct": 87.5,
+"river_change3": 6.775984711752841,
+"month_high_share": 0.0258,
+"river_size": 1.7473
+},
+"raw": 45.649474999999995,
+"base": 34.075125,
+"contrib": [
+-1.5285499999999996,
+0.8780499999999994,
+-0.996675,
+-8.217975,
+-0.29482500000000006,
+1.199025,
+0.23984999999999984,
+0.08129999999999989,
+-0.10082500000000003,
+21.299975000000003,
+0.4056750000000001,
+-1.3674000000000002,
+-0.023274999999999935
+],
+"scored": {
+"raw": 45.649474999999995,
+"score": 46,
+"level": "MEDIUM",
+"base": 34,
+"drivers": [
+{
+"key": "river_now",
+"label": "River level today",
+"value": "higher than 88% of days",
+"points": 22
+},
+{
+"key": "rain_forecast",
+"label": "Rain forecast for the next 7 days",
+"value": "39 mm",
+"points": -10
+},
+{
+"key": "rain_recent",
+"label": "Rain in the past 30 days",
+"value": "300 mm",
+"points": 1
+},
+{
+"key": "local_pattern",
+"label": "Flood history for this month",
+"value": "high on 3% of days in August",
+"points": -1
+}
+]
+}
+},
+{
+"district": "hulu-terengganu",
+"date": "2025-03-21",
+"month": 3,
+"features": {
+"rain_next7": 53.99999999999999,
+"rain_next3": 46.4,
+"rain_max1": 22.5,
+"rain_next7_rel": 0.9277218758536327,
+"rain_past3": 15.700000000000001,
+"rain_past7": 22.6,
+"rain_past14": 88.9,
+"rain_past30": 210.9,
+"rain_past30_rel": 0.8454295094584682,
+"river_pct": 16.423076923076923,
+"river_change3": -3.73076923076923,
+"month_high_share": 0.0097,
+"river_size": 1.7473
+},
+"raw": 16.520175,
+"base": 34.075125,
+"contrib": [
+1.9786000000000006,
+-0.057399999999999986,
+0.602525,
+-3.2648749999999986,
+-0.06597499999999994,
+-0.9276750000000001,
+-0.362625,
+0.0,
+0.07784999999999993,
+-13.386524999999997,
+-0.02299999999999991,
+-1.5190250000000003,
+-0.6068249999999998
+],
+"scored": {
+"raw": 16.520175,
+"score": 17,
+"level": "LOW",
+"base": 34,
+"drivers": [
+{
+"key": "river_now",
+"label": "River level today",
+"value": "higher than 16% of days",
+"points": -13
+},
+{
+"key": "local_pattern",
+"label": "Flood history for this month",
+"value": "high on 1% of days in March",
+"points": -2
+},
+{
+"key": "rain_forecast",
+"label": "Rain forecast for the next 7 days",
+"value": "54 mm",
+"points": -1
+},
+{
+"key": "rain_recent",
+"label": "Rain in the past 30 days",
+"value": "211 mm",
+"points": -1
+}
+]
+}
+},
+{
+"district": "sibu",
+"date": "2025-07-07",
+"month": 7,
+"features": {
+"rain_next7": 20.099999999999994,
+"rain_next3": 14.899999999999999,
+"rain_max1": 7.8,
+"rain_next7_rel": 0.3252821944410728,
+"rain_past3": 3.0,
+"rain_past7": 4.4,
+"rain_past14": 27.099999999999998,
+"rain_past30": 65.4,
+"rain_past30_rel": 0.24695553667516282,
+"river_pct": 5.381285709318902,
+"river_change3": -2.0466653368713867,
+"month_high_share": 0.0,
+"river_size": 3.5279
+},
+"raw": 5.939924999999997,
+"base": 34.075125,
+"contrib": [
+-1.950325,
+0.0,
+-0.43242499999999995,
+-8.025024999999998,
+-0.16180000000000003,
+-0.9853249999999999,
+-0.286975,
+0.013125000000000008,
+-0.22432500000000002,
+-15.878675000000007,
+-0.022924999999999973,
+-0.18052500000000002,
+0.0
+],
+"scored": {
+"raw": 5.939924999999997,
+"score": 6,
+"level": "LOW",
+"base": 34,
+"drivers": [
+{
+"key": "river_now",
+"label": "River level today",
+"value": "higher than 5% of days",
+"points": -16
+},
+{
+"key": "rain_forecast",
+"label": "Rain forecast for the next 7 days",
+"value": "20 mm",
+"points": -10
+},
+{
+"key": "rain_recent",
+"label": "Rain in the past 30 days",
+"value": "65 mm",
+"points": -2
+},
+{
+"key": "local_pattern",
+"label": "Flood history for this month",
+"value": "high on 0% of days in July",
+"points": 0
+}
+]
+}
+},
+{
+"district": "hulu-terengganu",
+"date": "2025-10-24",
+"month": 10,
+"features": {
+"rain_next7": 34.2,
+"rain_next3": 29.1,
+"rain_max1": 15.3,
+"rain_next7_rel": 0.5875571880406342,
+"rain_past3": 11.5,
+"rain_past7": 68.5,
+"rain_past14": 146.29999999999998,
+"rain_past30": 265.7,
+"rain_past30_rel": 1.0651048869754147,
+"river_pct": 49.16447368421053,
+"river_change3": -16.75362976406533,
+"month_high_share": 0.1548,
+"river_size": 1.7473
+},
+"raw": 24.955324999999995,
+"base": 34.075125,
+"contrib": [
+-1.8201749999999997,
+0.026224999999999988,
+-0.3128749999999999,
+-6.539150000000001,
+-0.12420000000000009,
+1.3553500000000007,
+0.15500000000000008,
+-0.11260000000000003,
+-0.0198500000000001,
+-2.9254750000000023,
+-0.050225000000000006,
+1.3158250000000002,
+-0.06764999999999999
+],
+"scored": {
+"raw": 24.955324999999995,
+"score": 25,
+"level": "LOW",
+"base": 34,
+"drivers": [
+{
+"key": "rain_forecast",
+"label": "Rain forecast for the next 7 days",
+"value": "34 mm",
+"points": -8
+},
+{
+"key": "river_now",
+"label": "River level today",
+"value": "higher than 49% of days",
+"points": -3
+},
+{
+"key": "rain_recent",
+"label": "Rain in the past 30 days",
+"value": "266 mm",
+"points": 1
+},
+{
+"key": "local_pattern",
+"label": "Flood history for this month",
+"value": "high on 15% of days in October",
+"points": 1
+}
+]
+}
+},
+{
+"district": "segamat",
+"date": "2024-12-25",
+"month": 12,
+"features": {
+"rain_next7": 42.599999999999994,
+"rain_next3": 4.6,
+"rain_max1": 19.9,
+"rain_next7_rel": 0.9696649648211924,
+"rain_past3": 53.400000000000006,
+"rain_past7": 95.19999999999999,
+"rain_past14": 155.89999999999998,
+"rain_past30": 332.0,
+"rain_past30_rel": 1.7633031128673329,
+"river_pct": 91.5,
+"river_change3": -2.355932203389841,
+"month_high_share": 0.3003,
+"river_size": 1.0641
+},
+"raw": 53.26032500000002,
+"base": 34.075125,
+"contrib": [
+-0.5102249999999993,
+-3.748700000000001,
+0.31512499999999954,
+-5.447000000000001,
+0.0,
+1.4690500000000004,
+0.08942499999999995,
+-0.18974999999999992,
+0.23527500000000004,
+25.596225000000015,
+0.14647499999999986,
+1.2292999999999998,
+0.0
+],
+"scored": {
+"raw": 53.26032500000002,
+"score": 53,
+"level": "MEDIUM",
+"base": 34,
+"drivers": [
+{
+"key": "river_now",
+"label": "River level today",
+"value": "higher than 92% of days",
+"points": 26
+},
+{
+"key": "rain_forecast",
+"label": "Rain forecast for the next 7 days",
+"value": "43 mm",
+"points": -9
+},
+{
+"key": "rain_recent",
+"label": "Rain in the past 30 days",
+"value": "332 mm",
+"points": 1
+},
+{
+"key": "local_pattern",
+"label": "Flood history for this month",
+"value": "high on 30% of days in December",
+"points": 1
+}
+]
+}
+},
+{
+"district": "kuala-selangor",
+"date": "2025-01-04",
+"month": 1,
+"features": {
+"rain_next7": 56.5,
+"rain_next3": 23.4,
+"rain_max1": 24.0,
+"rain_next7_rel": 1.156978422864351,
+"rain_past3": 13.799999999999999,
+"rain_past7": 41.39999999999999,
+"rain_past14": 126.60000000000001,
+"rain_past30": 344.99999999999994,
+"rain_past30_rel": 1.6484382839040748,
+"river_pct": 74.9,
+"river_change3": -17.128744326777607,
+"month_high_share": 0.129,
+"river_size": 1.7229
+},
+"raw": 45.26955,
+"base": 34.075125,
+"contrib": [
+-1.5311499999999993,
+-0.4638499999999997,
+1.4464999999999995,
+1.3456250000000005,
+-0.128125,
+0.6807500000000001,
+-0.31335000000000013,
+-0.5426250000000001,
+0.09142500000000027,
+6.912749999999997,
+0.2105500000000001,
+4.646225000000001,
+-1.1603000000000003
+],
+"scored": {
+"raw": 45.26955,
+"score": 45,
+"level": "MEDIUM",
+"base": 34,
+"drivers": [
+{
+"key": "river_now",
+"label": "River level today",
+"value": "higher than 75% of days",
+"points": 7
+},
+{
+"key": "local_pattern",
+"label": "Flood history for this month",
+"value": "high on 13% of days in January",
+"points": 3
+},
+{
+"key": "rain_forecast",
+"label": "Rain forecast for the next 7 days",
+"value": "57 mm",
+"points": 1
+},
+{
+"key": "rain_recent",
+"label": "Rain in the past 30 days",
+"value": "345 mm",
+"points": 0
+}
+]
+}
+},
+{
+"district": "hulu-terengganu",
+"date": "2025-09-22",
+"month": 9,
+"features": {
+"rain_next7": 16.599999999999998,
+"rain_next3": 1.1,
+"rain_max1": 8.2,
+"rain_next7_rel": 0.28518857665130193,
+"rain_past3": 4.0,
+"rain_past7": 27.900000000000002,
+"rain_past14": 95.89999999999999,
+"rain_past30": 214.7,
+"rain_past30_rel": 0.8606624735928549,
+"river_pct": 42.2298710352039,
+"river_change3": -32.36930251851511,
+"month_high_share": 0.0167,
+"river_size": 1.7473
+},
+"raw": 18.732324999999996,
+"base": 34.075125,
+"contrib": [
+-2.4411249999999995,
+-0.065625,
+-0.6779000000000001,
+-9.43085,
+-0.16180000000000003,
+-1.0312000000000001,
+0.024700000000000034,
+0.0,
+0.10490000000000003,
+-1.6418000000000013,
+0.0,
+-0.02210000000000001,
+0.0
+],
+"scored": {
+"raw": 18.732324999999996,
+"score": 19,
+"level": "LOW",
+"base": 34,
+"drivers": [
+{
+"key": "rain_forecast",
+"label": "Rain forecast for the next 7 days",
+"value": "17 mm",
+"points": -12
+},
+{
+"key": "river_now",
+"label": "River level today",
+"value": "higher than 42% of days",
+"points": -2
+},
+{
+"key": "rain_recent",
+"label": "Rain in the past 30 days",
+"value": "215 mm",
+"points": -1
+},
+{
+"key": "local_pattern",
+"label": "Flood history for this month",
+"value": "high on 2% of days in September",
+"points": 0
+}
+]
+}
+},
+{
+"district": "pasir-mas",
+"date": "2024-10-22",
+"month": 10,
+"features": {
+"rain_next7": 18.799999999999997,
+"rain_next3": 0.7,
+"rain_max1": 7.8,
+"rain_next7_rel": 0.3253518299309839,
+"rain_past3": 5.5,
+"rain_past7": 51.800000000000004,
+"rain_past14": 135.20000000000002,
+"rain_past30": 311.4999999999999,
+"rain_past30_rel": 1.2578540162491314,
+"river_pct": 79.86675639300135,
+"river_change3": -2.813683460380858,
+"month_high_share": 0.1806,
+"river_size": 2.5393
+},
+"raw": 32.76252500000001,
+"base": 34.075125,
+"contrib": [
+-3.2816249999999996,
+-0.6278500000000005,
+-0.7768499999999999,
+-10.963524999999995,
+-0.16180000000000003,
+1.4372750000000003,
+0.22729999999999978,
+-0.0552249999999999,
+-0.053275,
+11.7111,
+0.37785000000000046,
+0.8540250000000003,
+0.0
+],
+"scored": {
+"raw": 32.76252500000001,
+"score": 33,
+"level": "LOW",
+"base": 34,
+"drivers": [
+{
+"key": "rain_forecast",
+"label": "Rain forecast for the next 7 days",
+"value": "19 mm",
+"points": -16
+},
+{
+"key": "river_now",
+"label": "River level today",
+"value": "higher than 80% of days",
+"points": 12
+},
+{
+"key": "rain_recent",
+"label": "Rain in the past 30 days",
+"value": "311 mm",
+"points": 2
+},
+{
+"key": "local_pattern",
+"label": "Flood history for this month",
+"value": "high on 18% of days in October",
+"points": 1
+}
+]
+}
+},
+{
+"district": "kota-tinggi",
+"date": "2023-08-02",
+"month": 8,
+"features": {
+"rain_next7": 50.3,
+"rain_next3": 40.599999999999994,
+"rain_max1": 20.7,
+"rain_next7_rel": 1.0100949248252415,
+"rain_past3": 7.3,
+"rain_past7": 19.4,
+"rain_past14": 98.9,
+"rain_past30": 298.4,
+"rain_past30_rel": 1.398201642793217,
+"river_pct": 13.772334746428008,
+"river_change3": -6.994244137938761,
+"month_high_share": 0.0,
+"river_size": 1.8874
+},
+"raw": 17.33317499999999,
+"base": 34.075125,
+"contrib": [
+-0.9230249999999998,
+-0.09254999999999987,
+0.602525,
+1.9127750000000006,
+0.058575,
+-0.7501499999999999,
+-0.21917499999999998,
+0.0,
+0.06544999999999997,
+-14.158500000000007,
+-0.10754999999999995,
+-2.3484749999999996,
+-0.7818500000000003
+],
+"scored": {
+"raw": 17.33317499999999,
+"score": 17,
+"level": "LOW",
+"base": 34,
+"drivers": [
+{
+"key": "river_now",
+"label": "River level today",
+"value": "higher than 14% of days",
+"points": -14
+},
+{
+"key": "local_pattern",
+"label": "Flood history for this month",
+"value": "high on 0% of days in August",
+"points": -3
+},
+{
+"key": "rain_forecast",
+"label": "Rain forecast for the next 7 days",
+"value": "50 mm",
+"points": 1
+},
+{
+"key": "rain_recent",
+"label": "Rain in the past 30 days",
+"value": "298 mm",
+"points": -1
+}
+]
+}
+},
+{
+"district": "kota-setar",
+"date": "2023-06-13",
+"month": 6,
+"features": {
+"rain_next7": 45.400000000000006,
+"rain_next3": 13.8,
+"rain_max1": 19.6,
+"rain_next7_rel": 0.8969566694852972,
+"rain_past3": 21.9,
+"rain_past7": 26.700000000000003,
+"rain_past14": 99.2,
+"rain_past30": 325.7,
+"rain_past30_rel": 1.5014475115708728,
+"river_pct": 29.8619957537155,
+"river_change3": 1.7466111383308842,
+"month_high_share": 0.0,
+"river_size": 1.4973
+},
+"raw": 21.493225000000006,
+"base": 34.075125,
+"contrib": [
+-0.9691749999999999,
+-0.08022499999999999,
+0.6712499999999999,
+-1.6537250000000003,
+-0.05412499999999998,
+-0.8467999999999998,
+-0.25707499999999994,
+-0.030525000000000004,
+0.1205499999999999,
+-8.290174999999998,
+-0.06077500000000002,
+-1.5826249999999997,
+0.45152500000000007
+],
+"scored": {
+"raw": 21.493225000000006,
+"score": 21,
+"level": "LOW",
+"base": 34,
+"drivers": [
+{
+"key": "river_now",
+"label": "River level today",
+"value": "higher than 30% of days",
+"points": -9
+},
+{
+"key": "rain_forecast",
+"label": "Rain forecast for the next 7 days",
+"value": "45 mm",
+"points": -2
+},
+{
+"key": "rain_recent",
+"label": "Rain in the past 30 days",
+"value": "326 mm",
+"points": -1
+},
+{
+"key": "local_pattern",
+"label": "Flood history for this month",
+"value": "high on 0% of days in June",
+"points": -1
+}
+]
+}
+},
+{
+"district": "batu-pahat",
+"date": "2023-05-11",
+"month": 5,
+"features": {
+"rain_next7": 37.0,
+"rain_next3": 13.8,
+"rain_max1": 8.8,
+"rain_next7_rel": 0.6975078233985598,
+"rain_past3": 0.4,
+"rain_past7": 33.50000000000001,
+"rain_past14": 92.10000000000002,
+"rain_past30": 170.20000000000002,
+"rain_past30_rel": 0.7486583971144541,
+"river_pct": 18.176524953789283,
+"river_change3": -17.009372482108155,
+"month_high_share": 0.0,
+"river_size": 1.7686
+},
+"raw": 15.015924999999996,
+"base": 34.075125,
+"contrib": [
+-1.0247249999999997,
+0.0,
+-0.54545,
+-3.1128500000000003,
+-0.08312500000000007,
+-1.2632999999999999,
+-0.1762,
+0.0,
+0.1886999999999998,
+-11.493325000000002,
+-0.050224999999999964,
+-1.3892749999999998,
+-0.10942500000000002
+],
+"scored": {
+"raw": 15.015924999999996,
+"score": 15,
+"level": "LOW",
+"base": 34,
+"drivers": [
+{
+"key": "river_now",
+"label": "River level today",
+"value": "higher than 18% of days",
+"points": -12
+},
+{
+"key": "rain_forecast",
+"label": "Rain forecast for the next 7 days",
+"value": "37 mm",
+"points": -5
+},
+{
+"key": "rain_recent",
+"label": "Rain in the past 30 days",
+"value": "170 mm",
+"points": -1
+},
+{
+"key": "local_pattern",
+"label": "Flood history for this month",
+"value": "high on 0% of days in May",
+"points": -1
+}
+]
+}
+},
+{
+"district": "kota-bharu",
+"date": "2023-04-28",
+"month": 4,
+"features": {
+"rain_next7": 59.800000000000004,
+"rain_next3": 24.9,
+"rain_max1": 15.5,
+"rain_next7_rel": 0.9408432976714916,
+"rain_past3": 5.800000000000001,
+"rain_past7": 19.5,
+"rain_past14": 59.50000000000001,
+"rain_past30": 103.19999999999999,
+"rain_past30_rel": 0.3788546255506608,
+"river_pct": 20.5,
+"river_change3": -25.228386179488496,
+"month_high_share": 0.02,
+"river_size": 2.5398
+},
+"raw": 19.927500000000006,
+"base": 34.075125,
+"contrib": [
+3.3477000000000006,
+-0.047275000000000046,
+-0.54545,
+-2.7282,
+-0.07632500000000002,
+-0.5201,
+-0.2820999999999999,
+0.11425,
+-0.2087250000000001,
+-11.718274999999998,
+0.2466,
+-1.4550500000000004,
+-0.2746749999999999
+],
+"scored": {
+"raw": 19.927500000000006,
+"score": 20,
+"level": "LOW",
+"base": 34,
+"drivers": [
+{
+"key": "river_now",
+"label": "River level today",
+"value": "higher than 21% of days",
+"points": -11
+},
+{
+"key": "local_pattern",
+"label": "Flood history for this month",
+"value": "high on 2% of days in April",
+"points": -2
+},
+{
+"key": "rain_recent",
+"label": "Rain in the past 30 days",
+"value": "103 mm",
+"points": -1
+},
+{
+"key": "rain_forecast",
+"label": "Rain forecast for the next 7 days",
+"value": "60 mm",
+"points": 0
+}
+]
+}
+},
+{
+"district": "beaufort",
+"date": "2024-08-27",
+"month": 8,
+"features": {
+"rain_next7": 49.199999999999996,
+"rain_next3": 25.7,
+"rain_max1": 18.7,
+"rain_next7_rel": 0.8572683110420339,
+"rain_past3": 19.2,
+"rain_past7": 95.50000000000001,
+"rain_past14": 186.09999999999997,
+"rain_past30": 374.9,
+"rain_past30_rel": 1.5242067944902504,
+"river_pct": 95.6651957583808,
+"river_change3": 49.76542885861391,
+"month_high_share": 0.129,
+"river_size": 2.6119
+},
+"raw": 67.02345,
+"base": 34.075125,
+"contrib": [
+-0.9207499999999991,
+0.691749999999999,
+-0.04175000000000022,
+-6.562275000000001,
+0.0,
+1.5784250000000004,
+0.0673,
+0.0,
+0.23527500000000004,
+37.12145,
+0.5062999999999999,
+0.2725999999999999,
+0.0
+],
+"scored": {
+"raw": 67.02345,
+"score": 67,
+"level": "HIGH",
+"base": 34,
+"drivers": [
+{
+"key": "river_now",
+"label": "River level today",
+"value": "higher than 96% of days",
+"points": 38
+},
+{
+"key": "rain_forecast",
+"label": "Rain forecast for the next 7 days",
+"value": "49 mm",
+"points": -7
+},
+{
+"key": "rain_recent",
+"label": "Rain in the past 30 days",
+"value": "375 mm",
+"points": 2
+},
+{
+"key": "local_pattern",
+"label": "Flood history for this month",
+"value": "high on 13% of days in August",
+"points": 0
+}
+]
+}
+},
+{
+"district": "segamat",
+"date": "2024-10-06",
+"month": 10,
+"features": {
+"rain_next7": 62.89999999999999,
+"rain_next3": 20.4,
+"rain_max1": 19.9,
+"rain_next7_rel": 1.4317353588557042,
+"rain_past3": 41.599999999999994,
+"rain_past7": 55.3,
+"rain_past14": 88.40000000000002,
+"rain_past30": 220.49999999999994,
+"rain_past30_rel": 1.1711094469495384,
+"river_pct": 92.88826815642459,
+"river_change3": 7.554296406364742,
+"month_high_share": 0.171,
+"river_size": 1.0641
+},
+"raw": 65.33942499999999,
+"base": 34.075125,
+"contrib": [
+0.34747500000000076,
+-0.9677000000000003,
+-0.42890000000000034,
+5.4157499999999965,
+0.15897500000000003,
+-0.03840000000000003,
+0.20710000000000015,
+0.041225000000000026,
+0.10719999999999974,
+24.65667500000001,
+0.22229999999999955,
+1.5426000000000002,
+0.0
+],
+"scored": {
+"raw": 65.33942499999999,
+"score": 65,
+"level": "MEDIUM",
+"base": 34,
+"drivers": [
+{
+"key": "river_now",
+"label": "River level today",
+"value": "higher than 93% of days",
+"points": 25
+},
+{
+"key": "rain_forecast",
+"label": "Rain forecast for the next 7 days",
+"value": "63 mm",
+"points": 4
+},
+{
+"key": "local_pattern",
+"label": "Flood history for this month",
+"value": "high on 17% of days in October",
+"points": 2
+},
+{
+"key": "rain_recent",
+"label": "Rain in the past 30 days",
+"value": "220 mm",
+"points": 0
+}
+]
+}
+},
+{
+"district": "cameron-highlands",
+"date": "2023-10-04",
+"month": 10,
+"features": {
+"rain_next7": 21.400000000000002,
+"rain_next3": 10.3,
+"rain_max1": 7.0,
+"rain_next7_rel": 0.42260752794344175,
+"rain_past3": 6.300000000000001,
+"rain_past7": 21.299999999999997,
+"rain_past14": 48.8,
+"rain_past30": 132.40000000000003,
+"rain_past30_rel": 0.6100820200903144,
+"river_pct": 97.0,
+"river_change3": 38.5,
+"month_high_share": 0.3194,
+"river_size": 1.5119
+},
+"raw": 68.10964999999999,
+"base": 34.075125,
+"contrib": [
+-1.1357499999999998,
+-2.17795,
+-1.3067500000000003,
+-6.19265,
+-0.16180000000000003,
+-0.9853249999999999,
+-0.1872749999999999,
+0.0,
+-0.07044999999999994,
+45.130275,
+0.32537499999999964,
+0.7968250000000001,
+0.0
+],
+"scored": {
+"raw": 68.10964999999999,
+"score": 68,
+"level": "HIGH",
+"base": 34,
+"drivers": [
+{
+"key": "river_now",
+"label": "River level today",
+"value": "higher than 97% of days",
+"points": 45
+},
+{
+"key": "rain_forecast",
+"label": "Rain forecast for the next 7 days",
+"value": "21 mm",
+"points": -11
+},
+{
+"key": "rain_recent",
+"label": "Rain in the past 30 days",
+"value": "132 mm",
+"points": -1
+},
+{
+"key": "local_pattern",
+"label": "Flood history for this month",
+"value": "high on 32% of days in October",
+"points": 1
+}
+]
+}
+},
+{
+"district": "kota-bharu",
+"date": "2024-02-09",
+"month": 2,
+"features": {
+"rain_next7": 24.9,
+"rain_next3": 2.8,
+"rain_max1": 10.5,
+"rain_next7_rel": 0.39175582127123976,
+"rain_past3": 1.5,
+"rain_past7": 3.3,
+"rain_past14": 50.300000000000004,
+"rain_past30": 310.0,
+"rain_past30_rel": 1.1380323054331867,
+"river_pct": 28.77130044843049,
+"river_change3": -5.674586688617385,
+"month_high_share": 0.0638,
+"river_size": 2.5398
+},
+"raw": 15.087650000000004,
+"base": 34.075125,
+"contrib": [
+-1.3090249999999997,
+0.0,
+-0.47672499999999995,
+-8.180549999999998,
+-0.16180000000000003,
+-0.919325,
+-0.286975,
+-0.004599999999999982,
+0.08167499999999998,
+-8.115600000000002,
+0.0,
+0.4018749999999998,
+-0.01642500000000009
+],
+"scored": {
+"raw": 15.087650000000004,
+"score": 15,
+"level": "LOW",
+"base": 34,
+"drivers": [
+{
+"key": "rain_forecast",
+"label": "Rain forecast for the next 7 days",
+"value": "25 mm",
+"points": -10
+},
+{
+"key": "river_now",
+"label": "River level today",
+"value": "higher than 29% of days",
+"points": -8
+},
+{
+"key": "rain_recent",
+"label": "Rain in the past 30 days",
+"value": "310 mm",
+"points": -1
+},
+{
+"key": "local_pattern",
+"label": "Flood history for this month",
+"value": "high on 6% of days in February",
+"points": 0
+}
+]
+}
+},
+{
+"district": "kota-belud",
+"date": "2025-12-06",
+"month": 12,
+"features": {
+"rain_next7": 42.9,
+"rain_next3": 20.200000000000003,
+"rain_max1": 14.9,
+"rain_next7_rel": 1.0903573271249893,
+"rain_past3": 8.7,
+"rain_past7": 31.099999999999998,
+"rain_past14": 192.0,
+"rain_past30": 246.80000000000004,
+"rain_past30_rel": 1.4636373879884477,
+"river_pct": 38.299263351749545,
+"river_change3": -23.745694784398978,
+"month_high_share": 0.3069,
+"river_size": 1.6033
+},
+"raw": 33.21285000000002,
+"base": 34.075125,
+"contrib": [
+-2.69595,
+-0.027525000000000067,
+-2.3634500000000007,
+7.240275000000001,
+0.23422499999999982,
+-0.2529500000000001,
+-0.2908000000000001,
+-0.13775000000000012,
+0.07437500000000004,
+-10.1354,
+0.26830000000000015,
+7.01785,
+0.20652500000000043
+],
+"scored": {
+"raw": 33.21285000000002,
+"score": 33,
+"level": "LOW",
+"base": 34,
+"drivers": [
+{
+"key": "river_now",
+"label": "River level today",
+"value": "higher than 38% of days",
+"points": -10
+},
+{
+"key": "local_pattern",
+"label": "Flood history for this month",
+"value": "high on 31% of days in December",
+"points": 7
+},
+{
+"key": "rain_forecast",
+"label": "Rain forecast for the next 7 days",
+"value": "43 mm",
+"points": 2
+},
+{
+"key": "rain_recent",
+"label": "Rain in the past 30 days",
+"value": "247 mm",
+"points": 0
+}
+]
+}
+},
+{
+"district": "kinta",
+"date": "2025-06-08",
+"month": 6,
+"features": {
+"rain_next7": 23.400000000000002,
+"rain_next3": 19.6,
+"rain_max1": 11.5,
+"rain_next7_rel": 0.4226275513429262,
+"rain_past3": 24.999999999999996,
+"rain_past7": 28.4,
+"rain_past14": 55.9,
+"rain_past30": 201.59999999999994,
+"rain_past30_rel": 0.8495897442380872,
+"river_pct": 51.36421319796954,
+"river_change3": 23.447546531302876,
+"month_high_share": 0.06,
+"river_size": 1.4819
+},
+"raw": 23.938499999999994,
+"base": 34.075125,
+"contrib": [
+-1.8925750000000001,
+0.026224999999999988,
+-0.407275,
+-8.344624999999999,
+0.24225000000000002,
+-0.8229,
+0.17412500000000003,
+0.02477499999999999,
+0.10692499999999998,
+0.6845999999999995,
+0.02449999999999992,
+0.0741999999999999,
+-0.02684999999999995
+],
+"scored": {
+"raw": 23.938499999999994,
+"score": 24,
+"level": "LOW",
+"base": 34,
+"drivers": [
+{
+"key": "rain_forecast",
+"label": "Rain forecast for the next 7 days",
+"value": "23 mm",
+"points": -11
+},
+{
+"key": "river_now",
+"label": "River level today",
+"value": "higher than 51% of days",
+"points": 1
+},
+{
+"key": "rain_recent",
+"label": "Rain in the past 30 days",
+"value": "202 mm",
+"points": 0
+},
+{
+"key": "local_pattern",
+"label": "Flood history for this month",
+"value": "high on 6% of days in June",
+"points": 0
+}
+]
+}
+},
+{
+"district": "alor-gajah",
+"date": "2025-08-02",
+"month": 8,
+"features": {
+"rain_next7": 55.9,
+"rain_next3": 36.4,
+"rain_max1": 24.2,
+"rain_next7_rel": 1.2116089039165963,
+"rain_past3": 20.4,
+"rain_past7": 33.2,
+"rain_past14": 56.50000000000001,
+"rain_past30": 92.39999999999998,
+"rain_past30_rel": 0.4673038992565618,
+"river_pct": 21.81818181818182,
+"river_change3": -6.797202797202793,
+"month_high_share": 0.0323,
+"river_size": 1.0056
+},
+"raw": 24.828725,
+"base": 34.075125,
+"contrib": [
+-0.11787499999999965,
+-0.39392499999999986,
+0.7308250000000001,
+7.444574999999998,
+-0.28917499999999985,
+-0.1498500000000001,
+0.4041499999999999,
+0.11425,
+0.244325,
+-14.879000000000008,
+0.1452250000000001,
+-4.054499999999999,
+1.5545749999999998
+],
+"scored": {
+"raw": 24.828725,
+"score": 25,
+"level": "LOW",
+"base": 34,
+"drivers": [
+{
+"key": "river_now",
+"label": "River level today",
+"value": "higher than 22% of days",
+"points": -15
+},
+{
+"key": "rain_forecast",
+"label": "Rain forecast for the next 7 days",
+"value": "56 mm",
+"points": 8
+},
+{
+"key": "local_pattern",
+"label": "Flood history for this month",
+"value": "high on 3% of days in August",
+"points": -2
+},
+{
+"key": "rain_recent",
+"label": "Rain in the past 30 days",
+"value": "92 mm",
+"points": 0
+}
+]
+}
+},
+{
+"district": "sibu",
+"date": "2023-07-10",
+"month": 7,
+"features": {
+"rain_next7": 43.60000000000001,
+"rain_next3": 40.2,
+"rain_max1": 16.3,
+"rain_next7_rel": 0.7055872476433225,
+"rain_past3": 5.0,
+"rain_past7": 51.2,
+"rain_past14": 88.40000000000002,
+"rain_past30": 129.70000000000002,
+"rain_past30_rel": 0.4897573869536486,
+"river_pct": 37.3630871480314,
+"river_change3": 19.113721988051708,
+"month_high_share": 0.0,
+"river_size": 3.5279
+},
+"raw": 21.549100000000006,
+"base": 34.075125,
+"contrib": [
+-0.9373999999999997,
+0.0,
+-0.35787499999999994,
+-4.039849999999999,
+-0.07487500000000002,
+1.2396250000000004,
+-0.20192500000000005,
+0.084375,
+-0.4109750000000002,
+-6.307600000000002,
+-0.02604999999999995,
+-1.493475,
+0.0
+],
+"scored": {
+"raw": 21.549100000000006,
+"score": 22,
+"level": "LOW",
+"base": 34,
+"drivers": [
+{
+"key": "river_now",
+"label": "River level today",
+"value": "higher than 37% of days",
+"points": -6
+},
+{
+"key": "rain_forecast",
+"label": "Rain forecast for the next 7 days",
+"value": "44 mm",
+"points": -5
+},
+{
+"key": "local_pattern",
+"label": "Flood history for this month",
+"value": "high on 0% of days in July",
+"points": -2
+},
+{
+"key": "rain_recent",
+"label": "Rain in the past 30 days",
+"value": "130 mm",
+"points": 1
+}
+]
+}
+},
+{
+"district": "cameron-highlands",
+"date": "2024-01-09",
+"month": 1,
+"features": {
+"rain_next7": 24.0,
+"rain_next3": 14.6,
+"rain_max1": 13.1,
+"rain_next7_rel": 0.4739523677870374,
+"rain_past3": 33.599999999999994,
+"rain_past7": 45.199999999999996,
+"rain_past14": 153.6,
+"rain_past30": 354.2,
+"rain_past30_rel": 1.6321076398488616,
+"river_pct": 47.379310344827594,
+"river_change3": -9.877832512315258,
+"month_high_share": 0.1032,
+"river_size": 1.5119
+},
+"raw": 22.534475000000004,
+"base": 34.075125,
+"contrib": [
+-1.8034499999999993,
+0.026224999999999988,
+-0.40027500000000005,
+-7.973074999999997,
+0.24225000000000002,
+0.16507500000000014,
+0.40454999999999985,
+-0.018674999999999997,
+0.37905,
+-3.1522749999999995,
+-0.03722499999999997,
+0.5196000000000001,
+0.10757500000000002
+],
+"scored": {
+"raw": 22.534475000000004,
+"score": 23,
+"level": "LOW",
+"base": 34,
+"drivers": [
+{
+"key": "rain_forecast",
+"label": "Rain forecast for the next 7 days",
+"value": "24 mm",
+"points": -10
+},
+{
+"key": "river_now",
+"label": "River level today",
+"value": "higher than 47% of days",
+"points": -3
+},
+{
+"key": "rain_recent",
+"label": "Rain in the past 30 days",
+"value": "354 mm",
+"points": 1
+},
+{
+"key": "local_pattern",
+"label": "Flood history for this month",
+"value": "high on 10% of days in January",
+"points": 1
+}
+]
+}
+},
+{
+"district": "kuching",
+"date": "2024-10-25",
+"month": 10,
+"features": {
+"rain_next7": 25.0,
+"rain_next3": 0.6,
+"rain_max1": 20.6,
+"rain_next7_rel": 0.3647739277105621,
+"rain_past3": 0.2,
+"rain_past7": 16.3,
+"rain_past14": 96.1,
+"rain_past30": 247.49999999999997,
+"rain_past30_rel": 0.8426277730113982,
+"river_pct": 52.5,
+"river_change3": -16.0,
+"month_high_share": 0.0871,
+"river_size": 1.9683
+},
+"raw": 23.684174999999996,
+"base": 34.075125,
+"contrib": [
+-1.5329249999999996,
+-0.06302500000000003,
+0.7406999999999999,
+-9.8592,
+0.0,
+-0.938025,
+-0.10787499999999998,
+0.02477499999999999,
+0.04285000000000001,
+1.2263499999999994,
+0.0,
+0.17325,
+-0.09782499999999991
+],
+"scored": {
+"raw": 23.684174999999996,
+"score": 24,
+"level": "LOW",
+"base": 34,
+"drivers": [
+{
+"key": "rain_forecast",
+"label": "Rain forecast for the next 7 days",
+"value": "25 mm",
+"points": -10
+},
+{
+"key": "rain_recent",
+"label": "Rain in the past 30 days",
+"value": "247 mm",
+"points": -1
+},
+{
+"key": "river_now",
+"label": "River level today",
+"value": "higher than 53% of days",
+"points": 1
+},
+{
+"key": "local_pattern",
+"label": "Flood history for this month",
+"value": "high on 9% of days in October",
+"points": 0
+}
+]
+}
+},
+{
+"district": "kota-setar",
+"date": "2023-05-05",
+"month": 5,
+"features": {
+"rain_next7": 43.800000000000004,
+"rain_next3": 32.9,
+"rain_max1": 15.1,
+"rain_next7_rel": 0.8653458617501324,
+"rain_past3": 44.4,
+"rain_past7": 89.19999999999999,
+"rain_past14": 158.79999999999998,
+"rain_past30": 248.1,
+"rain_past30_rel": 1.143718537367926,
+"river_pct": 68.5,
+"river_change3": 29.54499494438827,
+"month_high_share": 0.0548,
+"river_size": 1.4973
+},
+"raw": 34.093825,
+"base": 34.075125,
+"contrib": [
+-1.2654749999999995,
+0.22875000000000006,
+-0.6120999999999999,
+-6.783599999999998,
+0.22967500000000002,
+1.4596,
+0.2516999999999999,
+0.0,
+-0.10082500000000003,
+7.528150000000001,
+0.1975250000000001,
+-1.1147000000000005,
+0.0
+],
+"scored": {
+"raw": 34.093825,
+"score": 34,
+"level": "MEDIUM",
+"base": 34,
+"drivers": [
+{
+"key": "rain_forecast",
+"label": "Rain forecast for the next 7 days",
+"value": "44 mm",
+"points": -9
+},
+{
+"key": "river_now",
+"label": "River level today",
+"value": "higher than 69% of days",
+"points": 8
+},
+{
+"key": "rain_recent",
+"label": "Rain in the past 30 days",
+"value": "248 mm",
+"points": 2
+},
+{
+"key": "local_pattern",
+"label": "Flood history for this month",
+"value": "high on 5% of days in May",
+"points": -1
+}
+]
+}
+},
+{
+"district": "sibu",
+"date": "2025-01-28",
+"month": 1,
+"features": {
+"rain_next7": 171.70000000000002,
+"rain_next3": 96.3,
+"rain_max1": 54.8,
+"rain_next7_rel": 2.7786543674394144,
+"rain_past3": 21.8,
+"rain_past7": 146.7,
+"rain_past14": 306.69999999999993,
+"rain_past30": 514.5,
+"rain_past30_rel": 1.9427924100821294,
+"river_pct": 97.62952218895167,
+"river_change3": 0.35630292869306857,
+"month_high_share": 0.2097,
+"river_size": 3.5279
+},
+"raw": 91.04774999999998,
+"base": 34.075125,
+"contrib": [
+2.7528750000000004,
+0.30279999999999985,
+4.025574999999999,
+10.092524999999998,
+0.0,
+0.0,
+0.0,
+-0.0932500000000001,
+0.0,
+38.486474999999984,
+0.0,
+1.4056250000000001,
+0.0
+],
+"scored": {
+"raw": 91.04774999999998,
+"score": 91,
+"level": "HIGH",
+"base": 34,
+"drivers": [
+{
+"key": "river_now",
+"label": "River level today",
+"value": "higher than 98% of days",
+"points": 39
+},
+{
+"key": "rain_forecast",
+"label": "Rain forecast for the next 7 days",
+"value": "172 mm",
+"points": 17
+},
+{
+"key": "local_pattern",
+"label": "Flood history for this month",
+"value": "high on 21% of days in January",
+"points": 1
+},
+{
+"key": "rain_recent",
+"label": "Rain in the past 30 days",
+"value": "515 mm",
+"points": 0
+}
+]
+}
+},
+{
+"district": "beaufort",
+"date": "2024-01-15",
+"month": 1,
+"features": {
+"rain_next7": 132.0,
+"rain_next3": 44.1,
+"rain_max1": 46.6,
+"rain_next7_rel": 2.299988151576189,
+"rain_past3": 128.5,
+"rain_past7": 163.8,
+"rain_past14": 261.9,
+"rain_past30": 471.80000000000007,
+"rain_past30_rel": 1.9181668862109904,
+"river_pct": 42.53775582215949,
+"river_change3": 28.47462757469676,
+"month_high_share": 0.2742,
+"river_size": 2.6119
+},
+"raw": 56.012224999999994,
+"base": 34.075125,
+"contrib": [
+7.102575000000002,
+-0.617649999999999,
+2.0888749999999994,
+20.754324999999998,
+-1.030475,
+-0.6967999999999999,
+-0.13094999999999998,
+-0.55135,
+-0.1027000000000001,
+-14.296225000000002,
+-0.04237500000000001,
+10.1618,
+-0.7019500000000003
+],
+"scored": {
+"raw": 56.012224999999994,
+"score": 56,
+"level": "MEDIUM",
+"base": 34,
+"drivers": [
+{
+"key": "rain_forecast",
+"label": "Rain forecast for the next 7 days",
+"value": "132 mm",
+"points": 29
+},
+{
+"key": "river_now",
+"label": "River level today",
+"value": "higher than 43% of days",
+"points": -14
+},
+{
+"key": "local_pattern",
+"label": "Flood history for this month",
+"value": "high on 27% of days in January",
+"points": 9
+},
+{
+"key": "rain_recent",
+"label": "Rain in the past 30 days",
+"value": "472 mm",
+"points": -2
+}
+]
+}
+},
+{
+"district": "kota-setar",
+"date": "2025-07-24",
+"month": 7,
+"features": {
+"rain_next7": 22.9,
+"rain_next3": 5.0,
+"rain_max1": 14.6,
+"rain_next7_rel": 0.45242968570954406,
+"rain_past3": 1.0,
+"rain_past7": 9.700000000000001,
+"rain_past14": 88.20000000000002,
+"rain_past30": 136.89999999999998,
+"rain_past30_rel": 0.6310966052626725,
+"river_pct": 22.87644528098951,
+"river_change3": -1.2568880523438217,
+"month_high_share": 0.0258,
+"river_size": 1.4973
+},
+"raw": 14.555674999999992,
+"base": 34.075125,
+"contrib": [
+-1.38205,
+0.0,
+-0.54545,
+-6.218525000000004,
+-0.088875,
+-0.8720999999999999,
+0.024700000000000034,
+0.0,
+0.1275499999999999,
+-10.236650000000001,
+-0.020150000000000022,
+-0.3910750000000001,
+0.08317499999999996
+],
+"scored": {
+"raw": 14.555674999999992,
+"score": 15,
+"level": "LOW",
+"base": 34,
+"drivers": [
+{
+"key": "river_now",
+"label": "River level today",
+"value": "higher than 23% of days",
+"points": -10
+},
+{
+"key": "rain_forecast",
+"label": "Rain forecast for the next 7 days",
+"value": "23 mm",
+"points": -8
+},
+{
+"key": "rain_recent",
+"label": "Rain in the past 30 days",
+"value": "137 mm",
+"points": -1
+},
+{
+"key": "local_pattern",
+"label": "Flood history for this month",
+"value": "high on 3% of days in July",
+"points": 0
+}
+]
+}
+},
+{
+"district": "kota-tinggi",
+"date": "2025-03-13",
+"month": 3,
+"features": {
+"rain_next7": 60.7,
+"rain_next3": 15.5,
+"rain_max1": 39.9,
+"rain_next7_rel": 1.2189415892026274,
+"rain_past3": 32.9,
+"rain_past7": 68.60000000000001,
+"rain_past14": 98.30000000000001,
+"rain_past30": 155.7,
+"rain_past30_rel": 0.7295576266183106,
+"river_pct": 58.33064516129033,
+"river_change3": 10.014458854589613,
+"month_high_share": 0.0355,
+"river_size": 1.8874
+},
+"raw": 33.73017500000001,
+"base": 34.075125,
+"contrib": [
+1.1645000000000003,
+0.1032,
+0.9328,
+6.518825,
+-0.16472500000000015,
+-0.05555000000000012,
+-0.04257500000000007,
+0.38994999999999996,
+0.07352500000000006,
+-5.1995000000000005,
+-0.03705000000000025,
+-3.7034,
+-0.32494999999999996
+],
+"scored": {
+"raw": 33.73017500000001,
+"score": 34,
+"level": "MEDIUM",
+"base": 34,
+"drivers": [
+{
+"key": "rain_forecast",
+"label": "Rain forecast for the next 7 days",
+"value": "61 mm",
+"points": 9
+},
+{
+"key": "river_now",
+"label": "River level today",
+"value": "higher than 58% of days",
+"points": -5
+},
+{
+"key": "local_pattern",
+"label": "Flood history for this month",
+"value": "high on 4% of days in March",
+"points": -4
+},
+{
+"key": "rain_recent",
+"label": "Rain in the past 30 days",
+"value": "156 mm",
+"points": 0
+}
+]
+}
+},
+{
+"district": "alor-gajah",
+"date": "2023-07-28",
+"month": 7,
+"features": {
+"rain_next7": 27.2,
+"rain_next3": 6.9,
+"rain_max1": 15.2,
+"rain_next7_rel": 0.5895485185426014,
+"rain_past3": 4.3,
+"rain_past7": 55.900000000000006,
+"rain_past14": 96.49999999999999,
+"rain_past30": 189.79999999999998,
+"rain_past30_rel": 0.9598948060486521,
+"river_pct": 15.95,
+"river_change3": -5.550000000000001,
+"month_high_share": 0.0,
+"river_size": 1.0056
+},
+"raw": 13.33395,
+"base": 34.075125,
+"contrib": [
+-1.4447499999999995,
+0.0,
+-0.54545,
+-4.234325,
+-0.04930000000000008,
+0.9062250000000003,
+-0.1457,
+0.0,
+0.1372499999999998,
+-14.282499999999999,
+-0.06762499999999996,
+-1.048775,
+0.03377499999999998
+],
+"scored": {
+"raw": 13.33395,
+"score": 13,
+"level": "LOW",
+"base": 34,
+"drivers": [
+{
+"key": "river_now",
+"label": "River level today",
+"value": "higher than 16% of days",
+"points": -15
+},
+{
+"key": "rain_forecast",
+"label": "Rain forecast for the next 7 days",
+"value": "27 mm",
+"points": -6
+},
+{
+"key": "rain_recent",
+"label": "Rain in the past 30 days",
+"value": "190 mm",
+"points": 1
+},
+{
+"key": "local_pattern",
+"label": "Flood history for this month",
+"value": "high on 0% of days in July",
+"points": -1
+}
+]
+}
+},
+{
+"district": "perlis",
+"date": "2025-07-19",
+"month": 7,
+"features": {
+"rain_next7": 10.899999999999999,
+"rain_next3": 10.2,
+"rain_max1": 8.2,
+"rain_next7_rel": 0.2640164901308698,
+"rain_past3": 4.2,
+"rain_past7": 26.6,
+"rain_past14": 38.7,
+"rain_past30": 69.30000000000001,
+"rain_past30_rel": 0.3916648298546941,
+"river_pct": 29.249999999999996,
+"river_change3": -33.833061889250814,
+"month_high_share": 0.0516,
+"river_size": 0.8363
+},
+"raw": 14.2195,
+"base": 34.075125,
+"contrib": [
+-2.6891499999999997,
+0.018125000000000037,
+-0.5787,
+-9.005299999999998,
+-0.16180000000000003,
+-0.9853249999999999,
+-0.286975,
+0.039550000000000016,
+0.12235,
+-6.346600000000001,
+0.0,
+0.018199999999999994,
+0.0
+],
+"scored": {
+"raw": 14.2195,
+"score": 14,
+"level": "LOW",
+"base": 34,
+"drivers": [
+{
+"key": "rain_forecast",
+"label": "Rain forecast for the next 7 days",
+"value": "11 mm",
+"points": -12
+},
+{
+"key": "river_now",
+"label": "River level today",
+"value": "higher than 29% of days",
+"points": -7
+},
+{
+"key": "rain_recent",
+"label": "Rain in the past 30 days",
+"value": "69 mm",
+"points": -1
+},
+{
+"key": "local_pattern",
+"label": "Flood history for this month",
+"value": "high on 5% of days in July",
+"points": 0
+}
+]
+}
+},
+{
+"district": "pasir-mas",
+"date": "2024-02-20",
+"month": 2,
+"features": {
+"rain_next7": 16.700000000000003,
+"rain_next3": 9.9,
+"rain_max1": 8.0,
+"rain_next7_rel": 0.28900933828975706,
+"rain_past3": 8.5,
+"rain_past7": 17.2,
+"rain_past14": 25.3,
+"rain_past30": 325.9,
+"rain_past30_rel": 1.316002002875095,
+"river_pct": 20.57042253521127,
+"river_change3": -1.7901155553227497,
+"month_high_share": 0.0638,
+"river_size": 2.5393
+},
+"raw": 11.83705,
+"base": 34.075125,
+"contrib": [
+-1.7643,
+0.0,
+-0.5145,
+-8.814449999999997,
+-0.16180000000000003,
+-1.0128,
+-0.286975,
+0.013125000000000008,
+0.14650000000000002,
+-9.867525000000004,
+0.0,
+0.024650000000000016,
+0.0
+],
+"scored": {
+"raw": 11.83705,
+"score": 12,
+"level": "LOW",
+"base": 34,
+"drivers": [
+{
+"key": "rain_forecast",
+"label": "Rain forecast for the next 7 days",
+"value": "17 mm",
+"points": -11
+},
+{
+"key": "river_now",
+"label": "River level today",
+"value": "higher than 21% of days",
+"points": -10
+},
+{
+"key": "rain_recent",
+"label": "Rain in the past 30 days",
+"value": "326 mm",
+"points": -1
+},
+{
+"key": "local_pattern",
+"label": "Flood history for this month",
+"value": "high on 6% of days in February",
+"points": 0
+}
+]
+}
+},
+{
+"district": "beaufort",
+"date": "2025-09-11",
+"month": 9,
+"features": {
+"rain_next7": 194.9,
+"rain_next3": 85.2,
+"rain_max1": 44.6,
+"rain_next7_rel": 3.3959673541075697,
+"rain_past3": 28.8,
+"rain_past7": 113.9,
+"rain_past14": 126.8,
+"rain_past30": 313.4,
+"rain_past30_rel": 1.2741702037696572,
+"river_pct": 94.10792491403222,
+"river_change3": 3.3585686908562593,
+"month_high_share": 0.1033,
+"river_size": 2.6119
+},
+"raw": 82.06310000000002,
+"base": 34.075125,
+"contrib": [
+4.203425,
+0.8900500000000001,
+3.03855,
+14.116225,
+0.36397500000000066,
+0.0,
+0.20449999999999982,
+0.0,
+-0.22570000000000015,
+26.25072500000001,
+-0.07767499999999998,
+-0.6566000000000007,
+-0.11950000000000002
+],
+"scored": {
+"raw": 82.06310000000002,
+"score": 82,
+"level": "HIGH",
+"base": 34,
+"drivers": [
+{
+"key": "river_now",
+"label": "River level today",
+"value": "higher than 94% of days",
+"points": 26
+},
+{
+"key": "rain_forecast",
+"label": "Rain forecast for the next 7 days",
+"value": "195 mm",
+"points": 22
+},
+{
+"key": "rain_recent",
+"label": "Rain in the past 30 days",
+"value": "313 mm",
+"points": 1
+},
+{
+"key": "local_pattern",
+"label": "Flood history for this month",
+"value": "high on 10% of days in September",
+"points": -1
+}
+]
+}
+},
+{
+"district": "hulu-terengganu",
+"date": "2023-04-20",
+"month": 4,
+"features": {
+"rain_next7": 33.199999999999996,
+"rain_next3": 19.4,
+"rain_max1": 12.1,
+"rain_next7_rel": 0.5703771533026039,
+"rain_past3": 8.3,
+"rain_past7": 9.1,
+"rain_past14": 26.799999999999997,
+"rain_past30": 118.10000000000001,
+"rain_past30_rel": 0.47342449059765335,
+"river_pct": 35.085635989952046,
+"river_change3": 24.91612639506932,
+"month_high_share": 0.0267,
+"river_size": 1.7473
+},
+"raw": 20.346375000000005,
+"base": 34.075125,
+"contrib": [
+-1.5196249999999998,
+-0.044724999999999945,
+-0.318475,
+-5.55475,
+-0.14312500000000003,
+-0.8270250000000001,
+-0.009424999999999972,
+0.0,
+-0.31015000000000015,
+-4.403150000000001,
+-0.02189999999999994,
+-0.6103750000000001,
+0.03397499999999996
+],
+"scored": {
+"raw": 20.346375000000005,
+"score": 20,
+"level": "LOW",
+"base": 34,
+"drivers": [
+{
+"key": "rain_forecast",
+"label": "Rain forecast for the next 7 days",
+"value": "33 mm",
+"points": -8
+},
+{
+"key": "river_now",
+"label": "River level today",
+"value": "higher than 35% of days",
+"points": -4
+},
+{
+"key": "rain_recent",
+"label": "Rain in the past 30 days",
+"value": "118 mm",
+"points": -1
+},
+{
+"key": "local_pattern",
+"label": "Flood history for this month",
+"value": "high on 3% of days in April",
+"points": -1
+}
+]
+}
+},
+{
+"district": "cameron-highlands",
+"date": "2025-06-03",
+"month": 6,
+"features": {
+"rain_next7": 18.0,
+"rain_next3": 9.5,
+"rain_max1": 7.4,
+"rain_next7_rel": 0.35546427584027807,
+"rain_past3": 9.799999999999999,
+"rain_past7": 20.6,
+"rain_past14": 48.50000000000001,
+"rain_past30": 129.8,
+"rain_past30_rel": 0.5981015574601419,
+"river_pct": 28.608695652173914,
+"river_change3": -21.262272089761574,
+"month_high_share": 0.03,
+"river_size": 1.5119
+},
+"raw": 14.212675000000003,
+"base": 34.075125,
+"contrib": [
+-2.0188249999999996,
+0.03215000000000003,
+-0.54545,
+-8.391525,
+-0.16180000000000003,
+-0.9853249999999999,
+-0.286975,
+0.013125000000000008,
+0.156375,
+-7.63865,
+0.0,
+-0.03554999999999997,
+0.0
+],
+"scored": {
+"raw": 14.212675000000003,
+"score": 14,
+"level": "LOW",
+"base": 34,
+"drivers": [
+{
+"key": "rain_forecast",
+"label": "Rain forecast for the next 7 days",
+"value": "18 mm",
+"points": -11
+},
+{
+"key": "river_now",
+"label": "River level today",
+"value": "higher than 29% of days",
+"points": -8
+},
+{
+"key": "rain_recent",
+"label": "Rain in the past 30 days",
+"value": "130 mm",
+"points": -1
+},
+{
+"key": "local_pattern",
+"label": "Flood history for this month",
+"value": "high on 3% of days in June",
+"points": 0
+}
+]
+}
+},
+{
+"district": "cameron-highlands",
+"date": "2023-04-26",
+"month": 4,
+"features": {
+"rain_next7": 59.10000000000001,
+"rain_next3": 22.6,
+"rain_max1": 16.1,
+"rain_next7_rel": 1.1671077056755799,
+"rain_past3": 28.400000000000002,
+"rain_past7": 63.60000000000001,
+"rain_past14": 86.1,
+"rain_past30": 157.39999999999998,
+"rain_past30_rel": 0.7252787761496635,
+"river_pct": 42.37223168654174,
+"river_change3": -9.377768313458262,
+"month_high_share": 0.03,
+"river_size": 1.5119
+},
+"raw": 29.797250000000005,
+"base": 34.075125,
+"contrib": [
+1.1135500000000005,
+-0.027749999999999986,
+-0.46449999999999997,
+7.668675000000003,
+0.1570000000000001,
+-0.08465000000000016,
+-0.08812500000000005,
+-0.02107499999999991,
+-0.009774999999999956,
+-8.321725000000002,
+-0.1475249999999999,
+-3.988624999999999,
+-0.06334999999999998
+],
+"scored": {
+"raw": 29.797250000000005,
+"score": 30,
+"level": "LOW",
+"base": 34,
+"drivers": [
+{
+"key": "rain_forecast",
+"label": "Rain forecast for the next 7 days",
+"value": "59 mm",
+"points": 8
+},
+{
+"key": "river_now",
+"label": "River level today",
+"value": "higher than 42% of days",
+"points": -8
+},
+{
+"key": "local_pattern",
+"label": "Flood history for this month",
+"value": "high on 3% of days in April",
+"points": -4
+},
+{
+"key": "rain_recent",
+"label": "Rain in the past 30 days",
+"value": "157 mm",
+"points": 0
+}
+]
+}
+},
+{
+"district": "kuching",
+"date": "2024-09-05",
+"month": 9,
+"features": {
+"rain_next7": 51.5,
+"rain_next3": 0.6,
+"rain_max1": 23.6,
+"rain_next7_rel": 0.7514342910837579,
+"rain_past3": 25.200000000000003,
+"rain_past7": 57.0,
+"rain_past14": 265.7,
+"rain_past30": 488.59999999999997,
+"rain_past30_rel": 1.6634663834075523,
+"river_pct": 88.10057471264368,
+"river_change3": -6.564771822009789,
+"month_high_share": 0.0133,
+"river_size": 1.9683
+},
+"raw": 45.01047499999999,
+"base": 34.075125,
+"contrib": [
+-1.2549999999999997,
+-2.5170500000000007,
+0.8805,
+-8.417225,
+0.28379999999999994,
+1.9487750000000001,
+0.19514999999999977,
+-0.11434999999999995,
+0.23527500000000004,
+21.844849999999994,
+-0.6922,
+-1.4312,
+-0.025975000000000036
+],
+"scored": {
+"raw": 45.01047499999999,
+"score": 45,
+"level": "MEDIUM",
+"base": 34,
+"drivers": [
+{
+"key": "river_now",
+"label": "River level today",
+"value": "higher than 88% of days",
+"points": 21
+},
+{
+"key": "rain_forecast",
+"label": "Rain forecast for the next 7 days",
+"value": "52 mm",
+"points": -11
+},
+{
+"key": "rain_recent",
+"label": "Rain in the past 30 days",
+"value": "489 mm",
+"points": 3
+},
+{
+"key": "local_pattern",
+"label": "Flood history for this month",
+"value": "high on 1% of days in September",
+"points": -2
+}
+]
+}
+},
+{
+"district": "cameron-highlands",
+"date": "2024-01-24",
+"month": 1,
+"features": {
+"rain_next7": 58.5,
+"rain_next3": 45.0,
+"rain_max1": 17.8,
+"rain_next7_rel": 1.1552588964809036,
+"rain_past3": 27.4,
+"rain_past7": 42.0,
+"rain_past14": 62.0,
+"rain_past30": 259.8,
+"rain_past30_rel": 1.1971246889687586,
+"river_pct": 31.163132137031,
+"river_change3": 5.946465470364327,
+"month_high_share": 0.1032,
+"river_size": 1.5119
+},
+"raw": 32.154900000000005,
+"base": 34.075125,
+"contrib": [
+-0.06622499999999984,
+-0.3127,
+-0.6511500000000001,
+5.809400000000002,
+-1.0960249999999998,
+0.1230749999999996,
+0.4148750000000002,
+0.7475749999999998,
+0.10417500000000005,
+-14.6243,
+-0.35972499999999996,
+7.289499999999999,
+0.7013000000000003
+],
+"scored": {
+"raw": 32.154900000000005,
+"score": 32,
+"level": "LOW",
+"base": 34,
+"drivers": [
+{
+"key": "river_now",
+"label": "River level today",
+"value": "higher than 31% of days",
+"points": -15
+},
+{
+"key": "local_pattern",
+"label": "Flood history for this month",
+"value": "high on 10% of days in January",
+"points": 8
+},
+{
+"key": "rain_forecast",
+"label": "Rain forecast for the next 7 days",
+"value": "59 mm",
+"points": 5
+},
+{
+"key": "rain_recent",
+"label": "Rain in the past 30 days",
+"value": "260 mm",
+"points": 0
+}
+]
+}
+},
+{
+"district": "kuantan",
+"date": "2025-09-11",
+"month": 9,
+"features": {
+"rain_next7": 34.3,
+"rain_next3": 30.0,
+"rain_max1": 15.6,
+"rain_next7_rel": 0.5366452008586322,
+"rain_past3": 25.0,
+"rain_past7": 47.0,
+"rain_past14": 78.8,
+"rain_past30": 179.20000000000002,
+"rain_past30_rel": 0.654196054380047,
+"river_pct": 49.0,
+"river_change3": -5.401960784313722,
+"month_high_share": 0.0533,
+"river_size": 1.5956
+},
+"raw": 24.1967,
+"base": 34.075125,
+"contrib": [
+-1.6863,
+0.10529999999999999,
+-0.43,
+-6.1683499999999984,
+0.22294999999999998,
+0.1820500000000001,
+-0.22942500000000007,
+0.04449999999999994,
+0.12842499999999987,
+-1.8526500000000006,
+0.008999999999999942,
+-0.300425,
+0.09649999999999999
+],
+"scored": {
+"raw": 24.1967,
+"score": 24,
+"level": "LOW",
+"base": 34,
+"drivers": [
+{
+"key": "rain_forecast",
+"label": "Rain forecast for the next 7 days",
+"value": "34 mm",
+"points": -8
+},
+{
+"key": "river_now",
+"label": "River level today",
+"value": "higher than 49% of days",
+"points": -2
+},
+{
+"key": "rain_recent",
+"label": "Rain in the past 30 days",
+"value": "179 mm",
+"points": 0
+},
+{
+"key": "local_pattern",
+"label": "Flood history for this month",
+"value": "high on 5% of days in September",
+"points": 0
+}
+]
+}
+},
+{
+"district": "temerloh",
+"date": "2025-10-31",
+"month": 10,
+"features": {
+"rain_next7": 34.4,
+"rain_next3": 23.1,
+"rain_max1": 20.6,
+"rain_next7_rel": 0.811554267973332,
+"rain_past3": 0.0,
+"rain_past7": 2.3,
+"rain_past14": 81.80000000000001,
+"rain_past30": 188.5,
+"rain_past30_rel": 1.0376413339058252,
+"river_pct": 53.5,
+"river_change3": -25.0,
+"month_high_share": 0.0581,
+"river_size": 2.6751
+},
+"raw": 29.81195,
+"base": 34.075125,
+"contrib": [
+-1.800175,
+-5.0000000000061104e-05,
+0.697575,
+-3.755125000000001,
+0.2977250000000001,
+-0.07117500000000013,
+-0.29674999999999985,
+0.15094999999999992,
+-0.0034250000000000114,
+1.0878,
+-0.13110000000000008,
+-0.3193250000000001,
+-0.12009999999999996
+],
+"scored": {
+"raw": 29.81195,
+"score": 30,
+"level": "LOW",
+"base": 34,
+"drivers": [
+{
+"key": "rain_forecast",
+"label": "Rain forecast for the next 7 days",
+"value": "34 mm",
+"points": -5
+},
+{
+"key": "river_now",
+"label": "River level today",
+"value": "higher than 54% of days",
+"points": 1
+},
+{
+"key": "rain_recent",
+"label": "Rain in the past 30 days",
+"value": "189 mm",
+"points": 0
+},
+{
+"key": "local_pattern",
+"label": "Flood history for this month",
+"value": "high on 6% of days in October",
+"points": 0
+}
+]
+}
+},
+{
+"district": "hilir-perak",
+"date": "2025-10-16",
+"month": 10,
+"features": {
+"rain_next7": 108.1,
+"rain_next3": 63.8,
+"rain_max1": 33.9,
+"rain_next7_rel": 1.5917025327359173,
+"rain_past3": 26.4,
+"rain_past7": 45.2,
+"rain_past14": 156.29999999999998,
+"rain_past30": 211.89999999999995,
+"rain_past30_rel": 0.7280210813466499,
+"river_pct": 27.248756218905474,
+"river_change3": 11.445032576016288,
+"month_high_share": 0.2226,
+"river_size": 2.6245
+},
+"raw": 32.03532499999999,
+"base": 34.075125,
+"contrib": [
+3.0537750000000004,
+-0.24949999999999992,
+1.2951749999999997,
+9.518424999999999,
+-0.7171250000000001,
+-0.03935000000000013,
+-0.19764999999999996,
+-0.5458749999999999,
+-1.0718750000000001,
+-16.233025,
+-0.31960000000000033,
+7.938600000000001,
+-4.471774999999999
+],
+"scored": {
+"raw": 32.03532499999999,
+"score": 32,
+"level": "LOW",
+"base": 34,
+"drivers": [
+{
+"key": "river_now",
+"label": "River level today",
+"value": "higher than 27% of days",
+"points": -17
+},
+{
+"key": "rain_forecast",
+"label": "Rain forecast for the next 7 days",
+"value": "108 mm",
+"points": 14
+},
+{
+"key": "local_pattern",
+"label": "Flood history for this month",
+"value": "high on 22% of days in October",
+"points": 4
+},
+{
+"key": "rain_recent",
+"label": "Rain in the past 30 days",
+"value": "212 mm",
+"points": -3
+}
+]
+}
+},
+{
+"district": "kinta",
+"date": "2024-11-10",
+"month": 11,
+"features": {
+"rain_next7": 110.1,
+"rain_next3": 50.0,
+"rain_max1": 33.2,
+"rain_next7_rel": 1.9885168120878705,
+"rain_past3": 63.2,
+"rain_past7": 120.1,
+"rain_past14": 175.10000000000002,
+"rain_past30": 428.7,
+"rain_past30_rel": 1.806642476958671,
+"river_pct": 92.89111014744145,
+"river_change3": 41.30440350076479,
+"month_high_share": 0.3233,
+"river_size": 1.4819
+},
+"raw": 74.65127500000001,
+"base": 34.075125,
+"contrib": [
+1.8992499999999999,
+-0.11247499999999952,
+1.1006499999999995,
+12.222899999999992,
+-0.4599999999999998,
+-0.11312499999999978,
+-0.05519999999999996,
+-0.04157499999999992,
+0.0637000000000004,
+22.22947500000001,
+0.40962500000000046,
+3.1732000000000005,
+0.2597249999999999
+],
+"scored": {
+"raw": 74.65127500000001,
+"score": 75,
+"level": "HIGH",
+"base": 34,
+"drivers": [
+{
+"key": "river_now",
+"label": "River level today",
+"value": "higher than 93% of days",
+"points": 23
+},
+{
+"key": "rain_forecast",
+"label": "Rain forecast for the next 7 days",
+"value": "110 mm",
+"points": 15
+},
+{
+"key": "local_pattern",
+"label": "Flood history for this month",
+"value": "high on 32% of days in November",
+"points": 4
+},
+{
+"key": "rain_recent",
+"label": "Rain in the past 30 days",
+"value": "429 mm",
+"points": -1
+}
+]
+}
+},
+{
+"district": "kuala-selangor",
+"date": "2024-03-11",
+"month": 3,
+"features": {
+"rain_next7": 27.1,
+"rain_next3": 5.0,
+"rain_max1": 15.5,
+"rain_next7_rel": 0.5549400930906887,
+"rain_past3": 72.1,
+"rain_past7": 128.0,
+"rain_past14": 169.10000000000002,
+"rain_past30": 273.9,
+"rain_past30_rel": 1.3087166549603657,
+"river_pct": 90.8579766536965,
+"river_change3": -4.448250465487135,
+"month_high_share": 0.0129,
+"river_size": 1.7229
+},
+"raw": 48.92969999999998,
+"base": 34.075125,
+"contrib": [
+-0.9592749999999993,
+-3.2330250000000005,
+-1.2814500000000002,
+-7.753050000000002,
+0.24225000000000002,
+1.29985,
+0.18614999999999995,
+0.0,
+0.23527500000000004,
+27.596899999999987,
+-0.10037500000000002,
+-1.3527,
+-0.025975000000000036
+],
+"scored": {
+"raw": 48.92969999999998,
+"score": 49,
+"level": "MEDIUM",
+"base": 34,
+"drivers": [
+{
+"key": "river_now",
+"label": "River level today",
+"value": "higher than 91% of days",
+"points": 27
+},
+{
+"key": "rain_forecast",
+"label": "Rain forecast for the next 7 days",
+"value": "27 mm",
+"points": -13
+},
+{
+"key": "rain_recent",
+"label": "Rain in the past 30 days",
+"value": "274 mm",
+"points": 2
+},
+{
+"key": "local_pattern",
+"label": "Flood history for this month",
+"value": "high on 1% of days in March",
+"points": -1
+}
+]
+}
+},
+{
+"district": "kota-setar",
+"date": "2023-11-26",
+"month": 11,
+"features": {
+"rain_next7": 143.29999999999998,
+"rain_next3": 103.8,
+"rain_max1": 80.4,
+"rain_next7_rel": 2.831142967780684,
+"rain_past3": 48.5,
+"rain_past7": 103.1,
+"rain_past14": 182.9,
+"rain_past30": 388.60000000000014,
+"rain_past30_rel": 1.7914108166915608,
+"river_pct": 98.60829521976142,
+"river_change3": 5.904806847668397,
+"month_high_share": 0.4767,
+"river_size": 1.4973
+},
+"raw": 94.05959999999997,
+"base": 34.075125,
+"contrib": [
+2.6986750000000006,
+0.13177500000000003,
+4.226674999999998,
+10.437749999999998,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+41.21667499999998,
+0.0,
+1.272925,
+0.0
+],
+"scored": {
+"raw": 94.05959999999997,
+"score": 94,
+"level": "HIGH",
+"base": 34,
+"drivers": [
+{
+"key": "river_now",
+"label": "River level today",
+"value": "higher than 99% of days",
+"points": 41
+},
+{
+"key": "rain_forecast",
+"label": "Rain forecast for the next 7 days",
+"value": "143 mm",
+"points": 18
+},
+{
+"key": "local_pattern",
+"label": "Flood history for this month",
+"value": "high on 48% of days in November",
+"points": 1
+},
+{
+"key": "rain_recent",
+"label": "Rain in the past 30 days",
+"value": "389 mm",
+"points": 0
+}
+]
+}
+},
+{
+"district": "besut",
+"date": "2025-12-07",
+"month": 12,
+"features": {
+"rain_next7": 23.7,
+"rain_next3": 5.6,
+"rain_max1": 8.0,
+"rain_next7_rel": 0.3256684447888926,
+"rain_past3": 19.3,
+"rain_past7": 27.6,
+"rain_past14": 379.9000000000001,
+"rain_past30": 581.6999999999998,
+"rain_past30_rel": 1.8651045574344465,
+"river_pct": 36.833155080213906,
+"river_change3": -31.666844919786094,
+"month_high_share": 0.4554,
+"river_size": 1.483
+},
+"raw": 17.77965,
+"base": 34.075125,
+"contrib": [
+-1.4197250000000001,
+-0.03642500000000002,
+-0.7093,
+-9.376375,
+0.260925,
+-0.9576,
+0.42210000000000003,
+0.0,
+0.06422500000000002,
+-4.880850000000003,
+0.11045000000000008,
+0.2271,
+0.0
+],
+"scored": {
+"raw": 17.77965,
+"score": 18,
+"level": "LOW",
+"base": 34,
+"drivers": [
+{
+"key": "rain_forecast",
+"label": "Rain forecast for the next 7 days",
+"value": "24 mm",
+"points": -11
+},
+{
+"key": "river_now",
+"label": "River level today",
+"value": "higher than 37% of days",
+"points": -5
+},
+{
+"key": "rain_recent",
+"label": "Rain in the past 30 days",
+"value": "582 mm",
+"points": 0
+},
+{
+"key": "local_pattern",
+"label": "Flood history for this month",
+"value": "high on 46% of days in December",
+"points": 0
+}
+]
+}
+},
+{
+"district": "sibu",
+"date": "2025-06-11",
+"month": 6,
+"features": {
+"rain_next7": 22.9,
+"rain_next3": 10.2,
+"rain_max1": 9.7,
+"rain_next7_rel": 0.37059513695027707,
+"rain_past3": 0.4,
+"rain_past7": 20.499999999999996,
+"rain_past14": 51.199999999999996,
+"rain_past30": 150.3,
+"rain_past30_rel": 0.5675446049277825,
+"river_pct": 17.198724764899737,
+"river_change3": -0.7292799368340255,
+"month_high_share": 0.0,
+"river_size": 3.5279
+},
+"raw": 11.859000000000004,
+"base": 34.075125,
+"contrib": [
+-0.9128999999999998,
+0.0,
+-0.54545,
+-8.677099999999998,
+-0.16180000000000003,
+-0.9910249999999999,
+-0.286975,
+-0.007299999999999996,
+0.05492499999999998,
+-10.442699999999999,
+0.0,
+-0.21685000000000004,
+-0.02895000000000003
+],
+"scored": {
+"raw": 11.859000000000004,
+"score": 12,
+"level": "LOW",
+"base": 34,
+"drivers": [
+{
+"key": "river_now",
+"label": "River level today",
+"value": "higher than 17% of days",
+"points": -11
+},
+{
+"key": "rain_forecast",
+"label": "Rain forecast for the next 7 days",
+"value": "23 mm",
+"points": -10
+},
+{
+"key": "rain_recent",
+"label": "Rain in the past 30 days",
+"value": "150 mm",
+"points": -1
+},
+{
+"key": "local_pattern",
+"label": "Flood history for this month",
+"value": "high on 0% of days in June",
+"points": 0
+}
+]
+}
+},
+{
+"district": "kota-belud",
+"date": "2023-06-10",
+"month": 6,
+"features": {
+"rain_next7": 14.8,
+"rain_next3": 3.8,
+"rain_max1": 6.2,
+"rain_next7_rel": 0.3761605697307656,
+"rain_past3": 2.8,
+"rain_past7": 12.1,
+"rain_past14": 17.9,
+"rain_past30": 108.19999999999999,
+"rain_past30_rel": 0.6416757106173014,
+"river_pct": 15.956496519721576,
+"river_change3": -6.622589596271396,
+"month_high_share": 0.12,
+"river_size": 1.6033
+},
+"raw": 11.868300000000001,
+"base": 34.075125,
+"contrib": [
+-1.814125,
+0.0,
+-0.54545,
+-8.092200000000002,
+-0.12797500000000003,
+-0.94695,
+-0.286975,
+-0.007299999999999996,
+0.12235,
+-10.614325000000003,
+0.0,
+0.10612499999999998,
+0.0
+],
+"scored": {
+"raw": 11.868300000000001,
+"score": 12,
+"level": "LOW",
+"base": 34,
+"drivers": [
+{
+"key": "river_now",
+"label": "River level today",
+"value": "higher than 16% of days",
+"points": -11
+},
+{
+"key": "rain_forecast",
+"label": "Rain forecast for the next 7 days",
+"value": "15 mm",
+"points": -10
+},
+{
+"key": "rain_recent",
+"label": "Rain in the past 30 days",
+"value": "108 mm",
+"points": -1
+},
+{
+"key": "local_pattern",
+"label": "Flood history for this month",
+"value": "high on 12% of days in June",
+"points": 0
+}
+]
+}
+},
+{
+"district": "pasir-mas",
+"date": "2025-04-27",
+"month": 4,
+"features": {
+"rain_next7": 41.8,
+"rain_next3": 4.2,
+"rain_max1": 15.6,
+"rain_next7_rel": 0.7233886431444216,
+"rain_past3": 43.2,
+"rain_past7": 72.80000000000001,
+"rain_past14": 106.5,
+"rain_past30": 314.7,
+"rain_past30_rel": 1.2707757910549016,
+"river_pct": 77.0,
+"river_change3": 46.0,
+"month_high_share": 0.02,
+"river_size": 2.5393
+},
+"raw": 33.38005,
+"base": 34.075125,
+"contrib": [
+-1.3138749999999995,
+-0.28080000000000005,
+-0.5027749999999996,
+-7.894725000000003,
+0.22967500000000002,
+1.45195,
+0.2516999999999999,
+0.0,
+-0.10082500000000003,
+9.594699999999996,
+0.31400000000000006,
+-2.4441000000000006,
+0.0
+],
+"scored": {
+"raw": 33.38005,
+"score": 33,
+"level": "LOW",
+"base": 34,
+"drivers": [
+{
+"key": "rain_forecast",
+"label": "Rain forecast for the next 7 days",
+"value": "42 mm",
+"points": -10
+},
+{
+"key": "river_now",
+"label": "River level today",
+"value": "higher than 77% of days",
+"points": 10
+},
+{
+"key": "local_pattern",
+"label": "Flood history for this month",
+"value": "high on 2% of days in April",
+"points": -3
+},
+{
+"key": "rain_recent",
+"label": "Rain in the past 30 days",
+"value": "315 mm",
+"points": 2
+}
+]
+}
+},
+{
+"district": "kuala-krai",
+"date": "2023-09-24",
+"month": 9,
+"features": {
+"rain_next7": 98.5,
+"rain_next3": 74.89999999999999,
+"rain_max1": 46.8,
+"rain_next7_rel": 1.6992631925791364,
+"rain_past3": 49.5,
+"rain_past7": 153.7,
+"rain_past14": 213.5,
+"rain_past30": 393.70000000000005,
+"rain_past30_rel": 1.5847713815326032,
+"river_pct": 93.96097783176435,
+"river_change3": 11.148170782815527,
+"month_high_share": 0.0933,
+"river_size": 2.4746
+},
+"raw": 73.938725,
+"base": 34.075125,
+"contrib": [
+1.37495,
+1.5263499999999997,
+3.7331500000000006,
+6.821225000000001,
+0.28377500000000017,
+0.0,
+-0.1256499999999999,
+0.025700000000000146,
+-0.04837500000000006,
+27.7908,
+0.04939999999999998,
+-1.5213500000000002,
+-0.04637499999999974
+],
+"scored": {
+"raw": 73.938725,
+"score": 74,
+"level": "HIGH",
+"base": 34,
+"drivers": [
+{
+"key": "river_now",
+"label": "River level today",
+"value": "higher than 94% of days",
+"points": 28
+},
+{
+"key": "rain_forecast",
+"label": "Rain forecast for the next 7 days",
+"value": "99 mm",
+"points": 14
+},
+{
+"key": "local_pattern",
+"label": "Flood history for this month",
+"value": "high on 9% of days in September",
+"points": -2
+},
+{
+"key": "rain_recent",
+"label": "Rain in the past 30 days",
+"value": "394 mm",
+"points": 0
+}
+]
+}
+},
+{
+"district": "sibu",
+"date": "2025-02-23",
+"month": 2,
+"features": {
+"rain_next7": 148.0,
+"rain_next3": 89.80000000000001,
+"rain_max1": 34.6,
+"rain_next7_rel": 2.3951126754865073,
+"rain_past3": 31.7,
+"rain_past7": 55.300000000000004,
+"rain_past14": 74.5,
+"rain_past30": 392.00000000000017,
+"rain_past30_rel": 1.480222788634004,
+"river_pct": 56.5,
+"river_change3": 2.6669421487603273,
+"month_high_share": 0.2411,
+"river_size": 3.5279
+},
+"raw": 56.535974999999986,
+"base": 34.075125,
+"contrib": [
+6.601125000000001,
+-0.38365000000000027,
+-1.4953999999999998,
+21.53622499999999,
+-0.3321249999999997,
+0.23665000000000003,
+0.14852499999999988,
+-1.139725,
+0.14227499999999987,
+-8.9107,
+0.20694999999999997,
+9.421425000000001,
+-3.5707250000000004
+],
+"scored": {
+"raw": 56.535974999999986,
+"score": 57,
+"level": "MEDIUM",
+"base": 34,
+"drivers": [
+{
+"key": "rain_forecast",
+"label": "Rain forecast for the next 7 days",
+"value": "148 mm",
+"points": 26
+},
+{
+"key": "river_now",
+"label": "River level today",
+"value": "higher than 57% of days",
+"points": -8
+},
+{
+"key": "local_pattern",
+"label": "Flood history for this month",
+"value": "high on 24% of days in February",
+"points": 6
+},
+{
+"key": "rain_recent",
+"label": "Rain in the past 30 days",
+"value": "392 mm",
+"points": -1
+}
+]
+}
+},
+{
+"district": "seberang-perai-tengah",
+"date": "2025-02-16",
+"month": 2,
+"features": {
+"rain_next7": 77.8,
+"rain_next3": 10.100000000000001,
+"rain_max1": 24.6,
+"rain_next7_rel": 1.5465290560606841,
+"rain_past3": 45.1,
+"rain_past7": 51.8,
+"rain_past14": 52.900000000000006,
+"rain_past30": 159.99999999999997,
+"rain_past30_rel": 0.7421219120771063,
+"river_pct": 35.913043478260875,
+"river_change3": 23.526679841897234,
+"month_high_share": 0.0248,
+"river_size": 1.3964
+},
+"raw": 32.55857500000002,
+"base": 34.075125,
+"contrib": [
+2.690175000000001,
+0.6402,
+0.7007249999999997,
+9.65015,
+-0.8579249999999996,
+0.11259999999999977,
+0.3596499999999999,
+0.03380000000000001,
+-0.036925000000000006,
+-10.908174999999998,
+-0.12387499999999996,
+-4.061724999999998,
+0.28477500000000006
+],
+"scored": {
+"raw": 32.55857500000002,
+"score": 33,
+"level": "LOW",
+"base": 34,
+"drivers": [
+{
+"key": "rain_forecast",
+"label": "Rain forecast for the next 7 days",
+"value": "78 mm",
+"points": 14
+},
+{
+"key": "river_now",
+"label": "River level today",
+"value": "higher than 36% of days",
+"points": -11
+},
+{
+"key": "local_pattern",
+"label": "Flood history for this month",
+"value": "high on 2% of days in February",
+"points": -4
+},
+{
+"key": "rain_recent",
+"label": "Rain in the past 30 days",
+"value": "160 mm",
+"points": 0
+}
+]
+}
+},
+{
+"district": "kuala-selangor",
+"date": "2023-05-18",
+"month": 5,
+"features": {
+"rain_next7": 47.300000000000004,
+"rain_next3": 28.000000000000004,
+"rain_max1": 16.5,
+"rain_next7_rel": 0.9685854761324567,
+"rain_past3": 21.6,
+"rain_past7": 31.5,
+"rain_past14": 93.1,
+"rain_past30": 234.9,
+"rain_past30_rel": 1.1223714576494703,
+"river_pct": 45.61224489795919,
+"river_change3": -0.9573753552053716,
+"month_high_share": 0.0645,
+"river_size": 1.7229
+},
+"raw": 27.666050000000002,
+"base": 34.075125,
+"contrib": [
+-0.9999499999999998,
+-0.09912499999999999,
+-0.4265999999999999,
+-1.1058,
+0.11292500000000016,
+-0.7682999999999998,
+-0.22859999999999997,
+0.023899999999999987,
+0.002850000000000019,
+-2.3214000000000015,
+-0.017100000000000025,
+-0.6179000000000002,
+0.036025000000000064
+],
+"scored": {
+"raw": 27.666050000000002,
+"score": 28,
+"level": "LOW",
+"base": 34,
+"drivers": [
+{
+"key": "rain_forecast",
+"label": "Rain forecast for the next 7 days",
+"value": "47 mm",
+"points": -3
+},
+{
+"key": "river_now",
+"label": "River level today",
+"value": "higher than 46% of days",
+"points": -2
+},
+{
+"key": "rain_recent",
+"label": "Rain in the past 30 days",
+"value": "235 mm",
+"points": -1
+},
+{
+"key": "local_pattern",
+"label": "Flood history for this month",
+"value": "high on 6% of days in May",
+"points": 0
+}
+]
+}
+},
+{
+"district": "kuala-selangor",
+"date": "2025-06-17",
+"month": 6,
+"features": {
+"rain_next7": 26.200000000000003,
+"rain_next3": 21.0,
+"rain_max1": 20.9,
+"rain_next7_rel": 0.5365103483016991,
+"rain_past3": 31.2,
+"rain_past7": 51.4,
+"rain_past14": 113.7,
+"rain_past30": 187.2,
+"rain_past30_rel": 0.8944569470922981,
+"river_pct": 15.951612903225808,
+"river_change3": 4.163012614625517,
+"month_high_share": 0.0,
+"river_size": 1.7229
+},
+"raw": 12.465800000000002,
+"base": 34.075125,
+"contrib": [
+-1.4677999999999998,
+0.0,
+0.602525,
+-5.7086749999999995,
+-0.254925,
+0.9402500000000004,
+0.2516999999999999,
+-0.020425000000000006,
+0.10312499999999983,
+-15.1815,
+-0.07634999999999996,
+-0.7139249999999999,
+-0.0833250000000001
+],
+"scored": {
+"raw": 12.465800000000002,
+"score": 12,
+"level": "LOW",
+"base": 34,
+"drivers": [
+{
+"key": "river_now",
+"label": "River level today",
+"value": "higher than 16% of days",
+"points": -15
+},
+{
+"key": "rain_forecast",
+"label": "Rain forecast for the next 7 days",
+"value": "26 mm",
+"points": -7
+},
+{
+"key": "rain_recent",
+"label": "Rain in the past 30 days",
+"value": "187 mm",
+"points": 1
+},
+{
+"key": "local_pattern",
+"label": "Flood history for this month",
+"value": "high on 0% of days in June",
+"points": -1
+}
+]
+}
+},
+{
+"district": "hulu-terengganu",
+"date": "2024-12-21",
+"month": 12,
+"features": {
+"rain_next7": 13.9,
+"rain_next3": 12.0,
+"rain_max1": 5.2,
+"rain_next7_rel": 0.23880248285862032,
+"rain_past3": 57.7,
+"rain_past7": 125.4,
+"rain_past14": 254.9,
+"rain_past30": 725.0000000000001,
+"rain_past30_rel": 2.906289209850116,
+"river_pct": 82.57936683639583,
+"river_change3": -11.081421011183977,
+"month_high_share": 0.4092,
+"river_size": 1.7473
+},
+"raw": 34.599475000000005,
+"base": 34.075125,
+"contrib": [
+-2.6801500000000003,
+-0.3013000000000007,
+-0.874775,
+-11.255174999999998,
+0.24225000000000002,
+1.4358250000000001,
+0.13679999999999967,
+0.0,
+0.28282500000000005,
+14.138499999999999,
+-1.2822749999999998,
+0.6818250000000002,
+0.0
+],
+"scored": {
+"raw": 34.599475000000005,
+"score": 35,
+"level": "MEDIUM",
+"base": 34,
+"drivers": [
+{
+"key": "rain_forecast",
+"label": "Rain forecast for the next 7 days",
+"value": "14 mm",
+"points": -15
+},
+{
+"key": "river_now",
+"label": "River level today",
+"value": "higher than 83% of days",
+"points": 13
+},
+{
+"key": "rain_recent",
+"label": "Rain in the past 30 days",
+"value": "725 mm",
+"points": 2
+},
+{
+"key": "local_pattern",
+"label": "Flood history for this month",
+"value": "high on 41% of days in December",
+"points": 1
+}
+]
+}
+},
+{
+"district": "alor-gajah",
+"date": "2023-08-06",
+"month": 8,
+"features": {
+"rain_next7": 110.5,
+"rain_next3": 26.299999999999997,
+"rain_max1": 52.0,
+"rain_next7_rel": 2.395040856579318,
+"rain_past3": 27.6,
+"rain_past7": 34.4,
+"rain_past14": 77.60000000000002,
+"rain_past30": 175.09999999999994,
+"rain_past30_rel": 0.8855510038941987,
+"river_pct": 77.30263157894737,
+"river_change3": 9.621143375680589,
+"month_high_share": 0.0323,
+"river_size": 1.0056
+},
+"raw": 60.97594999999998,
+"base": 34.075125,
+"contrib": [
+3.589875,
+-0.14735000000000015,
+1.746575,
+17.301124999999992,
+0.0,
+0.0,
+-0.01504999999999992,
+3.0756,
+1.1856750000000003,
+6.9320249999999985,
+-0.416025,
+-6.924124999999999,
+0.5725
+],
+"scored": {
+"raw": 60.97594999999998,
+"score": 61,
+"level": "MEDIUM",
+"base": 34,
+"drivers": [
+{
+"key": "rain_forecast",
+"label": "Rain forecast for the next 7 days",
+"value": "111 mm",
+"points": 22
+},
+{
+"key": "river_now",
+"label": "River level today",
+"value": "higher than 77% of days",
+"points": 7
+},
+{
+"key": "local_pattern",
+"label": "Flood history for this month",
+"value": "high on 3% of days in August",
+"points": -6
+},
+{
+"key": "rain_recent",
+"label": "Rain in the past 30 days",
+"value": "175 mm",
+"points": 4
+}
+]
+}
+},
+{
+"district": "seberang-perai-tengah",
+"date": "2025-07-06",
+"month": 7,
+"features": {
+"rain_next7": 38.7,
+"rain_next3": 8.9,
+"rain_max1": 14.3,
+"rain_next7_rel": 0.7692888749299291,
+"rain_past3": 0.9,
+"rain_past7": 5.5,
+"rain_past14": 13.400000000000002,
+"rain_past30": 93.89999999999999,
+"rain_past30_rel": 0.4355327971502518,
+"river_pct": 11.301204819277107,
+"river_change3": -8.898795180722896,
+"month_high_share": 0.0258,
+"river_size": 1.3964
+},
+"raw": 16.386425,
+"base": 34.075125,
+"contrib": [
+-0.9561249999999998,
+0.27949999999999997,
+-0.5170999999999999,
+-1.744474999999999,
+0.036275000000000016,
+-0.37114999999999987,
+-0.016975000000000007,
+0.0,
+-0.3673750000000002,
+-13.981525000000005,
+0.529325,
+-0.8496500000000001,
+0.27057499999999995
+],
+"scored": {
+"raw": 16.386425,
+"score": 16,
+"level": "LOW",
+"base": 34,
+"drivers": [
+{
+"key": "river_now",
+"label": "River level today",
+"value": "higher than 11% of days",
+"points": -13
+},
+{
+"key": "rain_forecast",
+"label": "Rain forecast for the next 7 days",
+"value": "39 mm",
+"points": -3
+},
+{
+"key": "rain_recent",
+"label": "Rain in the past 30 days",
+"value": "94 mm",
+"points": -1
+},
+{
+"key": "local_pattern",
+"label": "Flood history for this month",
+"value": "high on 3% of days in July",
+"points": -1
+}
+]
+}
+},
+{
+"district": "kota-bharu",
+"date": "2025-10-03",
+"month": 10,
+"features": {
+"rain_next7": 76.60000000000001,
+"rain_next3": 49.400000000000006,
+"rain_max1": 26.1,
+"rain_next7_rel": 1.2051604782882317,
+"rain_past3": 10.599999999999998,
+"rain_past7": 23.099999999999998,
+"rain_past14": 24.599999999999998,
+"rain_past30": 188.5,
+"rain_past30_rel": 0.6919970631424377,
+"river_pct": 63.69965870307168,
+"river_change3": 22.947831587860776,
+"month_high_share": 0.1806,
+"river_size": 2.5398
+},
+"raw": 47.35375,
+"base": 34.075125,
+"contrib": [
+1.8123750000000007,
+-0.5839749999999995,
+3.676874999999998,
+3.2448000000000006,
+1.2708249999999996,
+0.5535500000000001,
+0.5973,
+0.2218250000000001,
+-0.2382999999999999,
+-4.7587,
+0.10227500000000003,
+7.905424999999998,
+-0.5256500000000001
+],
+"scored": {
+"raw": 47.35375,
+"score": 47,
+"level": "MEDIUM",
+"base": 34,
+"drivers": [
+{
+"key": "rain_forecast",
+"label": "Rain forecast for the next 7 days",
+"value": "77 mm",
+"points": 8
+},
+{
+"key": "local_pattern",
+"label": "Flood history for this month",
+"value": "high on 18% of days in October",
+"points": 7
+},
+{
+"key": "river_now",
+"label": "River level today",
+"value": "higher than 64% of days",
+"points": -5
+},
+{
+"key": "rain_recent",
+"label": "Rain in the past 30 days",
+"value": "189 mm",
+"points": 3
+}
+]
+}
+},
+{
+"district": "segamat",
+"date": "2024-12-26",
+"month": 12,
+"features": {
+"rain_next7": 42.7,
+"rain_next3": 1.1,
+"rain_max1": 19.9,
+"rain_next7_rel": 0.971941173658801,
+"rain_past3": 55.8,
+"rain_past7": 89.1,
+"rain_past14": 159.1,
+"rain_past30": 328.40000000000003,
+"rain_past30_rel": 1.7441829586314221,
+"river_pct": 94.7695394277739,
+"river_change3": -0.8718015759951925,
+"month_high_share": 0.3003,
+"river_size": 1.0641
+},
+"raw": 61.885575,
+"base": 34.075125,
+"contrib": [
+-0.6046999999999991,
+-2.9379,
+0.012999999999999545,
+-5.169975,
+0.0,
+1.5984250000000002,
+0.0673,
+0.0,
+0.23527500000000004,
+33.17587500000001,
+0.4916749999999997,
+0.941475,
+0.0
+],
+"scored": {
+"raw": 61.885575,
+"score": 62,
+"level": "MEDIUM",
+"base": 34,
+"drivers": [
+{
+"key": "river_now",
+"label": "River level today",
+"value": "higher than 95% of days",
+"points": 34
+},
+{
+"key": "rain_forecast",
+"label": "Rain forecast for the next 7 days",
+"value": "43 mm",
+"points": -9
+},
+{
+"key": "rain_recent",
+"label": "Rain in the past 30 days",
+"value": "328 mm",
+"points": 2
+},
+{
+"key": "local_pattern",
+"label": "Flood history for this month",
+"value": "high on 30% of days in December",
+"points": 1
+}
+]
+}
+},
+{
+"district": "temerloh",
+"date": "2025-06-30",
+"month": 6,
+"features": {
+"rain_next7": 12.2,
+"rain_next3": 3.9,
+"rain_max1": 4.6,
+"rain_next7_rel": 0.28781866480449564,
+"rain_past3": 15.600000000000001,
+"rain_past7": 44.3,
+"rain_past14": 103.7,
+"rain_past30": 193.3,
+"rain_past30_rel": 1.0640640310026315,
+"river_pct": 22.149091444435097,
+"river_change3": -0.3855268664956668,
+"month_high_share": 0.0,
+"river_size": 2.6751
+},
+"raw": 11.459575000000001,
+"base": 34.075125,
+"contrib": [
+-2.2890249999999996,
+0.0,
+-0.5145,
+-8.763449999999999,
+-0.16180000000000003,
+0.25237500000000007,
+0.42210000000000003,
+0.013125000000000008,
+0.15135000000000004,
+-11.649675000000002,
+-0.01549999999999998,
+-0.060550000000000014,
+0.0
+],
+"scored": {
+"raw": 11.459575000000001,
+"score": 11,
+"level": "LOW",
+"base": 34,
+"drivers": [
+{
+"key": "rain_forecast",
+"label": "Rain forecast for the next 7 days",
+"value": "12 mm",
+"points": -12
+},
+{
+"key": "river_now",
+"label": "River level today",
+"value": "higher than 22% of days",
+"points": -12
+},
+{
+"key": "rain_recent",
+"label": "Rain in the past 30 days",
+"value": "193 mm",
+"points": 1
+},
+{
+"key": "local_pattern",
+"label": "Flood history for this month",
+"value": "high on 0% of days in June",
+"points": 0
+}
+]
+}
+},
+{
+"district": "baling",
+"date": "2024-01-13",
+"month": 1,
+"features": {
+"rain_next7": 11.1,
+"rain_next3": 8.0,
+"rain_max1": 6.0,
+"rain_next7_rel": 0.1979124691987576,
+"rain_past3": 0.8,
+"rain_past7": 45.50000000000001,
+"rain_past14": 75.2,
+"rain_past30": 278.09999999999997,
+"rain_past30_rel": 1.1569855969646288,
+"river_pct": 28.15596330275229,
+"river_change3": -17.03347769103653,
+"month_high_share": 0.0387,
+"river_size": 1.1509
+},
+"raw": 12.678325000000001,
+"base": 34.075125,
+"contrib": [
+-2.490675,
+0.03215000000000003,
+-0.54545,
+-9.626025000000002,
+-0.16180000000000003,
+0.23472500000000007,
+0.024700000000000034,
+0.068275,
+0.093225,
+-9.044125000000001,
+0.0,
+0.018199999999999994,
+0.0
+],
+"scored": {
+"raw": 12.678325000000001,
+"score": 13,
+"level": "LOW",
+"base": 34,
+"drivers": [
+{
+"key": "rain_forecast",
+"label": "Rain forecast for the next 7 days",
+"value": "11 mm",
+"points": -12
+},
+{
+"key": "river_now",
+"label": "River level today",
+"value": "higher than 28% of days",
+"points": -9
+},
+{
+"key": "rain_recent",
+"label": "Rain in the past 30 days",
+"value": "278 mm",
+"points": 0
+},
+{
+"key": "local_pattern",
+"label": "Flood history for this month",
+"value": "high on 4% of days in January",
+"points": 0
+}
+]
+}
+},
+{
+"district": "perlis",
+"date": "2025-04-02",
+"month": 4,
+"features": {
+"rain_next7": 46.7,
+"rain_next3": 21.0,
+"rain_max1": 14.6,
+"rain_next7_rel": 1.1311532191845524,
+"rain_past3": 8.4,
+"rain_past7": 42.49999999999999,
+"rain_past14": 54.29999999999999,
+"rain_past30": 111.90000000000002,
+"rain_past30_rel": 0.6324284914969736,
+"river_pct": 26.0,
+"river_change3": -4.833333333333336,
+"month_high_share": 0.0,
+"river_size": 0.8363
+},
+"raw": 22.999499999999994,
+"base": 34.075125,
+"contrib": [
+-2.4469749999999992,
+-0.21347499999999986,
+-0.588275,
+9.418724999999998,
+-0.18702499999999994,
+-0.21130000000000013,
+0.40245,
+0.0,
+-0.08032500000000002,
+-13.360600000000005,
+-0.08672499999999998,
+-4.348574999999999,
+0.626475
+],
+"scored": {
+"raw": 22.999499999999994,
+"score": 23,
+"level": "LOW",
+"base": 34,
+"drivers": [
+{
+"key": "river_now",
+"label": "River level today",
+"value": "higher than 26% of days",
+"points": -13
+},
+{
+"key": "rain_forecast",
+"label": "Rain forecast for the next 7 days",
+"value": "47 mm",
+"points": 6
+},
+{
+"key": "local_pattern",
+"label": "Flood history for this month",
+"value": "high on 0% of days in April",
+"points": -4
+},
+{
+"key": "rain_recent",
+"label": "Rain in the past 30 days",
+"value": "112 mm",
+"points": 0
+}
+]
+}
+},
+{
+"district": "kuala-selangor",
+"date": "2024-04-20",
+"month": 4,
+"features": {
+"rain_next7": 128.70000000000002,
+"rain_next3": 41.2,
+"rain_max1": 44.1,
+"rain_next7_rel": 2.635453504825522,
+"rain_past3": 31.200000000000003,
+"rain_past7": 88.4,
+"rain_past14": 158.1,
+"rain_past30": 372.4999999999999,
+"rain_past30_rel": 1.7798355384181674,
+"river_pct": 99.51392389061849,
+"river_change3": 11.682291237557266,
+"month_high_share": 0.0633,
+"river_size": 1.7229
+},
+"raw": 93.52122499999996,
+"base": 34.075125,
+"contrib": [
+1.4337750000000002,
+0.0,
+2.3822249999999996,
+9.152325000000001,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+47.86999999999997,
+0.0,
+-1.3922250000000003,
+0.0
+],
+"scored": {
+"raw": 93.52122499999996,
+"score": 94,
+"level": "HIGH",
+"base": 34,
+"drivers": [
+{
+"key": "river_now",
+"label": "River level today",
+"value": "higher than 100% of days",
+"points": 48
+},
+{
+"key": "rain_forecast",
+"label": "Rain forecast for the next 7 days",
+"value": "129 mm",
+"points": 13
+},
+{
+"key": "local_pattern",
+"label": "Flood history for this month",
+"value": "high on 6% of days in April",
+"points": -1
+},
+{
+"key": "rain_recent",
+"label": "Rain in the past 30 days",
+"value": "372 mm",
+"points": 0
+}
+]
+}
+},
+{
+"district": "kota-tinggi",
+"date": "2024-05-19",
+"month": 5,
+"features": {
+"rain_next7": 108.80000000000001,
+"rain_next3": 39.6,
+"rain_max1": 24.6,
+"rain_next7_rel": 2.1848574119480375,
+"rain_past3": 40.900000000000006,
+"rain_past7": 81.5,
+"rain_past14": 143.5,
+"rain_past30": 381.80000000000007,
+"rain_past30_rel": 1.7889858820993645,
+"river_pct": 75.6013986013986,
+"river_change3": -0.6486013986014001,
+"month_high_share": 0.0,
+"river_size": 1.8874
+},
+"raw": 45.684574999999995,
+"base": 34.075125,
+"contrib": [
+3.161,
+0.0,
+0.5196999999999997,
+17.566699999999994,
+0.0,
+-0.15204999999999985,
+0.14407500000000012,
+-0.4855499999999999,
+-0.349325,
+6.42095,
+0.0,
+-15.21605,
+0.0
+],
+"scored": {
+"raw": 45.684574999999995,
+"score": 46,
+"level": "MEDIUM",
+"base": 34,
+"drivers": [
+{
+"key": "rain_forecast",
+"label": "Rain forecast for the next 7 days",
+"value": "109 mm",
+"points": 21
+},
+{
+"key": "local_pattern",
+"label": "Flood history for this month",
+"value": "high on 0% of days in May",
+"points": -15
+},
+{
+"key": "river_now",
+"label": "River level today",
+"value": "higher than 76% of days",
+"points": 7
+},
+{
+"key": "rain_recent",
+"label": "Rain in the past 30 days",
+"value": "382 mm",
+"points": -1
+}
+]
+}
+},
+{
+"district": "hulu-terengganu",
+"date": "2024-03-04",
+"month": 3,
+"features": {
+"rain_next7": 21.9,
+"rain_next3": 5.4,
+"rain_max1": 11.2,
+"rain_next7_rel": 0.3762427607628622,
+"rain_past3": 25.5,
+"rain_past7": 32.9,
+"rain_past14": 57.4,
+"rain_past30": 117.8,
+"rain_past30_rel": 0.4722218881659912,
+"river_pct": 32.55349228182791,
+"river_change3": 20.779562810795163,
+"month_high_share": 0.0097,
+"river_size": 1.7473
+},
+"raw": 15.705924999999993,
+"base": 34.075125,
+"contrib": [
+-2.56635,
+-0.03642500000000002,
+-0.29552500000000004,
+-8.716349999999998,
+0.24225000000000002,
+-0.9676749999999998,
+0.024700000000000034,
+0.0,
+0.01880000000000006,
+-5.897400000000003,
+-0.010474999999999924,
+-0.11750000000000008,
+-0.047250000000000014
+],
+"scored": {
+"raw": 15.705924999999993,
+"score": 16,
+"level": "LOW",
+"base": 34,
+"drivers": [
+{
+"key": "rain_forecast",
+"label": "Rain forecast for the next 7 days",
+"value": "22 mm",
+"points": -11
+},
+{
+"key": "river_now",
+"label": "River level today",
+"value": "higher than 33% of days",
+"points": -6
+},
+{
+"key": "rain_recent",
+"label": "Rain in the past 30 days",
+"value": "118 mm",
+"points": -1
+},
+{
+"key": "local_pattern",
+"label": "Flood history for this month",
+"value": "high on 1% of days in March",
+"points": 0
+}
+]
+}
+},
+{
+"district": "kota-belud",
+"date": "2023-07-07",
+"month": 7,
+"features": {
+"rain_next7": 51.699999999999996,
+"rain_next3": 19.9,
+"rain_max1": 22.8,
+"rain_next7_rel": 1.3140203685865257,
+"rain_past3": 20.3,
+"rain_past7": 43.400000000000006,
+"rain_past14": 67.9,
+"rain_past30": 121.30000000000001,
+"rain_past30_rel": 0.71936472918557,
+"river_pct": 97.57374627354193,
+"river_change3": -1.199710130066478,
+"month_high_share": 0.1258,
+"river_size": 1.6033
+},
+"raw": 77.67960000000001,
+"base": 34.075125,
+"contrib": [
+-1.3207750000000005,
+-1.5211999999999992,
+-0.6759000000000007,
+4.413000000000002,
+-0.128125,
+0.18045,
+-0.08449999999999988,
+0.12179999999999999,
+0.05044999999999966,
+41.59310000000001,
+-0.10450000000000018,
+1.0806749999999998,
+0.0
+],
+"scored": {
+"raw": 77.67960000000001,
+"score": 78,
+"level": "HIGH",
+"base": 34,
+"drivers": [
+{
+"key": "river_now",
+"label": "River level today",
+"value": "higher than 98% of days",
+"points": 42
+},
+{
+"key": "rain_forecast",
+"label": "Rain forecast for the next 7 days",
+"value": "52 mm",
+"points": 1
+},
+{
+"key": "local_pattern",
+"label": "Flood history for this month",
+"value": "high on 13% of days in July",
+"points": 1
+},
+{
+"key": "rain_recent",
+"label": "Rain in the past 30 days",
+"value": "121 mm",
+"points": 0
+}
+]
+}
+},
+{
+"district": "seberang-perai-tengah",
+"date": "2024-03-21",
+"month": 3,
+"features": {
+"rain_next7": 93.5,
+"rain_next3": 19.5,
+"rain_max1": 57.9,
+"rain_next7_rel": 1.8586178244431102,
+"rain_past3": 1.1,
+"rain_past7": 4.800000000000001,
+"rain_past14": 93.79999999999997,
+"rain_past30": 248.09999999999994,
+"rain_past30_rel": 1.1507527899145629,
+"river_pct": 27.05769230769231,
+"river_change3": -4.530803267528928,
+"month_high_share": 0.0,
+"river_size": 1.3964
+},
+"raw": 33.35119999999998,
+"base": 34.075125,
+"contrib": [
+4.29945,
+-0.06405000000000002,
+0.9012749999999995,
+12.977849999999995,
+1.12685,
+0.7570749999999999,
+0.08902500000000009,
+0.09790000000000001,
+0.1733250000000001,
+-14.179975000000002,
+0.010449999999999982,
+-8.590125000000004,
+1.6770250000000004
+],
+"scored": {
+"raw": 33.35119999999998,
+"score": 33,
+"level": "LOW",
+"base": 34,
+"drivers": [
+{
+"key": "rain_forecast",
+"label": "Rain forecast for the next 7 days",
+"value": "94 mm",
+"points": 18
+},
+{
+"key": "river_now",
+"label": "River level today",
+"value": "higher than 27% of days",
+"points": -14
+},
+{
+"key": "local_pattern",
+"label": "Flood history for this month",
+"value": "high on 0% of days in March",
+"points": -7
+},
+{
+"key": "rain_recent",
+"label": "Rain in the past 30 days",
+"value": "248 mm",
+"points": 2
+}
+]
+}
+},
+{
+"district": "beaufort",
+"date": "2023-10-17",
+"month": 10,
+"features": {
+"rain_next7": 89.5,
+"rain_next3": 17.7,
+"rain_max1": 34.7,
+"rain_next7_rel": 1.5594616633793097,
+"rain_past3": 28.2,
+"rain_past7": 93.89999999999999,
+"rain_past14": 204.0,
+"rain_past30": 415.1000000000001,
+"rain_past30_rel": 1.687645346473468,
+"river_pct": 68.5,
+"river_change3": -10.123987034035665,
+"month_high_share": 0.0548,
+"river_size": 2.6119
+},
+"raw": 45.668974999999996,
+"base": 34.075125,
+"contrib": [
+1.6254250000000003,
+-0.3003499999999999,
+2.0835750000000006,
+8.420799999999998,
+-0.07954999999999987,
+-0.2776249999999999,
+-0.30375000000000013,
+-0.1443250000000001,
+-0.19115000000000001,
+5.8246249999999975,
+0.005749999999999922,
+-4.98995,
+-0.07962500000000006
+],
+"scored": {
+"raw": 45.668974999999996,
+"score": 46,
+"level": "MEDIUM",
+"base": 34,
+"drivers": [
+{
+"key": "rain_forecast",
+"label": "Rain forecast for the next 7 days",
+"value": "90 mm",
+"points": 12
+},
+{
+"key": "river_now",
+"label": "River level today",
+"value": "higher than 69% of days",
+"points": 6
+},
+{
+"key": "local_pattern",
+"label": "Flood history for this month",
+"value": "high on 5% of days in October",
+"points": -5
+},
+{
+"key": "rain_recent",
+"label": "Rain in the past 30 days",
+"value": "415 mm",
+"points": -1
+}
+]
+}
+},
+{
+"district": "kota-tinggi",
+"date": "2025-09-22",
+"month": 9,
+"features": {
+"rain_next7": 48.900000000000006,
+"rain_next3": 10.8,
+"rain_max1": 23.1,
+"rain_next7_rel": 0.9819809507744397,
+"rain_past3": 12.399999999999999,
+"rain_past7": 31.2,
+"rain_past14": 104.5,
+"rain_past30": 228.9,
+"rain_past30_rel": 1.0725481100380945,
+"river_pct": 21.336908690869084,
+"river_change3": -9.67743191569054,
+"month_high_share": 0.0,
+"river_size": 1.8874
+},
+"raw": 20.536225000000005,
+"base": 34.075125,
+"contrib": [
+-1.0334249999999998,
+0.20335,
+0.602525,
+1.8399,
+0.052225000000000056,
+-0.7901499999999999,
+-0.056499999999999995,
+-0.030525000000000004,
+0.022474999999999933,
+-11.408075,
+-0.06984999999999993,
+-2.3795500000000005,
+-0.4913000000000001
+],
+"scored": {
+"raw": 20.536225000000005,
+"score": 21,
+"level": "LOW",
+"base": 34,
+"drivers": [
+{
+"key": "river_now",
+"label": "River level today",
+"value": "higher than 21% of days",
+"points": -11
+},
+{
+"key": "local_pattern",
+"label": "Flood history for this month",
+"value": "high on 0% of days in September",
+"points": -3
+},
+{
+"key": "rain_forecast",
+"label": "Rain forecast for the next 7 days",
+"value": "49 mm",
+"points": 2
+},
+{
+"key": "rain_recent",
+"label": "Rain in the past 30 days",
+"value": "229 mm",
+"points": -1
+}
+]
+}
+},
+{
+"district": "kuantan",
+"date": "2025-01-15",
+"month": 1,
+"features": {
+"rain_next7": 62.199999999999996,
+"rain_next3": 48.3,
+"rain_max1": 19.4,
+"rain_next7_rel": 0.9731583525774614,
+"rain_past3": 49.5,
+"rain_past7": 75.3,
+"rain_past14": 106.1,
+"rain_past30": 245.00000000000006,
+"rain_past30_rel": 0.8944086680977207,
+"river_pct": 41.92391304347826,
+"river_change3": -1.1725189719508649,
+"month_high_share": 0.1355,
+"river_size": 1.5956
+},
+"raw": 31.695475000000005,
+"base": 34.075125,
+"contrib": [
+3.2509499999999996,
+-0.08085000000000005,
+-0.7436000000000007,
+-3.0058749999999996,
+-0.23562499999999992,
+0.28744999999999993,
+0.3611749999999997,
+0.024475000000000156,
+-0.09809999999999981,
+-7.880425,
+-0.07642499999999988,
+5.249549999999999,
+0.5676500000000003
+],
+"scored": {
+"raw": 31.695475000000005,
+"score": 32,
+"level": "LOW",
+"base": 34,
+"drivers": [
+{
+"key": "river_now",
+"label": "River level today",
+"value": "higher than 42% of days",
+"points": -8
+},
+{
+"key": "local_pattern",
+"label": "Flood history for this month",
+"value": "high on 14% of days in January",
+"points": 6
+},
+{
+"key": "rain_forecast",
+"label": "Rain forecast for the next 7 days",
+"value": "62 mm",
+"points": 0
+},
+{
+"key": "rain_recent",
+"label": "Rain in the past 30 days",
+"value": "245 mm",
+"points": 0
+}
+]
+}
+},
+{
+"district": "seremban",
+"date": "2023-10-26",
+"month": 10,
+"features": {
+"rain_next7": 99.0,
+"rain_next3": 23.700000000000003,
+"rain_max1": 37.1,
+"rain_next7_rel": 1.8763824105259368,
+"rain_past3": 30.8,
+"rain_past7": 106.49999999999999,
+"rain_past14": 173.1,
+"rain_past30": 331.8,
+"rain_past30_rel": 1.4673689517466468,
+"river_pct": 89.06378713322398,
+"river_change3": 6.174898244335097,
+"month_high_share": 0.1452,
+"river_size": 1.0506
+},
+"raw": 69.956825,
+"base": 34.075125,
+"contrib": [
+1.7377249999999997,
+-0.13187500000000013,
+2.316674999999999,
+12.263299999999997,
+0.08234999999999992,
+-0.16207499999999975,
+-0.07067499999999978,
+0.05147500000000029,
+-0.05922500000000017,
+15.396450000000002,
+0.055350000000000676,
+3.092250000000001,
+1.3099749999999988
+],
+"scored": {
+"raw": 69.956825,
+"score": 70,
+"level": "HIGH",
+"base": 34,
+"drivers": [
+{
+"key": "rain_forecast",
+"label": "Rain forecast for the next 7 days",
+"value": "99 mm",
+"points": 16
+},
+{
+"key": "river_now",
+"label": "River level today",
+"value": "higher than 89% of days",
+"points": 16
+},
+{
+"key": "local_pattern",
+"label": "Flood history for this month",
+"value": "high on 15% of days in October",
+"points": 4
+},
+{
+"key": "rain_recent",
+"label": "Rain in the past 30 days",
+"value": "332 mm",
+"points": 0
+}
+]
+}
+},
+{
+"district": "hilir-perak",
+"date": "2024-03-16",
+"month": 3,
+"features": {
+"rain_next7": 41.00000000000001,
+"rain_next3": 7.9,
+"rain_max1": 22.1,
+"rain_next7_rel": 0.6036984629248161,
+"rain_past3": 6.6,
+"rain_past7": 39.900000000000006,
+"rain_past14": 188.2,
+"rain_past30": 385.39999999999986,
+"rain_past30_rel": 1.324111962015096,
+"river_pct": 28.928571428571427,
+"river_change3": -35.97040117416829,
+"month_high_share": 0.0581,
+"river_size": 2.6245
+},
+"raw": 19.026075000000006,
+"base": 34.075125,
+"contrib": [
+-1.0564749999999996,
+0.0,
+0.6712499999999999,
+-4.690225000000001,
+-0.008449999999999935,
+-1.150475,
+0.2516999999999999,
+-0.034274999999999965,
+0.13317499999999988,
+-9.899899999999997,
+0.23045,
+0.6023249999999998,
+-0.09815000000000018
+],
+"scored": {
+"raw": 19.026075000000006,
+"score": 19,
+"level": "LOW",
+"base": 34,
+"drivers": [
+{
+"key": "river_now",
+"label": "River level today",
+"value": "higher than 29% of days",
+"points": -10
+},
+{
+"key": "rain_forecast",
+"label": "Rain forecast for the next 7 days",
+"value": "41 mm",
+"points": -5
+},
+{
+"key": "rain_recent",
+"label": "Rain in the past 30 days",
+"value": "385 mm",
+"points": -1
+},
+{
+"key": "local_pattern",
+"label": "Flood history for this month",
+"value": "high on 6% of days in March",
+"points": 1
+}
+]
+}
+},
+{
+"district": "hilir-perak",
+"date": "2023-07-16",
+"month": 7,
+"features": {
+"rain_next7": 32.099999999999994,
+"rain_next3": 2.5,
+"rain_max1": 18.9,
+"rain_next7_rel": 0.47265172341186806,
+"rain_past3": 34.4,
+"rain_past7": 66.39999999999999,
+"rain_past14": 124.69999999999999,
+"rain_past30": 250.19999999999996,
+"rain_past30_rel": 0.8596077137939208,
+"river_pct": 58.79935275080906,
+"river_change3": 9.563778569739299,
+"month_high_share": 0.0,
+"river_size": 2.6245
+},
+"raw": 25.711174999999997,
+"base": 34.075125,
+"contrib": [
+-1.7490999999999999,
+-0.12247500000000011,
+0.80375,
+-8.4553,
+0.0,
+1.4616500000000001,
+0.2354999999999999,
+0.0,
+-0.017075000000000083,
+-0.2747000000000007,
+0.02449999999999992,
+-0.32364999999999994,
+0.05295000000000005
+],
+"scored": {
+"raw": 25.711174999999997,
+"score": 26,
+"level": "LOW",
+"base": 34,
+"drivers": [
+{
+"key": "rain_forecast",
+"label": "Rain forecast for the next 7 days",
+"value": "32 mm",
+"points": -10
+},
+{
+"key": "rain_recent",
+"label": "Rain in the past 30 days",
+"value": "250 mm",
+"points": 2
+},
+{
+"key": "river_now",
+"label": "River level today",
+"value": "higher than 59% of days",
+"points": 0
+},
+{
+"key": "local_pattern",
+"label": "Flood history for this month",
+"value": "high on 0% of days in July",
+"points": 0
+}
+]
+}
+},
+{
+"district": "perlis",
+"date": "2024-01-16",
+"month": 1,
+"features": {
+"rain_next7": 8.0,
+"rain_next3": 3.5,
+"rain_max1": 3.2,
+"rain_next7_rel": 0.19377357073825308,
+"rain_past3": 1.3,
+"rain_past7": 3.6000000000000005,
+"rain_past14": 5.499999999999999,
+"rain_past30": 79.39999999999998,
+"rain_past30_rel": 0.4487472942346709,
+"river_pct": 28.214285714285715,
+"river_change3": -4.452380952380949,
+"month_high_share": 0.0452,
+"river_size": 0.8363
+},
+"raw": 12.441974999999998,
+"base": 34.075125,
+"contrib": [
+-2.8369499999999994,
+-0.02240000000000002,
+-0.54545,
+-9.515049999999999,
+-0.16180000000000003,
+-0.9853249999999999,
+-0.286975,
+0.039550000000000016,
+0.14650000000000002,
+-7.483450000000003,
+0.0,
+0.018199999999999994,
+0.0
+],
+"scored": {
+"raw": 12.441974999999998,
+"score": 12,
+"level": "LOW",
+"base": 34,
+"drivers": [
+{
+"key": "rain_forecast",
+"label": "Rain forecast for the next 7 days",
+"value": "8 mm",
+"points": -13
+},
+{
+"key": "river_now",
+"label": "River level today",
+"value": "higher than 28% of days",
+"points": -8
+},
+{
+"key": "rain_recent",
+"label": "Rain in the past 30 days",
+"value": "79 mm",
+"points": -1
+},
+{
+"key": "local_pattern",
+"label": "Flood history for this month",
+"value": "high on 5% of days in January",
+"points": 0
+}
+]
+}
+},
+{
+"district": "kota-belud",
+"date": "2024-06-01",
+"month": 6,
+"features": {
+"rain_next7": 116.10000000000001,
+"rain_next3": 79.8,
+"rain_max1": 59.3,
+"rain_next7_rel": 2.950827172009587,
+"rain_past3": 23.9,
+"rain_past7": 89.10000000000001,
+"rain_past14": 110.80000000000001,
+"rain_past30": 204.2,
+"rain_past30_rel": 1.2109998161557574,
+"river_pct": 95.06189223469724,
+"river_change3": 6.230956982898675,
+"month_high_share": 0.12,
+"river_size": 1.6033
+},
+"raw": 80.983375,
+"base": 34.075125,
+"contrib": [
+1.0729250000000001,
+0.7741000000000003,
+5.008675000000001,
+12.719499999999996,
+0.34922500000000056,
+0.0,
+0.11217499999999987,
+0.0,
+0.0,
+27.106625,
+-0.18625000000000008,
+-0.04742500000000085,
+-0.0012999999999998124
+],
+"scored": {
+"raw": 80.983375,
+"score": 81,
+"level": "HIGH",
+"base": 34,
+"drivers": [
+{
+"key": "river_now",
+"label": "River level today",
+"value": "higher than 95% of days",
+"points": 27
+},
+{
+"key": "rain_forecast",
+"label": "Rain forecast for the next 7 days",
+"value": "116 mm",
+"points": 20
+},
+{
+"key": "rain_recent",
+"label": "Rain in the past 30 days",
+"value": "204 mm",
+"points": 0
+},
+{
+"key": "local_pattern",
+"label": "Flood history for this month",
+"value": "high on 12% of days in June",
+"points": 0
+}
+]
+}
+},
+{
+"district": "kota-belud",
+"date": "2024-03-13",
+"month": 3,
+"features": {
+"rain_next7": 2.5,
+"rain_next3": 0.2,
+"rain_max1": 1.9,
+"rain_next7_rel": 0.06354063677884554,
+"rain_past3": 0.1,
+"rain_past7": 0.7999999999999999,
+"rain_past14": 7.1,
+"rain_past30": 14.999999999999998,
+"rain_past30_rel": 0.08895689149038374,
+"river_pct": 3.4681647940074907,
+"river_change3": -13.020252733204343,
+"month_high_share": 0.0387,
+"river_size": 1.6033
+},
+"raw": 2.3668999999999887,
+"base": 34.075125,
+"contrib": [
+-2.6901749999999995,
+0.0,
+-0.600325,
+-11.162600000000001,
+-0.16180000000000003,
+-0.9853249999999999,
+-0.286975,
+-0.13135,
+-0.7524,
+-14.937275000000009,
+0.0,
+0.0,
+0.0
+],
+"scored": {
+"raw": 2.3668999999999887,
+"score": 2,
+"level": "LOW",
+"base": 34,
+"drivers": [
+{
+"key": "rain_forecast",
+"label": "Rain forecast for the next 7 days",
+"value": "3 mm",
+"points": -15
+},
+{
+"key": "river_now",
+"label": "River level today",
+"value": "higher than 3% of days",
+"points": -15
+},
+{
+"key": "rain_recent",
+"label": "Rain in the past 30 days",
+"value": "15 mm",
+"points": -2
+},
+{
+"key": "local_pattern",
+"label": "Flood history for this month",
+"value": "high on 4% of days in March",
+"points": 0
+}
+]
+}
+},
+{
+"district": "kota-belud",
+"date": "2024-03-14",
+"month": 3,
+"features": {
+"rain_next7": 2.6,
+"rain_next3": 0.2,
+"rain_max1": 1.9,
+"rain_next7_rel": 0.06608226224999936,
+"rain_past3": 0.0,
+"rain_past7": 0.1,
+"rain_past14": 7.1,
+"rain_past30": 14.9,
+"rain_past30_rel": 0.08836384554711453,
+"river_pct": 2.071428571428571,
+"river_change3": -6.448571428571428,
+"month_high_share": 0.0387,
+"river_size": 1.6033
+},
+"raw": 2.3668999999999887,
+"base": 34.075125,
+"contrib": [
+-2.6901749999999995,
+0.0,
+-0.600325,
+-11.162600000000001,
+-0.16180000000000003,
+-0.9853249999999999,
+-0.286975,
+-0.13135,
+-0.7524,
+-14.937275000000009,
+0.0,
+0.0,
+0.0
+],
+"scored": {
+"raw": 2.3668999999999887,
+"score": 2,
+"level": "LOW",
+"base": 34,
+"drivers": [
+{
+"key": "rain_forecast",
+"label": "Rain forecast for the next 7 days",
+"value": "3 mm",
+"points": -15
+},
+{
+"key": "river_now",
+"label": "River level today",
+"value": "higher than 2% of days",
+"points": -15
+},
+{
+"key": "rain_recent",
+"label": "Rain in the past 30 days",
+"value": "15 mm",
+"points": -2
+},
+{
+"key": "local_pattern",
+"label": "Flood history for this month",
+"value": "high on 4% of days in March",
+"points": 0
+}
+]
+}
+},
+{
+"district": "kota-belud",
+"date": "2025-07-23",
+"month": 7,
+"features": {
+"rain_next7": 2.0,
+"rain_next3": 0.0,
+"rain_max1": 2.0,
+"rain_next7_rel": 0.05083250942307643,
+"rain_past3": 0.0,
+"rain_past7": 13.6,
+"rain_past14": 23.999999999999996,
+"rain_past30": 25.9,
+"rain_past30_rel": 0.15359889930672926,
+"river_pct": 3.444756554307116,
+"river_change3": -15.002537894041446,
+"month_high_share": 0.1258,
+"river_size": 1.6033
+},
+"raw": 2.3668999999999887,
+"base": 34.075125,
+"contrib": [
+-2.6901749999999995,
+0.0,
+-0.600325,
+-11.162600000000001,
+-0.16180000000000003,
+-0.9853249999999999,
+-0.286975,
+-0.13135,
+-0.7524,
+-14.937275000000009,
+0.0,
+0.0,
+0.0
+],
+"scored": {
+"raw": 2.3668999999999887,
+"score": 2,
+"level": "LOW",
+"base": 34,
+"drivers": [
+{
+"key": "rain_forecast",
+"label": "Rain forecast for the next 7 days",
+"value": "2 mm",
+"points": -15
+},
+{
+"key": "river_now",
+"label": "River level today",
+"value": "higher than 3% of days",
+"points": -15
+},
+{
+"key": "rain_recent",
+"label": "Rain in the past 30 days",
+"value": "26 mm",
+"points": -2
+},
+{
+"key": "local_pattern",
+"label": "Flood history for this month",
+"value": "high on 13% of days in July",
+"points": 0
+}
+]
+}
+},
+{
+"district": "kuala-krai",
+"date": "2025-11-26",
+"month": 11,
+"features": {
+"rain_next7": 183.99999999999997,
+"rain_next3": 172.0,
+"rain_max1": 73.8,
+"rain_next7_rel": 3.174258146543767,
+"rain_past3": 94.9,
+"rain_past7": 185.90000000000003,
+"rain_past14": 235.9,
+"rain_past30": 330.79999999999995,
+"rain_past30_rel": 1.331578290604483,
+"river_pct": 99.52396145187767,
+"river_change3": 7.3995124202033935,
+"month_high_share": 0.52,
+"river_size": 2.4746
+},
+"raw": 96.070325,
+"base": 34.075125,
+"contrib": [
+1.922125,
+0.0,
+3.5748000000000006,
+10.16675,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+45.11934999999998,
+0.0,
+1.2121749999999998,
+0.0
+],
+"scored": {
+"raw": 96.070325,
+"score": 96,
+"level": "HIGH",
+"base": 34,
+"drivers": [
+{
+"key": "river_now",
+"label": "River level today",
+"value": "higher than 100% of days",
+"points": 45
+},
+{
+"key": "rain_forecast",
+"label": "Rain forecast for the next 7 days",
+"value": "184 mm",
+"points": 16
+},
+{
+"key": "local_pattern",
+"label": "Flood history for this month",
+"value": "high on 52% of days in November",
+"points": 1
+},
+{
+"key": "rain_recent",
+"label": "Rain in the past 30 days",
+"value": "331 mm",
+"points": 0
+}
+]
+}
+},
+{
+"district": "kota-bharu",
+"date": "2024-11-29",
+"month": 11,
+"features": {
+"rain_next7": 318.50000000000006,
+"rain_next3": 201.8,
+"rain_max1": 115.6,
+"rain_next7_rel": 5.011013215859031,
+"rain_past3": 166.6,
+"rain_past7": 287.29999999999995,
+"rain_past14": 390.9,
+"rain_past30": 632.5,
+"rain_past30_rel": 2.321953010279002,
+"river_pct": 99.57137710843466,
+"river_change3": 10.516395905427146,
+"month_high_share": 0.55,
+"river_size": 2.5398
+},
+"raw": 96.070325,
+"base": 34.075125,
+"contrib": [
+1.922125,
+0.0,
+3.5748000000000006,
+10.16675,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+45.11934999999998,
+0.0,
+1.2121749999999998,
+0.0
+],
+"scored": {
+"raw": 96.070325,
+"score": 96,
+"level": "HIGH",
+"base": 34,
+"drivers": [
+{
+"key": "river_now",
+"label": "River level today",
+"value": "higher than 100% of days",
+"points": 45
+},
+{
+"key": "rain_forecast",
+"label": "Rain forecast for the next 7 days",
+"value": "319 mm",
+"points": 16
+},
+{
+"key": "local_pattern",
+"label": "Flood history for this month",
+"value": "high on 55% of days in November",
+"points": 1
+},
+{
+"key": "rain_recent",
+"label": "Rain in the past 30 days",
+"value": "633 mm",
+"points": 0
+}
+]
+}
+},
+{
+"district": "perlis",
+"date": "2025-11-23",
+"month": 11,
+"features": {
+"rain_next7": 152.89999999999995,
+"rain_next3": 128.29999999999998,
+"rain_max1": 66.7,
+"rain_next7_rel": 3.703497370734861,
+"rain_past3": 190.7,
+"rain_past7": 238.6,
+"rain_past14": 266.79999999999995,
+"rain_past30": 434.80000000000007,
+"rain_past30_rel": 2.45737183291228,
+"river_pct": 100.0,
+"river_change3": 49.033377837116156,
+"month_high_share": 0.42,
+"river_size": 0.8363
+},
+"raw": 96.070325,
+"base": 34.075125,
+"contrib": [
+1.922125,
+0.0,
+3.5748000000000006,
+10.16675,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+45.11934999999998,
+0.0,
+1.2121749999999998,
+0.0
+],
+"scored": {
+"raw": 96.070325,
+"score": 96,
+"level": "HIGH",
+"base": 34,
+"drivers": [
+{
+"key": "river_now",
+"label": "River level today",
+"value": "higher than 100% of days",
+"points": 45
+},
+{
+"key": "rain_forecast",
+"label": "Rain forecast for the next 7 days",
+"value": "153 mm",
+"points": 16
+},
+{
+"key": "local_pattern",
+"label": "Flood history for this month",
+"value": "high on 42% of days in November",
+"points": 1
+},
+{
+"key": "rain_recent",
+"label": "Rain in the past 30 days",
+"value": "435 mm",
+"points": 0
+}
+]
+}
+},
+{
+"district": "edge",
+"date": "edge-0",
+"month": 1,
+"features": {
+"rain_next7": 0.0,
+"rain_next3": 0.0,
+"rain_max1": 0.0,
+"rain_next7_rel": 0.0,
+"rain_past3": 0.0,
+"rain_past7": 0.0,
+"rain_past14": 0.0,
+"rain_past30": 0.0,
+"rain_past30_rel": 0.0,
+"river_pct": 0.0,
+"river_change3": 0.0,
+"month_high_share": 0.0,
+"river_size": 0.0
+},
+"raw": 2.3668999999999887,
+"base": 34.075125,
+"contrib": [
+-2.6901749999999995,
+0.0,
+-0.600325,
+-11.162600000000001,
+-0.16180000000000003,
+-0.9853249999999999,
+-0.286975,
+-0.13135,
+-0.7524,
+-14.937275000000009,
+0.0,
+0.0,
+0.0
+],
+"scored": {
+"raw": 2.3668999999999887,
+"score": 2,
+"level": "LOW",
+"base": 34,
+"drivers": [
+{
+"key": "rain_forecast",
+"label": "Rain forecast for the next 7 days",
+"value": "0 mm",
+"points": -15
+},
+{
+"key": "river_now",
+"label": "River level today",
+"value": "higher than 0% of days",
+"points": -15
+},
+{
+"key": "rain_recent",
+"label": "Rain in the past 30 days",
+"value": "0 mm",
+"points": -2
+},
+{
+"key": "local_pattern",
+"label": "Flood history for this month",
+"value": "high on 0% of days in January",
+"points": 0
+}
+]
+}
+},
+{
+"district": "edge",
+"date": "edge-1",
+"month": 1,
+"features": {
+"rain_next7": 900.0,
+"rain_next3": 600.0,
+"rain_max1": 400.0,
+"rain_next7_rel": 20.0,
+"rain_past3": 0.8,
+"rain_past7": 0.8999999999999999,
+"rain_past14": 27.400000000000002,
+"rain_past30": 102.99999999999999,
+"rain_past30_rel": 0.6108373215673017,
+"river_pct": 100.0,
+"river_change3": 100.0,
+"month_high_share": 0.1258,
+"river_size": 1.6033
+},
+"raw": 96.070325,
+"base": 34.075125,
+"contrib": [
+1.922125,
+0.0,
+3.5748000000000006,
+10.16675,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+45.11934999999998,
+0.0,
+1.2121749999999998,
+0.0
+],
+"scored": {
+"raw": 96.070325,
+"score": 96,
+"level": "HIGH",
+"base": 34,
+"drivers": [
+{
+"key": "river_now",
+"label": "River level today",
+"value": "higher than 100% of days",
+"points": 45
+},
+{
+"key": "rain_forecast",
+"label": "Rain forecast for the next 7 days",
+"value": "900 mm",
+"points": 16
+},
+{
+"key": "local_pattern",
+"label": "Flood history for this month",
+"value": "high on 13% of days in January",
+"points": 1
+},
+{
+"key": "rain_recent",
+"label": "Rain in the past 30 days",
+"value": "103 mm",
+"points": 0
+}
+]
+}
+}
+]

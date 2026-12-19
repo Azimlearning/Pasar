@@ -1,0 +1,8 @@
+{
+  "name": "pasar-firebase-tests",
+  "private": true,
+  "description": "Test-only tooling for the optional Firebase backend. Not used by the Next.js app.",
+  "devDependencies": {
+    "@firebase/rules-unit-testing": "^6.0.0"
+  }
+}

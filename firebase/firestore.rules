@@ -1,0 +1,118 @@
+rules_version = '2';
+
+// Pasar Firestore rules. Everything not listed here is denied.
+//   users/{uid}      farmer profile. Only its owner can read or write it.
+//   listings/{id}    public when active; the owner also sees and manages their own inactive ones.
+//   riskScores/{id}  public read. Written only by the refreshRiskScores Cloud Function (Admin SDK).
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    // ---------- helpers ----------
+
+    function signedIn() {
+      return request.auth != null;
+    }
+
+    function isOwner(uid) {
+      return signedIn() && request.auth.uid == uid;
+    }
+
+    function isText(value, minLength, maxLength) {
+      return value is string && value.size() >= minLength && value.size() <= maxLength;
+    }
+
+    // Digits only, with country code (for example 60123456789), or null.
+    function isWhatsappOrNull(value) {
+      return value == null || (value is string && value.matches('^[0-9]{9,15}$'));
+    }
+
+    function ownProfile() {
+      return get(/databases/$(database)/documents/users/$(request.auth.uid)).data;
+    }
+
+    // ---------- users ----------
+
+    function validUser(d) {
+      return d.keys().hasAll(['name', 'farmName', 'districtId', 'whatsapp', 'role', 'createdAt'])
+        && d.keys().hasOnly(['name', 'farmName', 'districtId', 'whatsapp', 'role', 'createdAt'])
+        && isText(d.name, 1, 80)
+        && isText(d.farmName, 1, 80)
+        && isText(d.districtId, 2, 40)
+        && d.districtId.matches('^[a-z0-9-]+$')
+        && isWhatsappOrNull(d.whatsapp)
+        && d.role == 'farmer';
+    }
+
+    match /users/{uid} {
+      allow read: if isOwner(uid);
+      allow create: if isOwner(uid)
+        && validUser(request.resource.data)
+        && request.resource.data.createdAt == request.time;
+      // validUser keeps role == 'farmer', so the role can never change.
+      allow update: if isOwner(uid)
+        && validUser(request.resource.data)
+        && request.resource.data.role == resource.data.role
+        && request.resource.data.createdAt == resource.data.createdAt;
+      allow delete: if false;
+    }
+
+    // ---------- listings ----------
+
+    function validListing(d) {
+      return d.keys().hasAll(['farmerId', 'farmName', 'crop', 'quantity', 'unit', 'pricePerUnit', 'districtId',
+                              'pickupInfo', 'whatsapp', 'harvestedOn', 'active', 'createdAt', 'sample'])
+        && d.keys().hasOnly(['farmerId', 'farmName', 'crop', 'variety', 'quantity', 'unit', 'pricePerUnit', 'districtId',
+                             'pickupInfo', 'whatsapp', 'harvestedOn', 'active', 'createdAt', 'sample'])
+        && d.farmerId is string
+        && isText(d.farmName, 1, 80)
+        && isText(d.districtId, 2, 40)
+        && d.districtId.matches('^[a-z0-9-]+$')
+        && d.crop in ['tomato', 'chilli', 'corn', 'kangkung', 'banana', 'brinjal',
+                      'pumpkin', 'cucumber', 'okra', 'pineapple', 'durian', 'cabbage']
+        && (!d.keys().hasAny(['variety']) || isText(d.variety, 1, 60))
+        && d.unit in ['kg', 'cob', 'bunch', 'piece']
+        && (d.quantity is int || d.quantity is float)
+        && d.quantity > 0 && d.quantity <= 1000000
+        && (d.pricePerUnit is int || d.pricePerUnit is float)
+        && d.pricePerUnit > 0 && d.pricePerUnit <= 10000
+        && isText(d.pickupInfo, 0, 300)
+        && isWhatsappOrNull(d.whatsapp)
+        && d.harvestedOn is string
+        && d.harvestedOn.matches('^[0-9]{4}-[0-9]{2}-[0-9]{2}$')
+        && d.active is bool
+        && d.sample is bool;
+    }
+
+    match /listings/{listingId} {
+      // Queries must filter on active == true, or on farmerId == their own uid.
+      allow read: if resource.data.active == true
+        || (signedIn() && resource.data.farmerId == request.auth.uid);
+
+      allow create: if signedIn()
+        && validListing(request.resource.data)
+        && request.resource.data.farmerId == request.auth.uid
+        && request.resource.data.sample == false
+        && request.resource.data.createdAt == request.time
+        && request.resource.data.farmName == ownProfile().farmName
+        && request.resource.data.districtId == ownProfile().districtId;
+
+      allow update: if signedIn()
+        && resource.data.farmerId == request.auth.uid
+        && validListing(request.resource.data)
+        && request.resource.data.farmerId == resource.data.farmerId
+        && request.resource.data.createdAt == resource.data.createdAt
+        && request.resource.data.sample == resource.data.sample
+        && request.resource.data.farmName == resource.data.farmName
+        && request.resource.data.districtId == resource.data.districtId;
+
+      allow delete: if signedIn() && resource.data.farmerId == request.auth.uid;
+    }
+
+    // ---------- riskScores ----------
+
+    match /riskScores/{districtId} {
+      allow read: if true;
+      allow write: if false;
+    }
+  }
+}
